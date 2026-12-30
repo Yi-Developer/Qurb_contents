@@ -161,7 +161,14 @@
    "failed": "Gagal masuk. Silakan coba lagi",
    "offTitle": "Unduh semuanya untuk dibaca tanpa internet?",
    "offText": "Teks dalam bahasa Anda akan tersimpan di ponsel. Anda juga bisa melakukannya nanti di pengaturan, pada pilihan bahasa.",
-   "offNow": "Mengunduh…"
+   "offNow": "Mengunduh…",
+   "bgTitle": "Aktifkan kerja di latar belakang",
+   "bgText": "Tanpa ini, ponsel dapat menghentikan Qurb saat layar mati.",
+   "bgSwitch": "Bekerja di latar belakang",
+   "bgWhy": "Untuk apa:",
+   "bgAzan": "Azan dan iqamah berbunyi tepat waktu",
+   "bgRemind": "Pengingat salat datang tanpa terlambat",
+   "bgMp3": "Surah tetap diputar saat layar mati"
   },
   "legal": {
    "terms": "Ketentuan",

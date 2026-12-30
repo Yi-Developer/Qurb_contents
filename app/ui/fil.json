@@ -161,7 +161,14 @@
    "failed": "Hindi nakapag-sign in. Pakisubukang muli",
    "offTitle": "I-download ang lahat para mabasa nang walang internet?",
    "offText": "Mananatili sa telepono ang mga teksto sa iyong wika. Magagawa mo rin ito mamaya sa settings, sa pagpili ng wika.",
-   "offNow": "Dina-download…"
+   "offNow": "Dina-download…",
+   "bgTitle": "I-on ang paggana sa background",
+   "bgText": "Kung wala ito, maaaring ihinto ng telepono ang Qurb kapag patay ang screen.",
+   "bgSwitch": "Paggana sa background",
+   "bgWhy": "Para saan ito:",
+   "bgAzan": "Tutunog sa oras ang adhan at iqamah",
+   "bgRemind": "Darating ang mga paalala sa dasal nang walang antala",
+   "bgMp3": "Tutugtog ang mga surah kahit patay ang screen"
   },
   "legal": {
    "terms": "Mga Tuntunin",

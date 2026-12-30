@@ -161,7 +161,14 @@
    "failed": "Hyrja dështoi. Provoni përsëri",
    "offTitle": "Të shkarkohet gjithçka për përdorim pa internet?",
    "offText": "Tekstet në gjuhën tuaj do të mbeten në telefon. Këtë mund ta bëni edhe më vonë te cilësimet, te zgjedhja e gjuhës.",
-   "offNow": "Po shkarkohet…"
+   "offNow": "Po shkarkohet…",
+   "bgTitle": "Aktivizoni punën në sfond",
+   "bgText": "Pa këtë, telefoni mund ta ndalë Qurb kur ekrani është i fikur.",
+   "bgSwitch": "Puna në sfond",
+   "bgWhy": "Përse duhet:",
+   "bgAzan": "Ezani dhe ikameti dëgjohen në kohë",
+   "bgRemind": "Kujtesat e namazit vijnë pa vonesë",
+   "bgMp3": "Suret luhen edhe me ekran të fikur"
   },
   "legal": {
    "terms": "Kushtet",

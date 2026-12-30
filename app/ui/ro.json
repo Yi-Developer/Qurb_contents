@@ -161,7 +161,14 @@
    "failed": "Conectarea a eșuat. Încercați din nou",
    "offTitle": "Descărcați totul pentru citire fără internet?",
    "offText": "Textele în limba dvs. vor rămâne pe telefon. Puteți face asta și mai târziu în setări, la alegerea limbii.",
-   "offNow": "Se descarcă…"
+   "offNow": "Se descarcă…",
+   "bgTitle": "Activați funcționarea în fundal",
+   "bgText": "Fără aceasta, telefonul poate opri Qurb când ecranul este stins.",
+   "bgSwitch": "Funcționare în fundal",
+   "bgWhy": "La ce folosește:",
+   "bgAzan": "Adhanul și iqama se aud la timp",
+   "bgRemind": "Mementourile de rugăciune vin fără întârziere",
+   "bgMp3": "Surele se aud și cu ecranul stins"
   },
   "legal": {
    "terms": "Termeni",

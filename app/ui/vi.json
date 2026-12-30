@@ -161,7 +161,14 @@
    "failed": "Đăng nhập không thành công. Vui lòng thử lại",
    "offTitle": "Tải tất cả để đọc khi không có mạng?",
    "offText": "Nội dung bằng ngôn ngữ của bạn sẽ được lưu trên điện thoại. Bạn cũng có thể làm việc này sau trong phần cài đặt, mục chọn ngôn ngữ.",
-   "offNow": "Đang tải…"
+   "offNow": "Đang tải…",
+   "bgTitle": "Bật chạy trong nền",
+   "bgText": "Nếu không bật, điện thoại có thể dừng Qurb khi tắt màn hình.",
+   "bgSwitch": "Chạy trong nền",
+   "bgWhy": "Dùng để làm gì:",
+   "bgAzan": "Adhan và iqamah vang lên đúng giờ",
+   "bgRemind": "Lời nhắc cầu nguyện đến không chậm trễ",
+   "bgMp3": "Các surah vẫn phát khi tắt màn hình"
   },
   "legal": {
    "terms": "Điều khoản",

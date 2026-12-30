@@ -161,7 +161,14 @@
    "failed": "Inloggen mislukt. Probeer het opnieuw",
    "offTitle": "Alles downloaden voor offline gebruik?",
    "offText": "De teksten in jouw taal blijven op je telefoon. Dit kan ook later bij de instellingen, onder taal.",
-   "offNow": "Downloaden…"
+   "offNow": "Downloaden…",
+   "bgTitle": "Zet werken op de achtergrond aan",
+   "bgText": "Anders kan je telefoon Qurb stoppen als het scherm uit is.",
+   "bgSwitch": "Werken op de achtergrond",
+   "bgWhy": "Waar het voor is:",
+   "bgAzan": "Adhan en iqama klinken op tijd",
+   "bgRemind": "Gebedsherinneringen komen zonder vertraging",
+   "bgMp3": "Soera’s spelen door met het scherm uit"
   },
   "legal": {
    "terms": "Voorwaarden",

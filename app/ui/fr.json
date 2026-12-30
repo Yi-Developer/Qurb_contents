@@ -161,7 +161,14 @@
    "failed": "Échec de la connexion. Veuillez réessayer",
    "offTitle": "Tout télécharger pour lire sans internet ?",
    "offText": "Les textes de votre langue resteront sur le téléphone. Vous pourrez aussi le faire plus tard dans les réglages, au choix de la langue.",
-   "offNow": "Téléchargement…"
+   "offNow": "Téléchargement…",
+   "bgTitle": "Activez le fonctionnement en arrière-plan",
+   "bgText": "Sinon, le téléphone peut arrêter Qurb lorsque l’écran est éteint.",
+   "bgSwitch": "Fonctionnement en arrière-plan",
+   "bgWhy": "À quoi ça sert :",
+   "bgAzan": "L’adhan et l’iqama sonnent à l’heure",
+   "bgRemind": "Les rappels de prière arrivent sans retard",
+   "bgMp3": "Les sourates continuent écran éteint"
   },
   "legal": {
    "terms": "Conditions",

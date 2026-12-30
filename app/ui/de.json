@@ -161,7 +161,14 @@
    "failed": "Anmeldung fehlgeschlagen. Bitte versuchen Sie es erneut",
    "offTitle": "Alles für die Offline-Nutzung herunterladen?",
    "offText": "Die Texte in Ihrer Sprache bleiben auf dem Telefon. Das geht auch später in den Einstellungen bei der Sprachauswahl.",
-   "offNow": "Wird heruntergeladen…"
+   "offNow": "Wird heruntergeladen…",
+   "bgTitle": "Hintergrundbetrieb einschalten",
+   "bgText": "Sonst kann das Telefon Qurb bei ausgeschaltetem Bildschirm beenden.",
+   "bgSwitch": "Betrieb im Hintergrund",
+   "bgWhy": "Wofür das nötig ist:",
+   "bgAzan": "Adhan und Iqama erklingen pünktlich",
+   "bgRemind": "Gebetserinnerungen kommen ohne Verspätung",
+   "bgMp3": "Suren laufen bei ausgeschaltetem Bildschirm"
   },
   "legal": {
    "terms": "Bedingungen",

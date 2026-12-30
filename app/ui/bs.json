@@ -161,7 +161,14 @@
    "failed": "Prijava nije uspjela. Pokušajte ponovno",
    "offTitle": "Preuzeti sve za čitanje bez interneta?",
    "offText": "Tekstovi na vašem jeziku ostat će na telefonu. To možete uraditi i kasnije u postavkama, kod izbora jezika.",
-   "offNow": "Preuzimanje…"
+   "offNow": "Preuzimanje…",
+   "bgTitle": "Uključite rad u pozadini",
+   "bgText": "Bez toga telefon može zaustaviti Qurb kada je ekran ugašen.",
+   "bgSwitch": "Rad u pozadini",
+   "bgWhy": "Čemu služi:",
+   "bgAzan": "Ezan i ikamet se čuju na vrijeme",
+   "bgRemind": "Podsjetnici za namaz stižu bez kašnjenja",
+   "bgMp3": "Sure se čuju i kad je ekran ugašen"
   },
   "legal": {
    "terms": "Uslovi",

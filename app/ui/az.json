@@ -161,7 +161,14 @@
    "failed": "Daxil olmaq alınmadı. Yenidən cəhd edin",
    "offTitle": "İnternetsiz oxumaq üçün hər şey yüklənsin?",
    "offText": "Dilinizdəki mətnlər telefonda qalacaq. Bunu sonra da parametrlərdə, dil seçimində edə bilərsiniz.",
-   "offNow": "Yüklənir…"
+   "offNow": "Yüklənir…",
+   "bgTitle": "Arxa planda işləməyi yandırın",
+   "bgText": "Bunsuz ekran sönəndə telefon Qurb-u dayandıra bilər.",
+   "bgSwitch": "Arxa planda işləmə",
+   "bgWhy": "Nə üçün lazımdır:",
+   "bgAzan": "Azan və iqamə vaxtında səslənsin",
+   "bgRemind": "Namaz xatırlatmaları gecikməsin",
+   "bgMp3": "Surələr ekran sönülü olanda da oxunsun"
   },
   "legal": {
    "terms": "Şərtlər",

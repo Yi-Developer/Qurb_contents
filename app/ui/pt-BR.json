@@ -161,7 +161,14 @@
    "failed": "Falha ao entrar. Tente novamente",
    "offTitle": "Baixar tudo para ler sem internet?",
    "offText": "Os textos do seu idioma ficam no celular. Você também pode fazer isso depois nas configurações, na escolha do idioma.",
-   "offNow": "Baixando…"
+   "offNow": "Baixando…",
+   "bgTitle": "Ative o funcionamento em segundo plano",
+   "bgText": "Sem isso, o celular pode parar o Qurb quando a tela está desligada.",
+   "bgSwitch": "Funcionar em segundo plano",
+   "bgWhy": "Para que serve:",
+   "bgAzan": "O adhan e o iqamah tocam na hora certa",
+   "bgRemind": "Os lembretes de oração chegam sem atraso",
+   "bgMp3": "As suras tocam com a tela desligada"
   },
   "legal": {
    "terms": "Termos",

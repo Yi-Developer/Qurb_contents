@@ -161,7 +161,14 @@
    "failed": "Sign-in failed. Please try again",
    "offTitle": "Download everything for offline use?",
    "offText": "The texts in your language will stay on your phone. You can also do this later in Settings, under language.",
-   "offNow": "Downloading…"
+   "offNow": "Downloading…",
+   "bgTitle": "Turn on background activity",
+   "bgText": "Without it, your phone may stop Qurb when the screen is off.",
+   "bgSwitch": "Background activity",
+   "bgWhy": "What it is for:",
+   "bgAzan": "Adhan and iqamah sound on time",
+   "bgRemind": "Prayer reminders arrive without delay",
+   "bgMp3": "Surahs keep playing with the screen off"
   },
   "legal": {
    "terms": "Terms",

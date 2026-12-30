@@ -161,7 +161,14 @@
    "failed": "Giriş başarısız. Tekrar deneyin",
    "offTitle": "İnternetsiz okumak için her şey indirilsin mi?",
    "offText": "Dilinizdeki metinler telefonunuzda kalır. Bunu daha sonra Ayarlar’da, dil seçiminden de yapabilirsiniz.",
-   "offNow": "İndiriliyor…"
+   "offNow": "İndiriliyor…",
+   "bgTitle": "Arka planda çalışmayı açın",
+   "bgText": "Açmazsanız telefon, ekran kapalıyken Qurb’u durdurabilir.",
+   "bgSwitch": "Arka planda çalışma",
+   "bgWhy": "Ne işe yarar:",
+   "bgAzan": "Ezan ve kamet vaktinde okunur",
+   "bgRemind": "Namaz hatırlatmaları gecikmeden gelir",
+   "bgMp3": "Sureler ekran kapalıyken de çalar"
   },
   "legal": {
    "terms": "Koşullar",

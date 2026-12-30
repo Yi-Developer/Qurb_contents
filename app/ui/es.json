@@ -161,7 +161,14 @@
    "failed": "No se pudo iniciar sesión. Inténtelo de nuevo",
    "offTitle": "¿Descargar todo para leer sin conexión?",
    "offText": "Los textos de tu idioma quedarán en el teléfono. También puedes hacerlo más tarde en los ajustes, al elegir el idioma.",
-   "offNow": "Descargando…"
+   "offNow": "Descargando…",
+   "bgTitle": "Activa el funcionamiento en segundo plano",
+   "bgText": "Sin esto, el teléfono puede detener Qurb cuando la pantalla está apagada.",
+   "bgSwitch": "Funcionar en segundo plano",
+   "bgWhy": "Para qué sirve:",
+   "bgAzan": "El adhan y el iqama suenan a su hora",
+   "bgRemind": "Los avisos de oración llegan sin retraso",
+   "bgMp3": "Las suras suenan con la pantalla apagada"
   },
   "legal": {
    "terms": "Términos",

@@ -161,7 +161,14 @@
    "failed": "Prisijungti nepavyko. Bandykite dar kartą",
    "offTitle": "Atsisiųsti viską skaitymui be interneto?",
    "offText": "Tekstai jūsų kalba liks telefone. Tai galite padaryti ir vėliau nustatymuose, kalbos pasirinkime.",
-   "offNow": "Atsisiunčiama…"
+   "offNow": "Atsisiunčiama…",
+   "bgTitle": "Įjunkite veikimą fone",
+   "bgText": "Be to telefonas gali sustabdyti „Qurb“, kai ekranas išjungtas.",
+   "bgSwitch": "Veikimas fone",
+   "bgWhy": "Kam to reikia:",
+   "bgAzan": "Azanas ir ikama skamba laiku",
+   "bgRemind": "Maldos priminimai ateina nevėluodami",
+   "bgMp3": "Suros groja ir išjungus ekraną"
   },
   "legal": {
    "terms": "Sąlygos",

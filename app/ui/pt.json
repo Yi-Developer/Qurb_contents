@@ -161,7 +161,14 @@
    "failed": "O início de sessão falhou. Tente novamente",
    "offTitle": "Transferir tudo para ler sem internet?",
    "offText": "Os textos do seu idioma ficam no telemóvel. Também pode fazê-lo mais tarde nas definições, na escolha do idioma.",
-   "offNow": "A transferir…"
+   "offNow": "A transferir…",
+   "bgTitle": "Ative o funcionamento em segundo plano",
+   "bgText": "Sem isso, o telemóvel pode parar o Qurb quando o ecrã está desligado.",
+   "bgSwitch": "Funcionar em segundo plano",
+   "bgWhy": "Para que serve:",
+   "bgAzan": "O adhan e o iqamah tocam à hora certa",
+   "bgRemind": "Os lembretes de oração chegam sem atraso",
+   "bgMp3": "As suras tocam com o ecrã desligado"
   },
   "legal": {
    "terms": "Termos",

@@ -161,7 +161,14 @@
    "failed": "Kirib boʻlmadi. Qayta urinib koʻring",
    "offTitle": "Internetsiz oʻqish uchun hammasini yuklab olasizmi?",
    "offText": "Tilingizdagi matnlar telefonda qoladi. Buni keyinroq ham sozlamalardagi til tanlashdan qilish mumkin.",
-   "offNow": "Yuklab olinmoqda…"
+   "offNow": "Yuklab olinmoqda…",
+   "bgTitle": "Fonda ishlashni yoqing",
+   "bgText": "Busiz ekran o‘chganda telefon Qurb’ni to‘xtatib qo‘yishi mumkin.",
+   "bgSwitch": "Fonda ishlash",
+   "bgWhy": "Nima uchun kerak:",
+   "bgAzan": "Azon va iqomat o‘z vaqtida eshitiladi",
+   "bgRemind": "Namoz eslatmalari kechikmay keladi",
+   "bgMp3": "Suralar ekran o‘chiq bo‘lsa ham ijro etiladi"
   },
   "legal": {
    "terms": "Shartlar",
