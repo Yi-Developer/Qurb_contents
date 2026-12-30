@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "搜尋章…",
+   "prev": "‹  上一章",
+   "next": "下一章  ›",
+   "surah": "章",
+   "ayah": "節",
+   "settings": "設定",
+   "showTranslation": "顯示譯文",
+   "showTranslit": "顯示音譯",
+   "arFontSize": "阿拉伯文字號",
+   "trFontSize": "譯文字號",
+   "translitSize": "音譯字號",
+   "white": "白色",
+   "appLang": "應用程式語言",
+   "done": "完成",
+   "notes": "筆記",
+   "noNotes": "暫無筆記",
+   "offlineReady": "已下載 · 可離線使用",
+   "offlineDelete": "刪除",
+   "offlineError": "下載失敗。請檢查網路連線。",
+   "ayahOne": "節",
+   "ayahFew": "節",
+   "ayahMany": "節",
+   "pluralRule": "none",
+   "contactDev": "聯絡開發者",
+   "contactMail": "電子郵件",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "稍後",
+   "jumuahRead": "誦讀",
+   "emailCopied": "郵箱已複製",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "古蘭經",
+   "hUnit": "小時",
+   "minUnit": "分",
+   "jumuahPopText": "是時候誦讀〈山洞章〉了",
+   "rateApp": "為應用程式評分",
+   "aiCardOpen": "開啟",
+   "guestTitle": "登入您的帳戶",
+   "guestSub": "避免遺失：",
+   "guestBm": "所有裝置上的書籤",
+   "guestMp3": "喜愛的誦讀者與章節",
+   "guestProgress": "閱讀進度",
+   "guestAi": "可訂閱 AI 助理",
+   "jumuahPopTitle": "主麻！",
+   "favAdded": "已加入書籤",
+   "favRemoved": "已從書籤移除",
+   "dlDone": "已下載：{name}",
+   "dlStarted": "開始下載：{n}",
+   "deletedN": "已刪除：{n}"
+  },
+  "place": {
+   "Мекканская": "麥加",
+   "Мединская": "麥地那"
+  },
+  "reader": {
+   "note": "筆記",
+   "copy": "複製",
+   "audio": "音訊",
+   "noteAdded": "已新增筆記",
+   "noteRemoved": "已刪除筆記",
+   "copied": "已複製經文",
+   "notReady": "本章正在準備中",
+   "ayahBg": "經文背景",
+   "bg_white": "白色",
+   "bg_sepia": "棕褐色",
+   "bg_grey": "灰色",
+   "bg_night": "夜間",
+   "bg_black": "黑色",
+   "allSurahs": "全部章",
+   "bookmarks": "書籤",
+   "empty": "這裡還沒有內容",
+   "auto": "自動",
+   "close": "關閉",
+   "whole": "連續",
+   "byPages": "分頁",
+   "quranFull": "完整古蘭經",
+   "translationMode": "譯文",
+   "mode": "模式",
+   "pages": "頁",
+   "font": "字型",
+   "reciter": "誦讀者",
+   "all": "全部",
+   "ready": "就緒",
+   "continue": "繼續閱讀",
+   "startReading": "開始閱讀",
+   "bookmarksLow": "書籤",
+   "preparing": "準備中",
+   "home": "首頁",
+   "audioError": "無法載入音訊",
+   "aaDownloadQ": "下載這位誦讀者的全部經文音訊？這會佔用大量空間。",
+   "aaDeleteQ": "刪除這位誦讀者已下載的經文音訊？",
+   "aaError": "無法下載音訊。請檢查網路連線。",
+   "aaOffline": "離線",
+   "copiedShort": "已複製",
+   "hintAyah": "點按節號",
+   "hintAyahSub": "書籤、複製、音訊"
+  },
+  "ai_chat": {
+   "left": "今天還剩 {n} 個問題",
+   "hint": "提問",
+   "choose": "這節經文需要我解釋什麼？",
+   "c_tafsir": "經注",
+   "c_tajwid": "誦讀規則",
+   "q_tajwid": "請按誦讀規則（泰吉威德）分析這節經文：出現了哪些規則，在哪些單詞中，以及應如何正確誦讀。",
+   "q_explain": "請依據可靠的經註解釋這節經文的含義，並說明你所依據的來源。",
+   "c_explain": "解釋經文",
+   "c_context": "背景",
+   "c_surah": "關於本章",
+   "c_themes": "主要主題",
+   "needPremium": "AI 助手屬於高階版功能",
+   "subscribe": "訂閱",
+   "copy": "複製",
+   "copied": "已複製",
+   "error": "未能獲得回答。請重試。",
+   "leftShort": "剩餘：{n}",
+   "history": "歷史",
+   "backToChat": "對話",
+   "newChat": "新對話",
+   "noChats": "暫無已儲存的對話",
+   "expand": "全屏",
+   "collapse": "收起",
+   "ayahWord": "節",
+   "aiNote": "AI 可能出錯。請查閱經注，並請教學者。"
+  },
+  "ai_history": {
+   "history": "歷史",
+   "bills": "收據",
+   "deleteAll": "全部刪除",
+   "deleteAllText": "刪除全部提問歷史？此操作無法撤銷。",
+   "emptyHistory": "暫無 AI 提問",
+   "emptyBills": "暫無付款",
+   "paid": "已付款",
+   "managePlay": "在 Google Play 中管理"
+  },
+  "mp3": {
+   "reciters": "誦讀者",
+   "all": "全部",
+   "listen": "收聽各章",
+   "pickSurah": "請在下方選擇一章",
+   "notAvailable": "這位誦讀者沒有此章",
+   "loading": "正在載入誦讀者…",
+   "playError": "無法播放音訊",
+   "retry": "重試",
+   "searchReciter": "搜尋誦讀者",
+   "shuffle": "隨機",
+   "repeat": "重複本章",
+   "download": "下載",
+   "downloadError": "無法下載本章",
+   "deleteDownload": "從這部手機中移除已下載的章？",
+   "delete": "移除",
+   "cancel": "取消",
+   "surahsShort": "章",
+   "reciter": "誦讀者",
+   "surahs": "章",
+   "downloadAllQ": "下載這位誦讀者的全部章？這會佔用大量空間。",
+   "deleteAllQ": "刪除這位誦讀者已下載的章？",
+   "size": "大小",
+   "allSurahsN": "全部章",
+   "left": "待下載",
+   "sizeUnknown": "無法獲取大小",
+   "noNet": "沒有網路連線",
+   "noNetHint": "離線時只能使用已下載的章",
+   "more": "更多"
+  },
+  "premium": {
+   "title": "帶 AI 助手的高階版",
+   "perDay": "每天問題數",
+   "period": "期限",
+   "p_day": "天",
+   "p_week": "周",
+   "p_2weeks": "2 周",
+   "p_month": "月",
+   "p_6months": "6 個月",
+   "p_year": "年",
+   "per_week": "每週",
+   "per_month": "每月",
+   "per_6months": "每 6 個月",
+   "per_year": "每年",
+   "total": "共 {n} 個問題 · 每 100 個問題 {p}",
+   "buy": "以 {p} 獲取",
+   "renew": "自動續訂。可隨時在 Google Play 中取消。",
+   "pending": "付款處理中。高階版將自動開啟。",
+   "notDone": "購買未完成",
+   "forAccount": "高階版將關聯到帳戶：",
+   "transferTitle": "訂閱在另一個帳戶上",
+   "transferText": "此訂閱已付款，但關聯的是應用的另一個帳戶。要把高階版轉移到當前帳戶嗎？另一個帳戶上的 AI 助手將被關閉。",
+   "transferYes": "轉移",
+   "transferNo": "取消",
+   "linkHere": "關聯到此帳戶",
+   "subscribed": "已訂閱",
+   "alreadyOwned": "你已擁有此套餐"
+  },
+  "profile": {
+   "signIn": "登入",
+   "profile": "個人資料",
+   "guestTitle": "你尚未登入",
+   "aiTitle": "AI 助手",
+   "aiSub": "關於經文和單詞的解釋與解答",
+   "cancelSub": "取消訂閱",
+   "deleteProfile": "刪除個人資料",
+   "deleteQ": "刪除個人資料？",
+   "cancelSubQ": "取消訂閱？",
+   "keepSub": "保留",
+   "toCancel": "是，取消",
+   "cancel": "返回",
+   "delete": "刪除",
+   "signOut": "退出登入",
+   "subBlockTitle": "請先取消訂閱",
+   "subBlockText": "你有一個自動續訂的高階版訂閱。刪除帳戶並不會取消它：Google Play 仍會繼續扣費。請先在 Google Play 中取消訂閱，然後再刪除帳戶。",
+   "delWillTitle": "將被永久刪除：",
+   "delBookmarks": "書籤",
+   "delProgress": "閱讀進度",
+   "delAiHistory": "AI 歷史",
+   "delSubNote": "這不會取消你的 Google Play 訂閱。",
+   "subNextTitle": "接下來會發生什麼：",
+   "subOpensPlay": "將開啟 Google Play",
+   "subWorksUntil": "高階版可使用到期限結束",
+   "subNoCharges": "不會產生新的扣費"
+  },
+  "onboarding": {
+   "lang": "語言",
+   "terms": "繼續即表示你接受《使用條款》和《隱私政策》",
+   "soon": "Google 登入即將推出",
+   "netError": "無網路。語言未下載。請聯網後重試",
+   "retry": "重試",
+   "loading": "正在載入語言…",
+   "failed": "登入失敗。請重試",
+   "offTitle": "下載全部內容以便離線閱讀？",
+   "offText": "您所選語言的文字會儲存在手機上。以後也可以在設定的語言選擇中下載。",
+   "offNow": "正在下載…"
+  },
+  "legal": {
+   "terms": "條款",
+   "privacy": "隱私",
+   "offline": "無法載入。請檢查網路連線後重試。"
+  },
+  "recite": {
+   "mode_voice": "背誦",
+   "voiceTap": "點按並誦讀",
+   "voiceListening": "正在聆聽",
+   "voiceLoading": "正在載入模型…",
+   "voiceNoStt": "語音識別不可用。請在下方下載模型。",
+   "voiceNoArabic": "未安裝阿拉伯語語音輸入。請在下方下載模型。",
+   "voiceMic": "沒有麥克風許可權。請在手機設定中允許。",
+   "voiceLoad": "無法啟動識別。請重試。",
+   "voiceUseSystem": "使用系統識別",
+   "voiceErr": "錯誤",
+   "voiceDone": "完成",
+   "tileErr": "錯誤",
+   "tileTime": "時間",
+   "tileHints": "提示",
+   "repeat": "複習",
+   "asrLog": "識別日誌",
+   "asrCopy": "複製",
+   "modelTitle": "精確識別誦讀",
+   "modelSub": "古蘭經模型，60 MB。可離線使用",
+   "modelDownload": "下載",
+   "modelCancel": "取消",
+   "modelDelete": "刪除",
+   "modelReady": "模型已安裝",
+   "modelError": "下載失敗。請檢查網路連線",
+   "surahOf": "第 {n} 章，共 {t} 章",
+   "pageOf": "第 {p} 頁，共 {n} 頁",
+   "voiceNoNet": "無網路。請在設定中下載古蘭經模型：它可離線使用。",
+   "reciteClose": "關閉",
+   "hint_read": "請出聲誦讀",
+   "hint_readSub": "文字已隱藏。你誦讀時單詞會逐個出現。",
+   "hint_hint": "點按節號",
+   "hint_hintSub": "提示：下一個單詞會短暫顯示。",
+   "hint_err": "錯誤：重讀本節",
+   "hint_errSub": "經文再次隱藏。請從頭誦讀。",
+   "hint_start": "開始"
+  },
+  "rate": {
+   "title": "為 Qurb 應用評分",
+   "cancel": "取消"
+  },
+  "deen": {
+   "addError": "此檔案不適用。請選擇30MB以內的MP3、M4A或WAV",
+   "appNews": "應用程式消息",
+   "azanLow": "宣禮",
+   "azanVoice": "宣禮聲音",
+   "azkarAfter": "禮拜後的記念詞",
+   "azkarBig": "全屏",
+   "azkarClose": "關閉",
+   "azkarOfDay": "每日記念詞",
+   "azkarSmall": "收起",
+   "azkarVoice": "記念詞聲音",
+   "before": "提前提醒",
+   "categories": "分類",
+   "chooseCityHint": "選擇城市以查看時間表",
+   "city": "城市",
+   "cityAuto": "自動定位",
+   "cityAutoSub": "根據手機位置",
+   "cityFind": "自動定位",
+   "cityLocating": "正在定位…",
+   "cityNone": "未選擇城市",
+   "clear": "清除",
+   "copied": "已複製",
+   "date": "日期",
+   "dayFew": "天",
+   "dayMany": "天",
+   "dayOne": "天",
+   "day_memo": "紀念",
+   "day_must": "主命",
+   "day_want": "可嘉",
+   "days": "重要日子",
+   "daysHint": "日期為推算，公布的日子可能相差一兩天",
+   "days_fast": "齋戒",
+   "days_holiday": "節日",
+   "days_special": "特殊",
+   "done": "已讀",
+   "duaOfDay": "每日杜阿",
+   "duaVoice": "杜阿聲音",
+   "favs": "書籤",
+   "find_all": "全部",
+   "find_azkar": "記念詞",
+   "find_dua": "杜阿",
+   "find_name": "真主的99個尊名",
+   "find_surah": "章",
+   "fixMin": "調整（分鐘）",
+   "fixReset": "重新開始",
+   "fullMeaning": "完整含義",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "隱藏翻譯",
+   "high": "高緯度規則",
+   "high_auto": "自動",
+   "high_auto_s": "",
+   "high_middle": "午夜",
+   "high_middle_s": "",
+   "high_seventh": "夜晚的七分之一",
+   "high_seventh_s": "",
+   "hijri": "回曆1月|回曆2月|回曆3月|回曆4月|回曆5月|回曆6月|回曆7月|回曆8月|回曆9月|回曆10月|回曆11月|回曆12月",
+   "holyDo": "做什麼",
+   "holyText": "看看這一天要做什麼。之後可在消息中找到",
+   "holyToday": "今天",
+   "hourShort": "小時",
+   "iqMin": "宣禮後成拜（分鐘）",
+   "iqVoice": "成拜詞聲音",
+   "iqamahLow": "成拜詞",
+   "iqamahName": "成拜詞",
+   "jumaIn": "主麻:",
+   "jumaToday": "主麻: 今天",
+   "jumaTomorrow": "主麻: 明天",
+   "kind_azkar": "記念詞",
+   "kind_dua": "杜阿",
+   "kind_name": "真主的99個尊名",
+   "kind_surah": "章",
+   "listen": "收聽",
+   "madhab": "教法學派（晡禮時間）",
+   "madhabHanafi": "哈乃斐",
+   "madhabOther": "其他",
+   "md": "{m}{d}日",
+   "method": "計算方法",
+   "minShort": "分",
+   "minus": "−",
+   "modeOff": "關閉",
+   "modeSound": "聲音",
+   "modeVibrate": "震動",
+   "months": "1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月",
+   "monthsOf": "1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月",
+   "monthsShort": "1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月",
+   "n_azkar": "記念詞",
+   "n_azkar_s": "螢幕中央的清單",
+   "n_dua": "宣禮後的杜阿",
+   "n_dua_s": "宣禮後5秒",
+   "n_wake": "晨禮叫醒",
+   "n_wake_s": "像鬧鐘一樣，靜音時也會響",
+   "nameOfDay": "每日尊名",
+   "names": "真主的99個尊名",
+   "navNames": "99 尊名",
+   "needCity": "未確定城市，宣禮不會響起。點擊定位",
+   "news": "消息",
+   "noCity": "暫無此城市。請選擇最近的大城市",
+   "noFavAzkar": "這裡還沒有內容",
+   "noFavs": "這裡還沒有內容",
+   "noSignIn": "暫不支援Google登入",
+   "nothing": "未找到",
+   "now": "現在",
+   "ntfAzkarBody": "點擊開啟清單",
+   "ntfDuaBody": "請唸宣禮後的杜阿",
+   "ntfDuaTitle": "宣禮後的杜阿",
+   "ntfIqBody": "該起立禮拜了",
+   "ntfPrayBody": "禮拜時間到了",
+   "ntfWakeBody": "晨禮時間。禮拜勝於睡眠",
+   "off": "關閉",
+   "pdfError": "無法建立PDF",
+   "pdf_print": "列印",
+   "pdf_save": "下載",
+   "pdf_share": "分享",
+   "permExact": "點擊允許精確鬧鐘，以便準時宣禮",
+   "permNotify": "通知被封鎖。點擊允許",
+   "placeTitle": "位置",
+   "place_denied": "沒有位置權限。請在手機設定中允許",
+   "place_none": "無法確定位置。請稍後再試",
+   "place_off": "定位已關閉。請開啟後重試",
+   "play": "收聽",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "禮拜時間",
+   "prayTimesMenu": "禮拜時間",
+   "prayers": "晨禮,晌禮,晡禮,昏禮,宵禮",
+   "qibla": "朝向羅盤",
+   "refresh": "重新整理",
+   "remTitle": "提醒",
+   "reset": "重新開始",
+   "savedAzkar": "書籤",
+   "savedDua": "書籤",
+   "savedPdf": "PDF已儲存到下載",
+   "scheduleView": "時間表樣式",
+   "search": "搜尋",
+   "searchCity": "搜尋城市",
+   "searchDua": "搜尋",
+   "searchHint": "搜尋",
+   "searchName": "搜尋尊名",
+   "set_pray": "禮拜",
+   "set_sound": "聲音",
+   "set_view": "外觀",
+   "showTr": "顯示翻譯",
+   "soundOwn": "您的檔案",
+   "startApp": "開始",
+   "stop": "停止",
+   "sunrise": "日出",
+   "surahOfDay": "每日章節",
+   "tab_month": "月",
+   "tab_week": "周",
+   "tab_year": "年",
+   "thisWeek": "本週",
+   "timeFormat": "時間格式",
+   "today": "今天",
+   "trLoading": "正在載入譯文…",
+   "trOffline": "無網路：譯文未載入",
+   "trRetry": "譯文未載入。點擊重試",
+   "tzHint": "",
+   "untilIqamah": "成拜詞:",
+   "untilNext": "禮拜時間",
+   "vAdd": "加入自己的",
+   "vBuiltIn": "內建",
+   "vDownload": "下載",
+   "vError": "下載失敗。請檢查網路連線",
+   "vNet": "未下載",
+   "vRemove": "刪除",
+   "vSaved": "已下載",
+   "viewCards": "卡片",
+   "viewList": "清單",
+   "volAzan": "宣禮",
+   "volDua": "杜阿",
+   "volHint": "100%為手機通知音量",
+   "volRem": "提醒",
+   "volTitle": "音量",
+   "weekdays": "週一|週二|週三|週四|週五|週六|週日",
+   "whatToDo": "做什麼",
+   "wall": "桌布",
+   "wall_none": "無",
+   "wall_lights": "光點",
+   "wall_clouds": "雲",
+   "wall_stars": "星星",
+   "wall_rain": "雨",
+   "wall_snow": "雪",
+   "wall_net": "網路",
+   "wall_auto": "動態",
+   "wall_auto_s": "每次開啟應用都換下一張桌布",
+   "n_screen": "宣禮的顯示方式",
+   "n_screen_s": "手機鎖定時開啟，可用側鍵調節音量",
+   "permFull": "若要在鎖定的手機上顯示宣禮畫面，請允許全螢幕通知。點按此處",
+   "azanOff": "關閉",
+   "n_show_n": "通知",
+   "n_show_a": "像鬧鐘一樣",
+   "m_mwl": "世界穆斯林聯盟",
+   "m_karachi": "喀拉蚩",
+   "m_egypt": "埃及",
+   "m_makkah": "烏姆古拉，麥加",
+   "m_isna": "北美（ISNA）",
+   "m_russia": "俄羅斯（16° / 15°）"
+  },
+  "holy": {
+   "fitr.todo": "Pay zakat al-fitr before the Eid prayer.\nDo ghusl and put on your best clean clothes.\nBefore the prayer eat an odd number of dates or something sweet.\nGo to the Eid prayer saying takbir on the way.\nGreet your family, visit relatives, make peace with those you have quarrelled with.\nFasting on this day is not allowed.",
+   "adha.todo": "Do ghusl and put on your best clean clothes.\nIt is better not to eat before the Eid prayer.\nGo to the Eid prayer saying takbir aloud.\nAfter the prayer offer the qurban if you are able.\nShare the meat: for yourself, your relatives and those in need.\nFasting on this day is not allowed.",
+   "tashriq.todo": "Days of eating, drinking and remembering Allah — fasting is not allowed.\nAfter every obligatory prayer say the takbir at-tashriq.\nThe qurban can be offered until sunset on the third day of Eid.",
+   "lastten.todo": "Seek the Night of Decree, especially in the odd nights.\nStand in night prayers and read the Quran.\nSay the dua: “Allahumma innaka ‘afuwwun tuhibbul-‘afwa fa‘fu ‘anni”.\nPerform i‘tikaf in the mosque if you are able.\nGive more sadaqah.",
+   "dhulhijja.todo": "The best days of the year: more good deeds, dhikr and sadaqah.\nFast on these days, especially on the Day of Arafah.\nSay takbir, tahlil and tahmid often.\nWhoever intends to offer qurban should not cut hair or nails until the qurban.",
+   "shaban.todo": "The Prophet ﷺ fasted in Sha‘ban more than in other months.\nMake up missed fasts of Ramadan.\nPrepare for Ramadan: read more Quran and make dua.",
+   "ramadan.todo": "Fast every day from dawn to sunset.\nMake the intention to fast at night, eat suhur before dawn.\nBreak the fast right after sunset, preferably with dates or water.\nPray tarawih, read the Quran.\nGuard your tongue and deeds, give more sadaqah.",
+   "white.todo": "Recommended fast on the 13th, 14th and 15th of the lunar month.\nThree days of fasting every month are like fasting the whole year.",
+   "shawwal.todo": "Fast six days in the month of Shawwal after Eid.\nIn a row or separately, until the end of Shawwal.\nRamadan and six days of Shawwal are like fasting the whole year.",
+   "arafah.todo": "Fast if you are not on Hajj: the fast expiates the sins of the past and the coming year.\nMake more dua — the best dua is the dua on the Day of Arafah.\nStart the takbir at-tashriq from the Fajr prayer.",
+   "ashura.todo": "Fast on this day: the fast expiates the sins of the past year.\nIt is recommended to add a fast on the 9th or 11th of Muharram.\nBe more generous to your family.",
+   "monday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "thursday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "fitr": "開齋節",
+   "adha": "古爾邦節",
+   "tashriq": "曬肉日",
+   "lastten": "最後十夜",
+   "dhulhijja": "都爾黑哲月前十日",
+   "shaban": "舍爾巴尼月開始",
+   "ramadan": "齋月開始",
+   "white": "月明日",
+   "shawwal": "閃瓦魯月六日齋",
+   "arafah": "阿拉法日",
+   "ashura": "阿舒拉日",
+   "monday": "週一齋戒",
+   "thursday": "週四齋戒"
+  },
+  "allah": {
+   "n1": "The Most Gracious",
+   "n2": "The Most Merciful",
+   "n3": "The King",
+   "n4": "The Most Holy",
+   "n5": "The Source of Peace",
+   "n6": "The Giver of Security",
+   "n7": "The Guardian",
+   "n8": "The Almighty",
+   "n9": "The Compeller",
+   "n10": "The Supreme in Greatness",
+   "n11": "The Creator",
+   "n12": "The Maker",
+   "n13": "The Fashioner",
+   "n14": "The Ever-Forgiving",
+   "n15": "The All-Subduer",
+   "n16": "The Bestower",
+   "n17": "The Provider",
+   "n18": "The Opener, the Judge",
+   "n19": "The All-Knowing",
+   "n20": "The Withholder",
+   "n21": "The Extender",
+   "n22": "The Abaser",
+   "n23": "The Exalter",
+   "n24": "The Giver of Honour",
+   "n25": "The Giver of Dishonour",
+   "n26": "The All-Hearing",
+   "n27": "The All-Seeing",
+   "n28": "The Judge",
+   "n29": "The Just",
+   "n30": "The Subtle, the Kind",
+   "n31": "The All-Aware",
+   "n32": "The Forbearing",
+   "n33": "The Magnificent",
+   "n34": "The All-Forgiving",
+   "n35": "The Appreciative",
+   "n36": "The Most High",
+   "n37": "The Most Great",
+   "n38": "The Preserver",
+   "n39": "The Sustainer",
+   "n40": "The Reckoner",
+   "n41": "The Majestic",
+   "n42": "The Generous",
+   "n43": "The Watchful",
+   "n44": "The Responsive",
+   "n45": "The All-Encompassing",
+   "n46": "The All-Wise",
+   "n47": "The Loving",
+   "n48": "The Glorious",
+   "n49": "The Resurrector",
+   "n50": "The Witness",
+   "n51": "The Truth",
+   "n52": "The Trustee",
+   "n53": "The Most Strong",
+   "n54": "The Firm",
+   "n55": "The Protecting Friend",
+   "n56": "The Praiseworthy",
+   "n57": "The Accounter",
+   "n58": "The Originator",
+   "n59": "The Restorer",
+   "n60": "The Giver of Life",
+   "n61": "The Bringer of Death",
+   "n62": "The Ever-Living",
+   "n63": "The Self-Subsisting Sustainer",
+   "n64": "The Self-Sufficient Finder",
+   "n65": "The Noble",
+   "n66": "The One",
+   "n67": "The Unique",
+   "n68": "The Eternal Refuge",
+   "n69": "The Able",
+   "n70": "The All-Powerful",
+   "n71": "The Expediter",
+   "n72": "The Delayer",
+   "n73": "The First",
+   "n74": "The Last",
+   "n75": "The Manifest",
+   "n76": "The Hidden",
+   "n77": "The Governor",
+   "n78": "The Most Exalted",
+   "n79": "The Source of Goodness",
+   "n80": "The Accepter of Repentance",
+   "n81": "The Avenger",
+   "n82": "The Pardoner",
+   "n83": "The Most Kind",
+   "n84": "Owner of All Sovereignty",
+   "n85": "Owner of Majesty and Honour",
+   "n86": "The Equitable",
+   "n87": "The Gatherer",
+   "n88": "The Self-Sufficient",
+   "n89": "The Enricher",
+   "n90": "The Preventer",
+   "n91": "The Creator of Harm",
+   "n92": "The Creator of Good",
+   "n93": "The Light",
+   "n94": "The Guide",
+   "n95": "The Incomparable Originator",
+   "n96": "The Everlasting",
+   "n97": "The Inheritor",
+   "n98": "The Guide to the Right Path",
+   "n99": "The Most Patient",
+   "x1": "此名表明安拉的慈憫廣大，涵蓋祂的一切被造物。",
+   "x2": "此名表明安拉對眾僕的慈愛。祂以慈愛引導他們，並襄助他們順從祂。",
+   "x3": "萬物的權柄歸安拉所有，一切被造物都在祂的治理之下。",
+   "x4": "安拉超絕一切缺陷，理應受到讚頌。",
+   "x5": "安拉在本體、屬性和行為上都沒有任何缺陷。",
+   "x6": "其含義之一是：被造物不會受到祂的不義對待。安拉不虧待任何人。",
+   "x7": "安拉監護祂的被造物，並見證他們的行為。",
+   "x8": "安拉擁有完全的大能，誰也無法勝過祂。",
+   "x9": "一切被造物都服從安拉的大能，祂扶助軟弱無力的人。",
+   "x10": "偉大與尊嚴歸於安拉，祂超絕缺陷與不義。",
+   "src1": "出處：伊本·巴茲《認主獨一書》註釋",
+   "src2": "出處：伊本·凱西爾與賽爾迪對 59:23 的經註"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

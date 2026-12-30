@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "Traži suru…",
+   "prev": "‹  Prethodna",
+   "next": "Sljedeća  ›",
+   "surah": "SURA",
+   "ayah": "Ajet",
+   "settings": "Postavke",
+   "showTranslation": "Prikaži prijevod",
+   "showTranslit": "Prikaži transkripciju",
+   "arFontSize": "Veličina arapskog fonta",
+   "trFontSize": "Veličina fonta prijevoda",
+   "translitSize": "Veličina transkripcije",
+   "white": "Bijela",
+   "appLang": "Jezik aplikacije",
+   "done": "Gotovo",
+   "notes": "Bilješke",
+   "noNotes": "Još nema bilježaka",
+   "offlineReady": "Preuzeto · dostupno bez interneta",
+   "offlineDelete": "Izbriši",
+   "offlineError": "Preuzimanje nije uspjelo. Provjerite internetsku vezu.",
+   "ayahOne": "ajet",
+   "ayahFew": "ajeta",
+   "ayahMany": "ajeta",
+   "pluralRule": "ru",
+   "contactDev": "Kontaktirajte razvojnog programera",
+   "contactMail": "E-pošta",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Kasnije",
+   "jumuahRead": "Čitaj",
+   "emailCopied": "E-adresa kopirana",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Kur’an",
+   "hUnit": "h",
+   "minUnit": "min",
+   "jumuahPopText": "Vrijeme je za čitanje sure El-Kehf",
+   "rateApp": "Ocijenite aplikaciju",
+   "aiCardOpen": "Otvori",
+   "guestTitle": "Prijavite se na račun",
+   "guestSub": "Da ne izgubite:",
+   "guestBm": "Oznake na svim uređajima",
+   "guestMp3": "Omiljeni učači i sure",
+   "guestProgress": "Napredak čitanja",
+   "guestAi": "Pristup pretplati na AI asistenta",
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Dodano u oznake",
+   "favRemoved": "Uklonjeno iz oznaka",
+   "dlDone": "Preuzeto: {name}",
+   "dlStarted": "Preuzimanje je počelo: {n}",
+   "deletedN": "Izbrisano: {n}"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Bilješka",
+   "copy": "Kopiraj",
+   "audio": "Zvuk",
+   "noteAdded": "Bilješka dodana",
+   "noteRemoved": "Bilješka uklonjena",
+   "copied": "Ajet kopiran",
+   "notReady": "Ova sura je u pripremi",
+   "ayahBg": "Pozadina ajeta",
+   "bg_white": "Bijela",
+   "bg_sepia": "Sepija",
+   "bg_grey": "Siva",
+   "bg_night": "Noćna",
+   "bg_black": "Crna",
+   "allSurahs": "Sve sure",
+   "bookmarks": "Oznake",
+   "empty": "Ovdje još nema ničega",
+   "auto": "Automatski",
+   "close": "Zatvori",
+   "whole": "Neprekinuto",
+   "byPages": "Po stranicama",
+   "quranFull": "Cijeli Kur'an",
+   "translationMode": "Prijevod",
+   "mode": "Način",
+   "pages": "Stranice",
+   "font": "Font",
+   "reciter": "Učač",
+   "all": "Sve",
+   "ready": "Spremno",
+   "continue": "Nastavi čitati",
+   "startReading": "Počni čitati",
+   "bookmarksLow": "Oznake",
+   "preparing": "U pripremi",
+   "home": "Početna",
+   "audioError": "Zvuk se nije mogao učitati",
+   "aaDownloadQ": "Preuzeti zvuk svih ajeta ovog učača? Zauzima puno prostora.",
+   "aaDeleteQ": "Izbrisati preuzeti zvuk ajeta ovog učača?",
+   "aaError": "Zvuk se nije mogao preuzeti. Provjerite vezu.",
+   "aaOffline": "izvan mreže",
+   "copiedShort": "Kopirano",
+   "hintAyah": "Dodirnite broj ajeta",
+   "hintAyahSub": "Oznaka, kopiranje, zvuk"
+  },
+  "ai_chat": {
+   "left": "Danas preostalo pitanja: {n}",
+   "hint": "Pitaj",
+   "choose": "Što da objasnim u ovom ajetu?",
+   "c_tafsir": "Tefsir",
+   "c_tajwid": "Tedžvid",
+   "q_tajwid": "Analiziraj ovaj ajet prema pravilima tedžvida: koja se pravila pojavljuju, u kojim riječima i kako ih pravilno učiti.",
+   "q_explain": "Objasni značenje ovog ajeta na temelju pouzdanih tefsira i navedi izvore na koje se oslanjaš.",
+   "c_explain": "Objasni ajet",
+   "c_context": "Kontekst",
+   "c_surah": "O ovoj suri",
+   "c_themes": "Glavne teme",
+   "needPremium": "AI pomoćnik dio je Premiuma",
+   "subscribe": "Pretplati se",
+   "copy": "Kopiraj",
+   "copied": "Kopirano",
+   "error": "Odgovor nije dobiven. Pokušajte ponovno.",
+   "leftShort": "Preostalo: {n}",
+   "history": "Povijest",
+   "backToChat": "Chat",
+   "newChat": "Novi chat",
+   "noChats": "Još nema spremljenih chatova",
+   "expand": "Cijeli zaslon",
+   "collapse": "Sažmi",
+   "ayahWord": "ajet",
+   "aiNote": "AI može pogriješiti. Provjerite u tefsiru i obratite se učenjaku."
+  },
+  "ai_history": {
+   "history": "Povijest",
+   "bills": "Računi",
+   "deleteAll": "Izbriši sve",
+   "deleteAllText": "Izbrisati cijelu povijest upita? To se ne može poništiti.",
+   "emptyHistory": "Još nema upita AI-ju",
+   "emptyBills": "Još nema plaćanja",
+   "paid": "Plaćeno",
+   "managePlay": "Upravljaj u Google Playu"
+  },
+  "mp3": {
+   "reciters": "Učači",
+   "all": "Svi",
+   "listen": "Slušaj sure",
+   "pickSurah": "Odaberite suru u nastavku",
+   "notAvailable": "Nema kod ovog učača",
+   "loading": "Učitavanje učača…",
+   "playError": "Zvuk se nije mogao reproducirati",
+   "retry": "Pokušaj ponovno",
+   "searchReciter": "Traži učača",
+   "shuffle": "Nasumično",
+   "repeat": "Ponavljaj suru",
+   "download": "Preuzmi",
+   "downloadError": "Sura se nije mogla preuzeti",
+   "deleteDownload": "Ukloniti preuzetu suru s ovog telefona?",
+   "delete": "Ukloni",
+   "cancel": "Odustani",
+   "surahsShort": "sura",
+   "reciter": "Učač",
+   "surahs": "Sure",
+   "downloadAllQ": "Preuzeti sve sure ovog učača? Zauzima puno prostora.",
+   "deleteAllQ": "Izbrisati preuzete sure ovog učača?",
+   "size": "Veličina",
+   "allSurahsN": "Sve sure",
+   "left": "Preostalo za preuzimanje",
+   "sizeUnknown": "Veličina se nije mogla utvrditi",
+   "noNet": "Nema internetske veze",
+   "noNetHint": "Bez interneta dostupne su samo preuzete sure",
+   "more": "Više"
+  },
+  "premium": {
+   "title": "Premium s AI pomoćnikom",
+   "perDay": "Pitanja dnevno",
+   "period": "RAZDOBLJE",
+   "p_day": "Dan",
+   "p_week": "Tjedan",
+   "p_2weeks": "2 tjedna",
+   "p_month": "Mjesec",
+   "p_6months": "6 mjeseci",
+   "p_year": "Godina",
+   "per_week": "tjedno",
+   "per_month": "mjesečno",
+   "per_6months": "za 6 mjeseci",
+   "per_year": "godišnje",
+   "total": "Ukupno pitanja: {n} · {p} za 100 pitanja",
+   "buy": "Uzmi za {p}",
+   "renew": "Obnavlja se automatski. Otkažite bilo kada u Google Playu.",
+   "pending": "Plaćanje se obrađuje. Premium će se uključiti automatski.",
+   "notDone": "Kupnja nije dovršena",
+   "forAccount": "Premium će biti povezan s računom:",
+   "transferTitle": "Pretplata je na drugom računu",
+   "transferText": "Ova je pretplata plaćena, ali povezana s drugim računom aplikacije. Prebaciti Premium na trenutačni račun? Na drugom računu AI pomoćnik bit će isključen.",
+   "transferYes": "Prebaci",
+   "transferNo": "Odustani",
+   "linkHere": "Poveži s ovim računom",
+   "subscribed": "Pretplaćeno",
+   "alreadyOwned": "Već imate ovaj plan"
+  },
+  "profile": {
+   "signIn": "Prijava",
+   "profile": "Profil",
+   "guestTitle": "Niste prijavljeni",
+   "aiTitle": "AI pomoćnik",
+   "aiSub": "Objašnjenja i odgovori o ajetima i riječima",
+   "cancelSub": "Otkaži pretplatu",
+   "deleteProfile": "Izbriši profil",
+   "deleteQ": "Izbrisati profil?",
+   "cancelSubQ": "Otkazati pretplatu?",
+   "keepSub": "Zadrži",
+   "toCancel": "Da, otkaži",
+   "cancel": "Natrag",
+   "delete": "Izbriši",
+   "signOut": "Odjava",
+   "subBlockTitle": "Najprije otkažite pretplatu",
+   "subBlockText": "Imate pretplatu Premium koja se automatski obnavlja. Brisanje računa ne otkazuje je: Google Play bi vam i dalje naplaćivao. Otkažite pretplatu u Google Playu, a zatim možete izbrisati račun.",
+   "delWillTitle": "Bit će zauvijek izbrisano:",
+   "delBookmarks": "Oznake",
+   "delProgress": "Napredak čitanja",
+   "delAiHistory": "AI povijest",
+   "delSubNote": "Vaša pretplata na Google Playu time se ne otkazuje.",
+   "subNextTitle": "Što slijedi:",
+   "subOpensPlay": "Otvorit će se Google Play",
+   "subWorksUntil": "Premium radi do kraja razdoblja",
+   "subNoCharges": "Bez novih naplata"
+  },
+  "onboarding": {
+   "lang": "JEZIK",
+   "terms": "Nastavkom prihvaćate Uvjete i Pravila privatnosti",
+   "soon": "Prijava putem Googlea uskoro će biti dostupna",
+   "netError": "Nema interneta. Jezik nije preuzet. Povežite se i pokušajte ponovno",
+   "retry": "Pokušaj ponovno",
+   "loading": "Učitavanje jezika…",
+   "failed": "Prijava nije uspjela. Pokušajte ponovno",
+   "offTitle": "Preuzeti sve za čitanje bez interneta?",
+   "offText": "Tekstovi na vašem jeziku ostat će na telefonu. To možete učiniti i kasnije u postavkama, kod odabira jezika.",
+   "offNow": "Preuzimanje…"
+  },
+  "legal": {
+   "terms": "Uvjeti",
+   "privacy": "Privatnost",
+   "offline": "Učitavanje nije uspjelo. Provjerite internetsku vezu i pokušajte ponovno."
+  },
+  "recite": {
+   "mode_voice": "Napamet",
+   "voiceTap": "Dodirnite i učite",
+   "voiceListening": "Slušam",
+   "voiceLoading": "Učitavanje modela…",
+   "voiceNoStt": "Prepoznavanje govora nije dostupno. Preuzmite model u nastavku.",
+   "voiceNoArabic": "Arapski glasovni unos nije instaliran. Preuzmite model u nastavku.",
+   "voiceMic": "Nema pristupa mikrofonu. Dopustite ga u postavkama telefona.",
+   "voiceLoad": "Prepoznavanje se nije moglo pokrenuti. Pokušajte ponovno.",
+   "voiceUseSystem": "Koristi sustavsko prepoznavanje",
+   "voiceErr": "Pogreška",
+   "voiceDone": "Proučeno",
+   "tileErr": "pogreške",
+   "tileTime": "vrijeme",
+   "tileHints": "savjeti",
+   "repeat": "Ponovi",
+   "asrLog": "Dnevnik prepoznavanja",
+   "asrCopy": "Kopiraj",
+   "modelTitle": "Točno prepoznavanje učenja",
+   "modelSub": "Model za Kur'an, 60 MB. Radi bez interneta",
+   "modelDownload": "Preuzmi",
+   "modelCancel": "Odustani",
+   "modelDelete": "Izbriši",
+   "modelReady": "Model instaliran",
+   "modelError": "Preuzimanje nije uspjelo. Provjerite vezu",
+   "surahOf": "Sura {n} od {t}",
+   "pageOf": "Stranica {p} od {n}",
+   "voiceNoNet": "Nema interneta. Preuzmite model za Kur'an u Postavkama: radi bez interneta.",
+   "reciteClose": "Zatvori",
+   "hint_read": "Učite naglas",
+   "hint_readSub": "Tekst je skriven. Riječi se pojavljuju dok ih učite.",
+   "hint_hint": "Dodirnite broj ajeta",
+   "hint_hintSub": "Savjet: sljedeća riječ prikazuje se na trenutak.",
+   "hint_err": "Pogreška: ajet ispočetka",
+   "hint_errSub": "Ajet se ponovno skriva. Proučite ga od početka.",
+   "hint_start": "Počni"
+  },
+  "rate": {
+   "title": "Ocijenite aplikaciju Qurb",
+   "cancel": "Odustani"
+  },
+  "deen": {
+   "addError": "Ova datoteka ne odgovara. Odaberite MP3, M4A ili WAV do 30 MB",
+   "appNews": "Novosti aplikacije",
+   "azanLow": "Ezan",
+   "azanVoice": "Glas ezana",
+   "azkarAfter": "Zikrovi nakon molitve",
+   "azkarBig": "Cijeli zaslon",
+   "azkarClose": "Zatvori",
+   "azkarOfDay": "Zikr dana",
+   "azkarSmall": "Sažmi",
+   "azkarVoice": "Glas zikrova",
+   "before": "Podsjeti me ranije",
+   "categories": "Kategorije",
+   "chooseCityHint": "Odaberite grad za prikaz vremena",
+   "city": "Grad",
+   "cityAuto": "Odredi automatski",
+   "cityAutoSub": "Prema lokaciji telefona",
+   "cityFind": "Odredi automatski",
+   "cityLocating": "Određivanje…",
+   "cityNone": "Grad nije odabran",
+   "clear": "Očisti",
+   "copied": "Kopirano",
+   "date": "Datum",
+   "dayFew": "dana",
+   "dayMany": "dana",
+   "dayOne": "dan",
+   "day_memo": "Spomen",
+   "day_must": "Obvezno",
+   "day_want": "Preporučeno",
+   "days": "Važni dani",
+   "daysHint": "Datumi su izračunati. Objavljeni dan može se razlikovati dan-dva",
+   "days_fast": "Postovi",
+   "days_holiday": "Blagdani",
+   "days_special": "Posebni",
+   "done": "Pročitano",
+   "duaOfDay": "Dova dana",
+   "duaVoice": "Glas dove",
+   "favs": "Oznake",
+   "find_all": "Sve",
+   "find_azkar": "Zikrovi",
+   "find_dua": "Dova",
+   "find_name": "99 Allahovih imena",
+   "find_surah": "Sure",
+   "fixMin": "Prilagodba, minute",
+   "fixReset": "Počni ispočetka",
+   "fullMeaning": "Puno značenje",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Sakrij prijevod",
+   "high": "Pravilo visokih širina",
+   "high_auto": "Automatski",
+   "high_auto_s": "",
+   "high_middle": "Sredina noći",
+   "high_middle_s": "",
+   "high_seventh": "Sedmina noći",
+   "high_seventh_s": "",
+   "hijri": "Muh|Safer|Rebi I|Rebi II|Džum I|Džum II|Redžeb|Šaban|Ram|Ševal|Zul-k|Zul-h",
+   "holyDo": "Što činiti",
+   "holyText": "Pogledajte što činiti na ovaj dan. Kasnije ćete ga naći u Novostima",
+   "holyToday": "Danas",
+   "hourShort": "h",
+   "iqMin": "Ikamet nakon ezana, minute",
+   "iqVoice": "Glas ikameta",
+   "iqamahLow": "Ikamet",
+   "iqamahName": "Ikamet",
+   "jumaIn": "Džuma:",
+   "jumaToday": "Džuma: danas",
+   "jumaTomorrow": "Džuma: sutra",
+   "kind_azkar": "Zikrovi",
+   "kind_dua": "Dova",
+   "kind_name": "99 Allahovih imena",
+   "kind_surah": "Sure",
+   "listen": "Slušaj",
+   "madhab": "Mezheb (vrijeme Ikindije)",
+   "madhabHanafi": "Hanefijski",
+   "madhabOther": "Ostali",
+   "md": "{d}. {m}",
+   "method": "Metoda izračuna",
+   "minShort": "min",
+   "minus": "−",
+   "modeOff": "Isključeno",
+   "modeSound": "Zvuk",
+   "modeVibrate": "Vibracija",
+   "months": "Siječanj|Veljača|Ožujak|Travanj|Svibanj|Lipanj|Srpanj|Kolovoz|Rujan|Listopad|Studeni|Prosinac",
+   "monthsOf": "siječnja|veljače|ožujka|travnja|svibnja|lipnja|srpnja|kolovoza|rujna|listopada|studenoga|prosinca",
+   "monthsShort": "sij|velj|ožu|tra|svi|lip|srp|kol|ruj|lis|stu|pro",
+   "n_azkar": "Zikrovi",
+   "n_azkar_s": "Popis na sredini zaslona",
+   "n_dua": "Dova nakon ezana",
+   "n_dua_s": "5 sekundi nakon ezana",
+   "n_wake": "Probudi me za Sabah",
+   "n_wake_s": "Kao budilica, i u tihom načinu",
+   "nameOfDay": "Ime dana",
+   "names": "99 Allahovih imena",
+   "navNames": "99 Imena",
+   "needCity": "Grad nije poznat, ezan se neće oglasiti. Dodirnite za određivanje",
+   "news": "Novosti",
+   "noCity": "Ovog grada još nema. Odaberite najbliži veći grad",
+   "noFavAzkar": "Ovdje još nema ničega",
+   "noFavs": "Ovdje još nema ničega",
+   "noSignIn": "Prijava putem Googlea još nije dostupna",
+   "nothing": "Ništa nije pronađeno",
+   "now": "sada",
+   "ntfAzkarBody": "Dodirnite za otvaranje popisa",
+   "ntfDuaBody": "Proučite dovu nakon ezana",
+   "ntfDuaTitle": "Dova nakon ezana",
+   "ntfIqBody": "Vrijeme je za ustajanje na molitvu",
+   "ntfPrayBody": "Vrijeme je za molitvu",
+   "ntfWakeBody": "Vrijeme Sabaha. Molitva je bolja od sna",
+   "off": "Isključeno",
+   "pdfError": "PDF se nije mogao izraditi",
+   "pdf_print": "Ispiši",
+   "pdf_save": "Preuzmi",
+   "pdf_share": "Podijeli",
+   "permExact": "Dopustite točne alarme da ezan bude na vrijeme",
+   "permNotify": "Obavijesti su blokirane. Dodirnite za dopuštenje",
+   "placeTitle": "Lokacija",
+   "place_denied": "Nema pristupa lokaciji. Dopustite ga u postavkama",
+   "place_none": "Lokacija nije pronađena. Pokušajte kasnije",
+   "place_off": "Lokacija je isključena. Uključite je i pokušajte ponovno",
+   "play": "Slušaj",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Vremena molitve",
+   "prayTimesMenu": "Vremena molitve",
+   "prayers": "Sabah,Podne,Ikindija,Akšam,Jacija",
+   "qibla": "Kompas za kiblu",
+   "refresh": "Osvježi",
+   "remTitle": "Podsjetnici",
+   "reset": "Počni ispočetka",
+   "savedAzkar": "Oznake",
+   "savedDua": "Oznake",
+   "savedPdf": "PDF je spremljen u Preuzimanja",
+   "scheduleView": "Izgled rasporeda",
+   "search": "Traži",
+   "searchCity": "Traži grad",
+   "searchDua": "Traži",
+   "searchHint": "Traži",
+   "searchName": "Traži ime",
+   "set_pray": "Molitva",
+   "set_sound": "Zvuk",
+   "set_view": "Izgled",
+   "showTr": "Prikaži prijevod",
+   "soundOwn": "Vaša datoteka",
+   "startApp": "Započni",
+   "stop": "Zaustavi",
+   "sunrise": "Izlazak sunca",
+   "surahOfDay": "Sura dana",
+   "tab_month": "Mjesec",
+   "tab_week": "Tjedan",
+   "tab_year": "Godina",
+   "thisWeek": "Ovaj tjedan",
+   "timeFormat": "Format vremena",
+   "today": "danas",
+   "trLoading": "Učitavanje prijevoda…",
+   "trOffline": "Nema interneta: prijevod nije učitan",
+   "trRetry": "Prijevod nije učitan. Dodirnite za ponovni pokušaj",
+   "tzHint": "",
+   "untilIqamah": "Ikamet:",
+   "untilNext": "Vremena molitve",
+   "vAdd": "Dodaj svoj",
+   "vBuiltIn": "Ugrađeno",
+   "vDownload": "Preuzmi",
+   "vError": "Preuzimanje nije uspjelo. Provjerite vezu",
+   "vNet": "Nije preuzeto",
+   "vRemove": "Izbriši",
+   "vSaved": "Preuzeto",
+   "viewCards": "Kartice",
+   "viewList": "Popis",
+   "volAzan": "Ezan",
+   "volDua": "Dova",
+   "volHint": "100 % je glasnoća obavijesti telefona",
+   "volRem": "Podsjetnik",
+   "volTitle": "Glasnoća",
+   "weekdays": "pon|uto|sri|čet|pet|sub|ned",
+   "whatToDo": "Što činiti",
+   "wall": "Pozadina",
+   "wall_none": "Bez",
+   "wall_lights": "Svjetla",
+   "wall_clouds": "Oblaci",
+   "wall_stars": "Zvijezde",
+   "wall_rain": "Kiša",
+   "wall_snow": "Snijeg",
+   "wall_net": "Mreža",
+   "wall_auto": "Dinamične",
+   "wall_auto_s": "Pri svakom ulasku u aplikaciju sljedeća pozadina",
+   "n_screen": "Kako prikazati ezan",
+   "n_screen_s": "Otvara se kada je telefon zaključan. Glasnoća bočnim tipkama",
+   "permFull": "Kako bi se zaslon ezana otvarao na zaključanom telefonu, dopustite obavijesti preko cijelog zaslona. Dodirnite ovdje",
+   "azanOff": "Isključi",
+   "n_show_n": "Obavijest",
+   "n_show_a": "Kao alarm",
+   "m_mwl": "Svjetska muslimanska liga",
+   "m_karachi": "Karači",
+   "m_egypt": "Egipat",
+   "m_makkah": "Ummul-Kura, Meka",
+   "m_isna": "Sjeverna Amerika (ISNA)",
+   "m_russia": "Rusija (16° / 15°)"
+  },
+  "holy": {
+   "fitr.todo": "Pay zakat al-fitr before the Eid prayer.\nDo ghusl and put on your best clean clothes.\nBefore the prayer eat an odd number of dates or something sweet.\nGo to the Eid prayer saying takbir on the way.\nGreet your family, visit relatives, make peace with those you have quarrelled with.\nFasting on this day is not allowed.",
+   "adha.todo": "Do ghusl and put on your best clean clothes.\nIt is better not to eat before the Eid prayer.\nGo to the Eid prayer saying takbir aloud.\nAfter the prayer offer the qurban if you are able.\nShare the meat: for yourself, your relatives and those in need.\nFasting on this day is not allowed.",
+   "tashriq.todo": "Days of eating, drinking and remembering Allah — fasting is not allowed.\nAfter every obligatory prayer say the takbir at-tashriq.\nThe qurban can be offered until sunset on the third day of Eid.",
+   "lastten.todo": "Seek the Night of Decree, especially in the odd nights.\nStand in night prayers and read the Quran.\nSay the dua: “Allahumma innaka ‘afuwwun tuhibbul-‘afwa fa‘fu ‘anni”.\nPerform i‘tikaf in the mosque if you are able.\nGive more sadaqah.",
+   "dhulhijja.todo": "The best days of the year: more good deeds, dhikr and sadaqah.\nFast on these days, especially on the Day of Arafah.\nSay takbir, tahlil and tahmid often.\nWhoever intends to offer qurban should not cut hair or nails until the qurban.",
+   "shaban.todo": "The Prophet ﷺ fasted in Sha‘ban more than in other months.\nMake up missed fasts of Ramadan.\nPrepare for Ramadan: read more Quran and make dua.",
+   "ramadan.todo": "Fast every day from dawn to sunset.\nMake the intention to fast at night, eat suhur before dawn.\nBreak the fast right after sunset, preferably with dates or water.\nPray tarawih, read the Quran.\nGuard your tongue and deeds, give more sadaqah.",
+   "white.todo": "Recommended fast on the 13th, 14th and 15th of the lunar month.\nThree days of fasting every month are like fasting the whole year.",
+   "shawwal.todo": "Fast six days in the month of Shawwal after Eid.\nIn a row or separately, until the end of Shawwal.\nRamadan and six days of Shawwal are like fasting the whole year.",
+   "arafah.todo": "Fast if you are not on Hajj: the fast expiates the sins of the past and the coming year.\nMake more dua — the best dua is the dua on the Day of Arafah.\nStart the takbir at-tashriq from the Fajr prayer.",
+   "ashura.todo": "Fast on this day: the fast expiates the sins of the past year.\nIt is recommended to add a fast on the 9th or 11th of Muharram.\nBe more generous to your family.",
+   "monday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "thursday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "fitr": "Ramazanski bajram",
+   "adha": "Kurban-bajram",
+   "tashriq": "Dani tešrika",
+   "lastten": "Posljednjih 10 noći",
+   "dhulhijja": "10 dana zul-hidždžeta",
+   "shaban": "Početak šabana",
+   "ramadan": "Početak ramazana",
+   "white": "Bijeli dani",
+   "shawwal": "6 dana ševala",
+   "arafah": "Dan Arefata",
+   "ashura": "Dan ašure",
+   "monday": "Post ponedjeljkom",
+   "thursday": "Post četvrtkom"
+  },
+  "allah": {
+   "n1": "The Most Gracious",
+   "n2": "The Most Merciful",
+   "n3": "The King",
+   "n4": "The Most Holy",
+   "n5": "The Source of Peace",
+   "n6": "The Giver of Security",
+   "n7": "The Guardian",
+   "n8": "The Almighty",
+   "n9": "The Compeller",
+   "n10": "The Supreme in Greatness",
+   "n11": "The Creator",
+   "n12": "The Maker",
+   "n13": "The Fashioner",
+   "n14": "The Ever-Forgiving",
+   "n15": "The All-Subduer",
+   "n16": "The Bestower",
+   "n17": "The Provider",
+   "n18": "The Opener, the Judge",
+   "n19": "The All-Knowing",
+   "n20": "The Withholder",
+   "n21": "The Extender",
+   "n22": "The Abaser",
+   "n23": "The Exalter",
+   "n24": "The Giver of Honour",
+   "n25": "The Giver of Dishonour",
+   "n26": "The All-Hearing",
+   "n27": "The All-Seeing",
+   "n28": "The Judge",
+   "n29": "The Just",
+   "n30": "The Subtle, the Kind",
+   "n31": "The All-Aware",
+   "n32": "The Forbearing",
+   "n33": "The Magnificent",
+   "n34": "The All-Forgiving",
+   "n35": "The Appreciative",
+   "n36": "The Most High",
+   "n37": "The Most Great",
+   "n38": "The Preserver",
+   "n39": "The Sustainer",
+   "n40": "The Reckoner",
+   "n41": "The Majestic",
+   "n42": "The Generous",
+   "n43": "The Watchful",
+   "n44": "The Responsive",
+   "n45": "The All-Encompassing",
+   "n46": "The All-Wise",
+   "n47": "The Loving",
+   "n48": "The Glorious",
+   "n49": "The Resurrector",
+   "n50": "The Witness",
+   "n51": "The Truth",
+   "n52": "The Trustee",
+   "n53": "The Most Strong",
+   "n54": "The Firm",
+   "n55": "The Protecting Friend",
+   "n56": "The Praiseworthy",
+   "n57": "The Accounter",
+   "n58": "The Originator",
+   "n59": "The Restorer",
+   "n60": "The Giver of Life",
+   "n61": "The Bringer of Death",
+   "n62": "The Ever-Living",
+   "n63": "The Self-Subsisting Sustainer",
+   "n64": "The Self-Sufficient Finder",
+   "n65": "The Noble",
+   "n66": "The One",
+   "n67": "The Unique",
+   "n68": "The Eternal Refuge",
+   "n69": "The Able",
+   "n70": "The All-Powerful",
+   "n71": "The Expediter",
+   "n72": "The Delayer",
+   "n73": "The First",
+   "n74": "The Last",
+   "n75": "The Manifest",
+   "n76": "The Hidden",
+   "n77": "The Governor",
+   "n78": "The Most Exalted",
+   "n79": "The Source of Goodness",
+   "n80": "The Accepter of Repentance",
+   "n81": "The Avenger",
+   "n82": "The Pardoner",
+   "n83": "The Most Kind",
+   "n84": "Owner of All Sovereignty",
+   "n85": "Owner of Majesty and Honour",
+   "n86": "The Equitable",
+   "n87": "The Gatherer",
+   "n88": "The Self-Sufficient",
+   "n89": "The Enricher",
+   "n90": "The Preventer",
+   "n91": "The Creator of Harm",
+   "n92": "The Creator of Good",
+   "n93": "The Light",
+   "n94": "The Guide",
+   "n95": "The Incomparable Originator",
+   "n96": "The Everlasting",
+   "n97": "The Inheritor",
+   "n98": "The Guide to the Right Path",
+   "n99": "The Most Patient",
+   "x1": "Ovo ime upućuje na prostranost Allahove milosti, koja obuhvaća Njegova stvorenja.",
+   "x2": "Ovo ime upućuje na Allahovu milost prema Njegovim slugama. Svojom milošću On ih upućuje i pomaže im da Mu budu poslušni.",
+   "x3": "Allahu pripada vlast nad svime. Sva stvorenja su pod Njegovom upravom.",
+   "x4": "Allah je čist od svakog nedostatka i dostojan veličanja.",
+   "x5": "Allah je slobodan od svake mane u Svome biću, svojstvima i djelima.",
+   "x6": "Jedno od značenja jest da su stvorenja sigurna od nepravde s Njegove strane. Allah nikome ne čini nepravdu.",
+   "x7": "Allah bdije nad Svojim stvorenjima i svjedok je njihovih djela.",
+   "x8": "Allah posjeduje savršenu moć. Nitko Ga ne može nadvladati.",
+   "x9": "Sva stvorenja podčinjena su Allahovoj moći i On podupire one koji su klonuli.",
+   "x10": "Veličina i uzvišenost pripadaju Allahu. On je iznad nedostataka i nepravde.",
+   "src1": "Izvor: Ibn Baz, komentar «Knjige tevhida»",
+   "src2": "Izvor: Ibn Kesir i Es-Sa‘di, tumačenje 59:23"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "Cari surah…",
+   "prev": "‹  Sebelumnya",
+   "next": "Berikutnya  ›",
+   "surah": "SURAH",
+   "ayah": "Ayat",
+   "settings": "Pengaturan",
+   "showTranslation": "Tampilkan terjemahan",
+   "showTranslit": "Tampilkan transkripsi",
+   "arFontSize": "Ukuran huruf Arab",
+   "trFontSize": "Ukuran huruf terjemahan",
+   "translitSize": "Ukuran transkripsi",
+   "white": "Putih",
+   "appLang": "Bahasa aplikasi",
+   "done": "Selesai",
+   "notes": "Catatan",
+   "noNotes": "Belum ada catatan",
+   "offlineReady": "Terunduh · tersedia offline",
+   "offlineDelete": "Hapus",
+   "offlineError": "Unduhan gagal. Periksa koneksi internet Anda.",
+   "ayahOne": "ayat",
+   "ayahFew": "ayat",
+   "ayahMany": "ayat",
+   "pluralRule": "none",
+   "contactDev": "Hubungi pengembang",
+   "contactMail": "Email",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Nanti",
+   "jumuahRead": "Baca",
+   "emailCopied": "Email disalin",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Al-Qur’an",
+   "hUnit": "j",
+   "minUnit": "mnt",
+   "jumuahPopText": "Saatnya membaca Surah Al-Kahfi",
+   "rateApp": "Beri nilai aplikasi",
+   "aiCardOpen": "Buka",
+   "guestTitle": "Masuk ke akun Anda",
+   "guestSub": "Agar tidak hilang:",
+   "guestBm": "Penanda di semua perangkat",
+   "guestMp3": "Qari dan surah favorit",
+   "guestProgress": "Kemajuan membaca",
+   "guestAi": "Akses berlangganan asisten AI",
+   "jumuahPopTitle": "Jumat!",
+   "favAdded": "Ditambahkan ke penanda",
+   "favRemoved": "Dihapus dari penanda",
+   "dlDone": "Terunduh: {name}",
+   "dlStarted": "Unduhan dimulai: {n}",
+   "deletedN": "Dihapus: {n}"
+  },
+  "place": {
+   "Мекканская": "Makkah",
+   "Мединская": "Madinah"
+  },
+  "reader": {
+   "note": "Catatan",
+   "copy": "Salin",
+   "audio": "Audio",
+   "noteAdded": "Catatan ditambahkan",
+   "noteRemoved": "Catatan dihapus",
+   "copied": "Ayat disalin",
+   "notReady": "Surah ini sedang disiapkan",
+   "ayahBg": "Latar ayat",
+   "bg_white": "Putih",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Abu-abu",
+   "bg_night": "Malam",
+   "bg_black": "Hitam",
+   "allSurahs": "Semua surah",
+   "bookmarks": "Penanda",
+   "empty": "Belum ada apa-apa di sini",
+   "auto": "Otomatis",
+   "close": "Tutup",
+   "whole": "Bersambung",
+   "byPages": "Per halaman",
+   "quranFull": "Al-Qur'an lengkap",
+   "translationMode": "Terjemahan",
+   "mode": "Mode",
+   "pages": "Halaman",
+   "font": "Font",
+   "reciter": "Qari",
+   "all": "Semua",
+   "ready": "Siap",
+   "continue": "Lanjutkan membaca",
+   "startReading": "Mulai membaca",
+   "bookmarksLow": "Penanda",
+   "preparing": "Sedang disiapkan",
+   "home": "Beranda",
+   "audioError": "Audio tidak dapat dimuat",
+   "aaDownloadQ": "Unduh audio semua ayat dari qari ini? Ini memakan banyak ruang.",
+   "aaDeleteQ": "Hapus audio ayat yang sudah diunduh dari qari ini?",
+   "aaError": "Audio tidak dapat diunduh. Periksa koneksi Anda.",
+   "aaOffline": "offline",
+   "copiedShort": "Disalin",
+   "hintAyah": "Ketuk nomor ayat",
+   "hintAyahSub": "Penanda, salin, audio"
+  },
+  "ai_chat": {
+   "left": "Sisa {n} pertanyaan hari ini",
+   "hint": "Tanya",
+   "choose": "Apa yang perlu saya jelaskan dari ayat ini?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analisislah ayat ini menurut kaidah tajwid: kaidah apa saja yang ada, pada kata yang mana, dan bagaimana cara membacanya dengan benar.",
+   "q_explain": "Jelaskan makna ayat ini berdasarkan tafsir-tafsir yang tepercaya dan sebutkan sumber yang kamu jadikan sandaran.",
+   "c_explain": "Jelaskan ayat",
+   "c_context": "Konteks",
+   "c_surah": "Tentang surah ini",
+   "c_themes": "Tema utama",
+   "needPremium": "Asisten AI adalah bagian dari Premium",
+   "subscribe": "Berlangganan",
+   "copy": "Salin",
+   "copied": "Disalin",
+   "error": "Tidak dapat memperoleh jawaban. Silakan coba lagi.",
+   "leftShort": "Sisa: {n}",
+   "history": "Riwayat",
+   "backToChat": "Obrolan",
+   "newChat": "Obrolan baru",
+   "noChats": "Belum ada obrolan tersimpan",
+   "expand": "Layar penuh",
+   "collapse": "Ciutkan",
+   "ayahWord": "ayat",
+   "aiNote": "AI dapat keliru. Periksalah tafsir dan bertanyalah kepada ulama."
+  },
+  "ai_history": {
+   "history": "Riwayat",
+   "bills": "Tanda terima",
+   "deleteAll": "Hapus semua",
+   "deleteAllText": "Hapus seluruh riwayat permintaan? Tindakan ini tidak dapat dibatalkan.",
+   "emptyHistory": "Belum ada permintaan AI",
+   "emptyBills": "Belum ada pembayaran",
+   "paid": "Dibayar",
+   "managePlay": "Kelola di Google Play"
+  },
+  "mp3": {
+   "reciters": "Para qari",
+   "all": "Semua",
+   "listen": "Dengarkan surah",
+   "pickSurah": "Pilih surah di bawah",
+   "notAvailable": "Tidak ada pada qari ini",
+   "loading": "Memuat para qari…",
+   "playError": "Audio tidak dapat diputar",
+   "retry": "Coba lagi",
+   "searchReciter": "Cari qari",
+   "shuffle": "Acak",
+   "repeat": "Ulangi surah",
+   "download": "Unduh",
+   "downloadError": "Surah tidak dapat diunduh",
+   "deleteDownload": "Hapus surah yang sudah diunduh dari ponsel ini?",
+   "delete": "Hapus",
+   "cancel": "Batal",
+   "surahsShort": "surah",
+   "reciter": "Qari",
+   "surahs": "Surah",
+   "downloadAllQ": "Unduh semua surah dari qari ini? Ini memakan banyak ruang.",
+   "deleteAllQ": "Hapus surah yang sudah diunduh dari qari ini?",
+   "size": "Ukuran",
+   "allSurahsN": "Semua surah",
+   "left": "Sisa unduhan",
+   "sizeUnknown": "Ukuran tidak dapat diketahui",
+   "noNet": "Tidak ada koneksi internet",
+   "noNetHint": "Saat offline hanya surah yang sudah diunduh yang tersedia",
+   "more": "Lainnya"
+  },
+  "premium": {
+   "title": "Premium dengan asisten AI",
+   "perDay": "Pertanyaan per hari",
+   "period": "PERIODE",
+   "p_day": "Hari",
+   "p_week": "Minggu",
+   "p_2weeks": "2 minggu",
+   "p_month": "Bulan",
+   "p_6months": "6 bulan",
+   "p_year": "Tahun",
+   "per_week": "per minggu",
+   "per_month": "per bulan",
+   "per_6months": "per 6 bulan",
+   "per_year": "per tahun",
+   "total": "Total {n} pertanyaan · {p} per 100 pertanyaan",
+   "buy": "Dapatkan seharga {p}",
+   "renew": "Diperpanjang otomatis. Batalkan kapan saja di Google Play.",
+   "pending": "Pembayaran sedang diproses. Premium akan aktif secara otomatis.",
+   "notDone": "Pembelian tidak selesai",
+   "forAccount": "Premium akan ditautkan ke akun:",
+   "transferTitle": "Langganan ada di akun lain",
+   "transferText": "Langganan ini sudah dibayar, tetapi ditautkan ke akun aplikasi yang lain. Pindahkan Premium ke akun saat ini? Asisten AI akan dimatikan di akun lainnya.",
+   "transferYes": "Pindahkan",
+   "transferNo": "Batal",
+   "linkHere": "Tautkan ke akun ini",
+   "subscribed": "Berlangganan",
+   "alreadyOwned": "Anda sudah memiliki paket ini"
+  },
+  "profile": {
+   "signIn": "Masuk",
+   "profile": "Profil",
+   "guestTitle": "Anda belum masuk",
+   "aiTitle": "Asisten AI",
+   "aiSub": "Penjelasan dan jawaban tentang ayat dan kata",
+   "cancelSub": "Batalkan langganan",
+   "deleteProfile": "Hapus profil",
+   "deleteQ": "Hapus profil?",
+   "cancelSubQ": "Batalkan langganan?",
+   "keepSub": "Pertahankan",
+   "toCancel": "Ya, batalkan",
+   "cancel": "Kembali",
+   "delete": "Hapus",
+   "signOut": "Keluar",
+   "subBlockTitle": "Batalkan langganan Anda terlebih dahulu",
+   "subBlockText": "Anda memiliki langganan Premium yang diperpanjang otomatis. Menghapus akun tidak membatalkannya: Google Play akan terus menagih Anda. Batalkan langganan di Google Play, setelah itu Anda dapat menghapus akun.",
+   "delWillTitle": "Akan dihapus selamanya:",
+   "delBookmarks": "Penanda",
+   "delProgress": "Kemajuan membaca",
+   "delAiHistory": "Riwayat AI",
+   "delSubNote": "Langganan Google Play Anda tidak dibatalkan oleh tindakan ini.",
+   "subNextTitle": "Yang terjadi selanjutnya:",
+   "subOpensPlay": "Google Play akan terbuka",
+   "subWorksUntil": "Premium berfungsi sampai periode berakhir",
+   "subNoCharges": "Tidak ada tagihan baru"
+  },
+  "onboarding": {
+   "lang": "BAHASA",
+   "terms": "Dengan melanjutkan, Anda menyetujui Ketentuan dan Kebijakan Privasi",
+   "soon": "Masuk dengan Google segera hadir",
+   "netError": "Tidak ada internet. Bahasa tidak terunduh. Sambungkan lalu coba lagi",
+   "retry": "Coba lagi",
+   "loading": "Memuat bahasa…",
+   "failed": "Gagal masuk. Silakan coba lagi",
+   "offTitle": "Unduh semuanya untuk dibaca tanpa internet?",
+   "offText": "Teks dalam bahasa Anda akan tersimpan di ponsel. Anda juga bisa melakukannya nanti di pengaturan, pada pilihan bahasa.",
+   "offNow": "Mengunduh…"
+  },
+  "legal": {
+   "terms": "Ketentuan",
+   "privacy": "Privasi",
+   "offline": "Tidak dapat memuat. Periksa koneksi internet Anda lalu coba lagi."
+  },
+  "recite": {
+   "mode_voice": "Hafalan",
+   "voiceTap": "Ketuk lalu bacalah",
+   "voiceListening": "Mendengarkan",
+   "voiceLoading": "Memuat model…",
+   "voiceNoStt": "Pengenalan suara tidak tersedia. Unduh model di bawah.",
+   "voiceNoArabic": "Input suara bahasa Arab belum terpasang. Unduh model di bawah.",
+   "voiceMic": "Tidak ada akses mikrofon. Izinkan di pengaturan ponsel.",
+   "voiceLoad": "Pengenalan tidak dapat dimulai. Silakan coba lagi.",
+   "voiceUseSystem": "Gunakan pengenalan sistem",
+   "voiceErr": "Salah",
+   "voiceDone": "Selesai",
+   "tileErr": "kesalahan",
+   "tileTime": "waktu",
+   "tileHints": "petunjuk",
+   "repeat": "Ulangi",
+   "asrLog": "Log pengenalan",
+   "asrCopy": "Salin",
+   "modelTitle": "Pengenalan bacaan yang akurat",
+   "modelSub": "Model Al-Qur'an, 60 MB. Berfungsi offline",
+   "modelDownload": "Unduh",
+   "modelCancel": "Batal",
+   "modelDelete": "Hapus",
+   "modelReady": "Model terpasang",
+   "modelError": "Unduhan gagal. Periksa koneksi Anda",
+   "surahOf": "Surah {n} dari {t}",
+   "pageOf": "Halaman {p} dari {n}",
+   "voiceNoNet": "Tidak ada internet. Unduh model Al-Qur'an di Pengaturan: model ini berfungsi offline.",
+   "reciteClose": "Tutup",
+   "hint_read": "Bacalah dengan suara",
+   "hint_readSub": "Teks disembunyikan. Kata-kata muncul saat Anda membacanya.",
+   "hint_hint": "Ketuk nomor ayat",
+   "hint_hintSub": "Petunjuk: kata berikutnya ditampilkan sesaat.",
+   "hint_err": "Salah: ulangi ayat",
+   "hint_errSub": "Ayat disembunyikan lagi. Bacalah dari awal.",
+   "hint_start": "Mulai"
+  },
+  "rate": {
+   "title": "Beri nilai aplikasi Qurb",
+   "cancel": "Batal"
+  },
+  "deen": {
+   "addError": "Berkas ini tidak cocok. Pilih MP3, M4A, atau WAV hingga 30 MB",
+   "appNews": "Berita aplikasi",
+   "azanLow": "Azan",
+   "azanVoice": "Suara azan",
+   "azkarAfter": "Zikir setelah salat",
+   "azkarBig": "Layar penuh",
+   "azkarClose": "Tutup",
+   "azkarOfDay": "Zikir hari ini",
+   "azkarSmall": "Ciutkan",
+   "azkarVoice": "Suara zikir",
+   "before": "Ingatkan sebelumnya",
+   "categories": "Kategori",
+   "chooseCityHint": "Pilih kota untuk melihat jadwal",
+   "city": "Kota",
+   "cityAuto": "Deteksi otomatis",
+   "cityAutoSub": "Dari lokasi ponsel",
+   "cityFind": "Deteksi otomatis",
+   "cityLocating": "Mendeteksi…",
+   "cityNone": "Kota belum dipilih",
+   "clear": "Hapus",
+   "copied": "Disalin",
+   "date": "Tanggal",
+   "dayFew": "hari",
+   "dayMany": "hari",
+   "dayOne": "hari",
+   "day_memo": "Peringatan",
+   "day_must": "Wajib",
+   "day_want": "Sunah",
+   "days": "Hari penting",
+   "daysHint": "Tanggal dihitung. Hari yang diumumkan bisa berbeda satu atau dua hari",
+   "days_fast": "Puasa",
+   "days_holiday": "Hari raya",
+   "days_special": "Khusus",
+   "done": "Selesai dibaca",
+   "duaOfDay": "Doa hari ini",
+   "duaVoice": "Suara doa",
+   "favs": "Penanda",
+   "find_all": "Semua",
+   "find_azkar": "Zikir",
+   "find_dua": "Doa",
+   "find_name": "99 Nama Allah",
+   "find_surah": "Surah",
+   "fixMin": "Koreksi, menit",
+   "fixReset": "Mulai lagi",
+   "fullMeaning": "Makna lengkap",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Sembunyikan terjemahan",
+   "high": "Aturan lintang tinggi",
+   "high_auto": "Otomatis",
+   "high_auto_s": "",
+   "high_middle": "Tengah malam",
+   "high_middle_s": "",
+   "high_seventh": "Sepertujuh malam",
+   "high_seventh_s": "",
+   "hijri": "Muh|Safar|Rab Awal|Rab Akhir|Jum Awal|Jum Akhir|Rajab|Syakban|Ramadan|Syawal|Zulkaidah|Zulhijah",
+   "holyDo": "Yang dilakukan",
+   "holyText": "Lihat amalan pada hari ini. Nanti ada di Berita",
+   "holyToday": "Hari ini",
+   "hourShort": "j",
+   "iqMin": "Ikamah setelah azan, menit",
+   "iqVoice": "Suara ikamah",
+   "iqamahLow": "Ikamah",
+   "iqamahName": "Ikamah",
+   "jumaIn": "Jumat:",
+   "jumaToday": "Jumat: hari ini",
+   "jumaTomorrow": "Jumat: besok",
+   "kind_azkar": "Zikir",
+   "kind_dua": "Doa",
+   "kind_name": "99 Nama Allah",
+   "kind_surah": "Surah",
+   "listen": "Dengarkan",
+   "madhab": "Mazhab (waktu Asar)",
+   "madhabHanafi": "Hanafi",
+   "madhabOther": "Lainnya",
+   "md": "{d} {m}",
+   "method": "Metode perhitungan",
+   "minShort": "mnt",
+   "minus": "−",
+   "modeOff": "Mati",
+   "modeSound": "Suara",
+   "modeVibrate": "Getar",
+   "months": "Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember",
+   "monthsOf": "Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember",
+   "monthsShort": "Jan|Feb|Mar|Apr|Mei|Jun|Jul|Agu|Sep|Okt|Nov|Des",
+   "n_azkar": "Zikir",
+   "n_azkar_s": "Daftar di tengah layar",
+   "n_dua": "Doa setelah azan",
+   "n_dua_s": "5 detik setelah azan",
+   "n_wake": "Bangunkan untuk Subuh",
+   "n_wake_s": "Seperti alarm, tetap berbunyi dalam mode senyap",
+   "nameOfDay": "Nama hari ini",
+   "names": "99 Nama Allah",
+   "navNames": "99 nama",
+   "needCity": "Kota belum ada, azan tidak akan berbunyi. Ketuk untuk mendeteksi",
+   "news": "Berita",
+   "noCity": "Kota ini belum ada. Pilih kota besar terdekat",
+   "noFavAzkar": "Belum ada apa-apa di sini",
+   "noFavs": "Belum ada apa-apa di sini",
+   "noSignIn": "Masuk dengan Google belum tersedia",
+   "nothing": "Tidak ditemukan",
+   "now": "sekarang",
+   "ntfAzkarBody": "Ketuk untuk membuka daftar",
+   "ntfDuaBody": "Bacalah doa setelah azan",
+   "ntfDuaTitle": "Doa setelah azan",
+   "ntfIqBody": "Waktunya berdiri untuk salat",
+   "ntfPrayBody": "Waktunya salat",
+   "ntfWakeBody": "Waktu Subuh. Salat lebih baik daripada tidur",
+   "off": "Mati",
+   "pdfError": "PDF tidak dapat dibuat",
+   "pdf_print": "Cetak",
+   "pdf_save": "Unduh",
+   "pdf_share": "Bagikan",
+   "permExact": "Ketuk untuk mengizinkan alarm tepat agar azan tepat waktu",
+   "permNotify": "Notifikasi diblokir. Ketuk untuk mengizinkan",
+   "placeTitle": "Lokasi",
+   "place_denied": "Tidak ada izin lokasi. Izinkan di setelan ponsel",
+   "place_none": "Lokasi tidak ditemukan. Coba lagi nanti",
+   "place_off": "Lokasi mati. Nyalakan lalu coba lagi",
+   "play": "Dengarkan",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Waktu salat",
+   "prayTimesMenu": "Waktu salat",
+   "prayers": "Subuh,Zuhur,Asar,Magrib,Isya",
+   "qibla": "Kompas kiblat",
+   "refresh": "Perbarui",
+   "remTitle": "Pengingat",
+   "reset": "Mulai lagi",
+   "savedAzkar": "Penanda",
+   "savedDua": "Penanda",
+   "savedPdf": "PDF disimpan di Unduhan",
+   "scheduleView": "Gaya jadwal",
+   "search": "Cari",
+   "searchCity": "Cari kota",
+   "searchDua": "Cari",
+   "searchHint": "Cari",
+   "searchName": "Cari nama",
+   "set_pray": "Salat",
+   "set_sound": "Suara",
+   "set_view": "Tampilan",
+   "showTr": "Tampilkan terjemahan",
+   "soundOwn": "Berkas Anda",
+   "startApp": "Mulai",
+   "stop": "Berhenti",
+   "sunrise": "Terbit",
+   "surahOfDay": "Surah hari ini",
+   "tab_month": "Bulan",
+   "tab_week": "Minggu",
+   "tab_year": "Tahun",
+   "thisWeek": "Minggu ini",
+   "timeFormat": "Format waktu",
+   "today": "hari ini",
+   "trLoading": "Memuat terjemahan…",
+   "trOffline": "Tidak ada internet: terjemahan belum dimuat",
+   "trRetry": "Terjemahan belum dimuat. Ketuk untuk mengulang",
+   "tzHint": "",
+   "untilIqamah": "Ikamah:",
+   "untilNext": "Waktu salat",
+   "vAdd": "Tambah milik Anda",
+   "vBuiltIn": "Bawaan",
+   "vDownload": "Unduh",
+   "vError": "Unduhan gagal. Periksa koneksi Anda",
+   "vNet": "Belum diunduh",
+   "vRemove": "Hapus",
+   "vSaved": "Diunduh",
+   "viewCards": "Kartu",
+   "viewList": "Daftar",
+   "volAzan": "Azan",
+   "volDua": "Doa",
+   "volHint": "100% adalah volume notifikasi ponsel",
+   "volRem": "Pengingat",
+   "volTitle": "Volume",
+   "weekdays": "Sen|Sel|Rab|Kam|Jum|Sab|Min",
+   "whatToDo": "Yang dilakukan",
+   "wall": "Wallpaper",
+   "wall_none": "Tanpa",
+   "wall_lights": "Cahaya",
+   "wall_clouds": "Awan",
+   "wall_stars": "Bintang",
+   "wall_rain": "Hujan",
+   "wall_snow": "Salju",
+   "wall_net": "Jaringan",
+   "wall_auto": "Dinamis",
+   "wall_auto_s": "Wallpaper berikutnya setiap kali membuka aplikasi",
+   "n_screen": "Cara menampilkan azan",
+   "n_screen_s": "Terbuka saat ponsel terkunci. Volume dengan tombol samping",
+   "permFull": "Agar layar azan muncul di ponsel yang terkunci, izinkan notifikasi layar penuh. Ketuk di sini",
+   "azanOff": "Matikan",
+   "n_show_n": "Notifikasi",
+   "n_show_a": "Seperti alarm",
+   "m_mwl": "Liga Muslim Dunia",
+   "m_karachi": "Karachi",
+   "m_egypt": "Mesir",
+   "m_makkah": "Ummul Qura, Makkah",
+   "m_isna": "Amerika Utara (ISNA)",
+   "m_russia": "Rusia (16° / 15°)"
+  },
+  "holy": {
+   "fitr": "Idulfitri",
+   "fitr.todo": "Bayar zakat fitrah sebelum salat Id.\nMandi dan kenakan pakaian terbaik yang bersih.\nSebelum salat makan kurma dalam jumlah ganjil atau sesuatu yang manis.\nPergi salat Id sambil bertakbir di jalan.\nUcapkan selamat kepada keluarga, kunjungi kerabat, dan berdamai.\nTidak boleh berpuasa pada hari ini.",
+   "adha": "Iduladha",
+   "adha.todo": "Mandi dan kenakan pakaian terbaik yang bersih.\nSebaiknya tidak makan sebelum salat Id.\nPergi salat Id sambil bertakbir dengan suara keras.\nSetelah salat, berkurban jika mampu.\nBagikan daging: untuk diri sendiri, kerabat, dan yang membutuhkan.\nTidak boleh berpuasa pada hari ini.",
+   "tashriq": "Hari Tasyrik",
+   "tashriq.todo": "Hari makan, minum, dan mengingat Allah: tidak boleh berpuasa.\nUcapkan takbir tasyrik setelah setiap salat wajib.\nKurban boleh dilakukan sampai matahari terbenam hari ketiga Id.",
+   "lastten": "10 malam terakhir",
+   "lastten.todo": "Cari Lailatulqadar, terutama di malam-malam ganjil.\nDirikan salat malam dan baca Al-Qur’an.\nBaca doa: “Allahumma innaka ‘afuwwun tuhibbul-‘afwa fa‘fu ‘anni”.\nIktikaf di masjid jika mampu.\nPerbanyak sedekah.",
+   "dhulhijja": "10 hari Zulhijah",
+   "dhulhijja.todo": "Hari-hari terbaik dalam setahun: perbanyak amal baik, zikir, dan sedekah.\nBerpuasalah pada hari-hari ini, terutama hari Arafah.\nSering ucapkan takbir, tahlil, dan tahmid.\nYang akan berkurban tidak memotong rambut dan kuku sampai kurban.",
+   "shaban": "Awal Syakban",
+   "shaban.todo": "Nabi ﷺ berpuasa di bulan Syakban lebih banyak daripada bulan lain.\nGanti puasa Ramadan yang terlewat.\nBersiap untuk Ramadan: perbanyak baca Al-Qur’an dan doa.",
+   "ramadan": "Awal Ramadan",
+   "ramadan.todo": "Berpuasa setiap hari dari fajar sampai matahari terbenam.\nNiat puasa pada malam hari dan sahur sebelum fajar.\nBerbuka segera setelah matahari terbenam, sebaiknya dengan kurma atau air.\nSalat tarawih, baca Al-Qur’an.\nJaga lisan dan perbuatan, perbanyak sedekah.",
+   "white": "Hari Putih",
+   "white.todo": "Puasa sunah tanggal 13, 14, dan 15 bulan kamariah.\nPuasa tiga hari setiap bulan seperti puasa sepanjang tahun.",
+   "shawwal": "6 hari Syawal",
+   "shawwal.todo": "Berpuasa enam hari di bulan Syawal setelah Id.\nBerturut-turut atau terpisah, sampai akhir Syawal.\nRamadan dan enam hari Syawal seperti puasa sepanjang tahun.",
+   "arafah": "Hari Arafah",
+   "arafah.todo": "Berpuasalah jika tidak sedang berhaji: menghapus dosa setahun lalu dan setahun yang akan datang.\nPerbanyak doa: doa terbaik adalah doa hari Arafah.\nMulai takbir tasyrik sejak salat Subuh.",
+   "ashura": "Hari Asyura",
+   "ashura.todo": "Berpuasalah hari ini: menghapus dosa setahun lalu.\nDianjurkan menambah puasa tanggal 9 atau 11 Muharam.\nLebih murah hati kepada keluarga.",
+   "monday": "Puasa Senin",
+   "monday.todo": "Berpuasa\nBaca Al-Qur’an\nBerzikir\nJangan lupa doa dan sedekah jika mampu",
+   "thursday": "Puasa Kamis",
+   "thursday.todo": "Berpuasa\nBaca Al-Qur’an\nBerzikir\nJangan lupa doa dan sedekah jika mampu"
+  },
+  "allah": {
+   "n1": "The Most Gracious",
+   "n2": "The Most Merciful",
+   "n3": "The King",
+   "n4": "The Most Holy",
+   "n5": "The Source of Peace",
+   "n6": "The Giver of Security",
+   "n7": "The Guardian",
+   "n8": "The Almighty",
+   "n9": "The Compeller",
+   "n10": "The Supreme in Greatness",
+   "n11": "The Creator",
+   "n12": "The Maker",
+   "n13": "The Fashioner",
+   "n14": "The Ever-Forgiving",
+   "n15": "The All-Subduer",
+   "n16": "The Bestower",
+   "n17": "The Provider",
+   "n18": "The Opener, the Judge",
+   "n19": "The All-Knowing",
+   "n20": "The Withholder",
+   "n21": "The Extender",
+   "n22": "The Abaser",
+   "n23": "The Exalter",
+   "n24": "The Giver of Honour",
+   "n25": "The Giver of Dishonour",
+   "n26": "The All-Hearing",
+   "n27": "The All-Seeing",
+   "n28": "The Judge",
+   "n29": "The Just",
+   "n30": "The Subtle, the Kind",
+   "n31": "The All-Aware",
+   "n32": "The Forbearing",
+   "n33": "The Magnificent",
+   "n34": "The All-Forgiving",
+   "n35": "The Appreciative",
+   "n36": "The Most High",
+   "n37": "The Most Great",
+   "n38": "The Preserver",
+   "n39": "The Sustainer",
+   "n40": "The Reckoner",
+   "n41": "The Majestic",
+   "n42": "The Generous",
+   "n43": "The Watchful",
+   "n44": "The Responsive",
+   "n45": "The All-Encompassing",
+   "n46": "The All-Wise",
+   "n47": "The Loving",
+   "n48": "The Glorious",
+   "n49": "The Resurrector",
+   "n50": "The Witness",
+   "n51": "The Truth",
+   "n52": "The Trustee",
+   "n53": "The Most Strong",
+   "n54": "The Firm",
+   "n55": "The Protecting Friend",
+   "n56": "The Praiseworthy",
+   "n57": "The Accounter",
+   "n58": "The Originator",
+   "n59": "The Restorer",
+   "n60": "The Giver of Life",
+   "n61": "The Bringer of Death",
+   "n62": "The Ever-Living",
+   "n63": "The Self-Subsisting Sustainer",
+   "n64": "The Self-Sufficient Finder",
+   "n65": "The Noble",
+   "n66": "The One",
+   "n67": "The Unique",
+   "n68": "The Eternal Refuge",
+   "n69": "The Able",
+   "n70": "The All-Powerful",
+   "n71": "The Expediter",
+   "n72": "The Delayer",
+   "n73": "The First",
+   "n74": "The Last",
+   "n75": "The Manifest",
+   "n76": "The Hidden",
+   "n77": "The Governor",
+   "n78": "The Most Exalted",
+   "n79": "The Source of Goodness",
+   "n80": "The Accepter of Repentance",
+   "n81": "The Avenger",
+   "n82": "The Pardoner",
+   "n83": "The Most Kind",
+   "n84": "Owner of All Sovereignty",
+   "n85": "Owner of Majesty and Honour",
+   "n86": "The Equitable",
+   "n87": "The Gatherer",
+   "n88": "The Self-Sufficient",
+   "n89": "The Enricher",
+   "n90": "The Preventer",
+   "n91": "The Creator of Harm",
+   "n92": "The Creator of Good",
+   "n93": "The Light",
+   "n94": "The Guide",
+   "n95": "The Incomparable Originator",
+   "n96": "The Everlasting",
+   "n97": "The Inheritor",
+   "n98": "The Guide to the Right Path",
+   "n99": "The Most Patient",
+   "x1": "Nama ini menunjukkan luasnya rahmat Allah yang meliputi seluruh makhluk-Nya.",
+   "x2": "Nama ini menunjukkan kasih sayang Allah kepada hamba-hamba-Nya. Dengan rahmat-Nya Dia memberi mereka petunjuk dan menolong mereka menaati-Nya.",
+   "x3": "Milik Allah kerajaan segala sesuatu. Seluruh makhluk berada di bawah pengaturan-Nya.",
+   "x4": "Allah Mahasuci dari segala kekurangan dan layak diagungkan.",
+   "x5": "Allah bebas dari segala cela dalam zat, sifat, dan perbuatan-Nya.",
+   "x6": "Salah satu maknanya, makhluk aman dari kezaliman dari sisi-Nya. Allah tidak menzalimi siapa pun.",
+   "x7": "Allah mengawasi makhluk-Nya dan menyaksikan perbuatan mereka.",
+   "x8": "Allah memiliki keperkasaan yang sempurna. Tidak ada yang dapat mengalahkan-Nya.",
+   "x9": "Seluruh makhluk tunduk pada kekuasaan Allah, dan Dia menguatkan mereka yang lemah.",
+   "x10": "Kebesaran dan keagungan milik Allah. Dia Mahasuci dari kekurangan dan kezaliman.",
+   "src1": "Sumber: Ibnu Baz, penjelasan Kitab at-Tauhid",
+   "src2": "Sumber: Ibnu Katsir dan as-Sa'di, tafsir 59:23"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "Pembukaan"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "Sapi Betina"
+  ],
+  "3": [
+   "Ali Imran",
+   "Keluarga Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "Perempuan"
+  ],
+  "5": [
+   "Al-Maidah",
+   "Hidangan"
+  ],
+  "6": [
+   "Al-Anam",
+   "Hewan Ternak"
+  ],
+  "7": [
+   "Al-Araf",
+   "Tempat Tertinggi"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Harta Rampasan Perang"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Pengampunan"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Yusuf"
+  ],
+  "13": [
+   "Ar-Rad",
+   "Guruh"
+  ],
+  "14": [
+   "Ibrahim",
+   "Ibrahim"
+  ],
+  "15": [
+   "Al-Hijr",
+   "Hijr"
+  ],
+  "16": [
+   "An-Nahl",
+   "Lebah"
+  ],
+  "17": [
+   "Al-Isra",
+   "Perjalanan Malam"
+  ],
+  "18": [
+   "Al-Kahf",
+   "Gua"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "Para Nabi"
+  ],
+  "22": [
+   "Al-Hajj",
+   "Haji"
+  ],
+  "23": [
+   "Al-Muminun",
+   "Orang-Orang Mukmin"
+  ],
+  "24": [
+   "An-Nur",
+   "Cahaya"
+  ],
+  "25": [
+   "Al-Furqan",
+   "Pembeda"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "Para Penyair"
+  ],
+  "27": [
+   "An-Naml",
+   "Semut"
+  ],
+  "28": [
+   "Al-Qasas",
+   "Kisah-Kisah"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "Laba-Laba"
+  ],
+  "30": [
+   "Ar-Rum",
+   "Bangsa Romawi"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "Sujud"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "Golongan yang Bersekutu"
+  ],
+  "34": [
+   "Saba",
+   "Saba'"
+  ],
+  "35": [
+   "Fatir",
+   "Pencipta"
+  ],
+  "36": [
+   "Ya-Sin",
+   "Ya Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Barisan-Barisan"
+  ],
+  "38": [
+   "Sad",
+   "Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "Rombongan-Rombongan"
+  ],
+  "40": [
+   "Ghafir",
+   "Yang Maha Pengampun"
+  ],
+  "41": [
+   "Fussilat",
+   "Yang Dijelaskan"
+  ],
+  "42": [
+   "Ash-Shura",
+   "Musyawarah"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "Perhiasan"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "Kabut"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "Yang Berlutut"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "Bukit-Bukit Pasir"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "Kemenangan"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "Kamar-Kamar"
+  ],
+  "50": [
+   "Qaf",
+   "Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "Angin yang Menerbangkan"
+  ],
+  "52": [
+   "At-Tur",
+   "Bukit"
+  ],
+  "53": [
+   "An-Najm",
+   "Bintang"
+  ],
+  "54": [
+   "Al-Qamar",
+   "Bulan"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "Yang Maha Pengasih"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "Hari Kiamat"
+  ],
+  "57": [
+   "Al-Hadid",
+   "Besi"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "Gugatan"
+  ],
+  "59": [
+   "Al-Hashr",
+   "Pengusiran"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "Perempuan yang Diuji"
+  ],
+  "61": [
+   "As-Saff",
+   "Barisan"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Jumat"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "Orang-Orang Munafik"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Hari Ditampakkan Kesalahan"
+  ],
+  "65": [
+   "At-Talaq",
+   "Talak"
+  ],
+  "66": [
+   "At-Tahrim",
+   "Pengharaman"
+  ],
+  "67": [
+   "Al-Mulk",
+   "Kerajaan"
+  ],
+  "68": [
+   "Al-Qalam",
+   "Pena"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "Hari Kiamat"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "Tempat-Tempat Naik"
+  ],
+  "71": [
+   "Nuh",
+   "Nuh"
+  ],
+  "72": [
+   "Al-Jinn",
+   "Jin"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "Orang yang Berselimut"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "Orang yang Berkemul"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "Hari Kiamat"
+  ],
+  "76": [
+   "Al-Insan",
+   "Manusia"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Malaikat-Malaikat yang Diutus"
+  ],
+  "78": [
+   "An-Naba’",
+   "Berita Besar"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Malaikat-Malaikat yang Mencabut"
+  ],
+  "80": [
+   "‘Abasa",
+   "Ia Bermuka Masam"
+  ],
+  "81": [
+   "At-Takwir",
+   "Menggulung"
+  ],
+  "82": [
+   "Al-Infitar",
+   "Terbelah"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "Orang-Orang yang Curang"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "Terbelah"
+  ],
+  "85": [
+   "Al-Buruj",
+   "Gugusan Bintang"
+  ],
+  "86": [
+   "At-Tariq",
+   "Yang Datang di Malam Hari"
+  ],
+  "87": [
+   "Al-A‘la",
+   "Yang Mahatinggi"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "Hari Pembalasan"
+  ],
+  "89": [
+   "Al-Fajr",
+   "Fajar"
+  ],
+  "90": [
+   "Al-Balad",
+   "Negeri"
+  ],
+  "91": [
+   "Ash-Shams",
+   "Matahari"
+  ],
+  "92": [
+   "Al-Layl",
+   "Malam"
+  ],
+  "93": [
+   "Ad-Duha",
+   "Waktu Duha"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "Lapang"
+  ],
+  "95": [
+   "At-Tin",
+   "Buah Tin"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "Segumpal Darah"
+  ],
+  "97": [
+   "Al-Qadr",
+   "Kemuliaan"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "Bukti yang Nyata"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "Guncangan"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "Kuda Perang yang Berlari Kencang"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "Hari Kiamat"
+  ],
+  "102": [
+   "At-Takathur",
+   "Bermegah-megahan"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "Masa"
+  ],
+  "104": [
+   "Al-Humazah",
+   "Pengumpat"
+  ],
+  "105": [
+   "Al-Fil",
+   "Gajah"
+  ],
+  "106": [
+   "Quraysh",
+   "Suku Quraisy"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Barang yang Berguna"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "Nikmat yang Berlimpah"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "Orang-Orang Kafir"
+  ],
+  "110": [
+   "An-Nasr",
+   "Pertolongan"
+  ],
+  "111": [
+   "Al-Masad",
+   "Sabut"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "Ikhlas"
+  ],
+  "113": [
+   "Al-Falaq",
+   "Waktu Subuh"
+  ],
+  "114": [
+   "An-Nas",
+   "Manusia"
+  ]
+ }
+}

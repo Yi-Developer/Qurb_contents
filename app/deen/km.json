@@ -1,0 +1,1760 @@
+{
+ "cat": {
+  "Waking up and sleep": "ការភ្ញាក់ និងដំណេក",
+  "Prayer (Salah)": "ការសឡាត",
+  "Home and mosque": "ផ្ទះ និងវិហារឥស្លាម",
+  "Clothing and ablution": "សម្លៀកបំពាក់ និងវូឌូ",
+  "Food and drink": "អាហារ និងភេសជ្ជៈ",
+  "Travel": "ការធ្វើដំណើរ",
+  "Hardship and trials": "ទុក្ខលំបាក និងការសាកល្បង",
+  "Illness and death": "ជំងឺ និងមរណភាព",
+  "Rain, wind and sky": "ភ្លៀង ខ្យល់ និងមេឃ",
+  "Family and children": "គ្រួសារ និងកូនៗ",
+  "Remembrance and repentance": "ការរំលឹក និងការសារភាពកំហុស",
+  "Interaction and conduct": "ទំនាក់ទំនង និងអាកប្បកិរិយា",
+  "Hajj and Umrah": "ហាជ និងអុំរ៉ោះ",
+  "Miscellaneous": "ផ្សេងៗ"
+ },
+ "sets": {
+  "morning": "អាស្ការពេលព្រឹក",
+  "evening": "អាស្ការពេលល្ងាច",
+  "prayer": "ក្រោយសឡាត",
+  "sleep": "មុនចូលគេង"
+ },
+ "items": {
+  "hisn.32.3": {
+   "t": "Dua of qunut in witr (3)",
+   "tr": "O Allah, You alone we worship, to You we pray and prostrate, to You we strive and hasten; we hope for Your mercy and fear Your punishment - indeed, Your punishment will overtake the disbelievers. O Allah, we ask You for help and forgiveness, we praise You with good, we do not reject You, we believe in You, we humble ourselves before You and we renounce those who reject You.",
+   "s": "Bayhaqi - from Umar, mawquf · Al-Sunan al-Kubra № 3187 · Hisn al-Muslim № 118",
+   "tl": "Allāhumma iyyāka na‘bud, walaka nuṣallī wanasjud, wa-ilayka nas‘ā wanaḥfid, narjū raḥmatak, wanakhshā ‘adhābak, inna ‘adhābaka bi-l-kāfirīna mulḥaq. Allāhumma innā nasta‘īnuk, wanastaghfiruk, wanuthnī ‘alayka-l-khayr, walā nakfuruk, wanu’minu bik, wanakhḍa‘u lak, wanakhla‘u man yakfuruk"
+  },
+  "hisn.9.1": {
+   "t": "Upon completing ablution (1)",
+   "tr": "I bear witness that there is no god but Allah, alone, without partner, and I bear witness that Muhammad is His servant and messenger.\nFor whoever says this, all eight gates of Paradise are opened.",
+   "s": "Muslim № 234 · Hisn al-Muslim № 13",
+   "tl": "Ashhadu an lā ilāha illā-llāhu waḥdahu lā sharīka lah, wa-ashhadu anna muḥammadan ‘abduhu warasūluh"
+  },
+  "hisn.11.1": {
+   "t": "Upon entering the house",
+   "tr": "In the name of Allah we enter, in the name of Allah we leave, and upon our Lord we rely.\nThen greet the household with salam.",
+   "s": "Abu Dawud № 5096 · Hisn al-Muslim № 18",
+   "tl": "Bismi-llāhi walajnā, wabismi-llāhi kharajnā, wa‘alā rabbinā tawakkalnā"
+  },
+  "hisn.19.2": {
+   "t": "In prostration (sujud) (2)",
+   "tr": "as in ruku'.",
+   "s": "Bukhari № 794 · Muslim № 484 · Hisn al-Muslim № 42",
+   "tl": "Subḥānaka-llāhumma rabbanā wabiḥamdik, Allāhumma-ghfir lī"
+  },
+  "hisn.56.3": {
+   "t": "Dua for a deceased child in the janazah prayer (3)",
+   "tr": "O Allah, make him for us a forerunner, one who has gone ahead of us, and a reward. - so said al-Hasan al-Basri.",
+   "s": "Bukhari, in a note · Al-Jana’iz 65 · Hisn al-Muslim № 161",
+   "tl": "Allāhumma-j‘alhu lanā faraṭā, wasalafā, wa-ajrā"
+  },
+  "hisn.30.1": {
+   "t": "Upon anxiety, fear or loneliness in sleep",
+   "tr": "I seek refuge in the perfect words of Allah from His anger and punishment, from the evil of His servants, from the whisperings of the devils and from their coming to me.",
+   "s": "Abu Dawud № 3893 · Tirmidhi № 3528 · Hisn al-Muslim № 113",
+   "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti min ghaḍabihi wa‘iqābih, washarri ‘ibādih, wamin hamazāti-sh-shayāṭīni wa-an yaḥḍurūn"
+  },
+  "hisn.18.1": {
+   "t": "Upon rising from bowing (1)",
+   "tr": "Allah hears the one who praises Him.",
+   "s": "Bukhari № 689 · Hisn al-Muslim № 38",
+   "tl": "Sami‘a-llāhu liman ḥamidah"
+  },
+  "hisn.18.3": {
+   "t": "Upon rising from bowing (3)",
+   "tr": "(Praise) filling the heavens, the earth and what is between them, and filling whatever You will thereafter. You are worthy of praise and glory - this is the truest of what a servant has said, and we are all Your servants. O Allah, none can withhold what You give, and none can give what You withhold, and the wealth of the wealthy will not avail him before You.",
+   "s": "Muslim № 477 · Hisn al-Muslim № 40",
+   "tl": "Mil’a-s-samāwāti wamil’a-l-arḍi wamā baynahumā, wamil’a mā shi’ta min shay’in ba‘d, ahla-th-thanā’i wa-l-majd, aḥaqqu mā qāla-l-‘abd, wakullunā laka ‘abd, Allāhumma lā māni‘a limā a‘ṭayt, walā mu‘ṭiya limā mana‘t, walā yanfa‘u dhā-l-jaddi minka-l-jadd"
+  },
+  "hisn.1.4": {
+   "t": "Upon waking up (4)",
+   "tr": "Reciting verses 190-200 of Surah \"Al Imran\", beginning with:\n... (to the end of the surah)\nIndeed, in the creation of the heavens and the earth and the alternation of night and day are signs for those of understanding...\nWhen: upon waking at night, looking at the sky.",
+   "s": "Bukhari № 6215 · Muslim № 763 · Hisn al-Muslim № 4",
+   "tl": "Inna fī khalqi-s-samāwāti wa-l-arḍi wa-khtilāfi-l-layli wa-n-nahāri la’āyātin li-ūlī-l-albāb"
+  },
+  "hisn.52.1": {
+   "t": "Prompting the dying person with the shahadah",
+   "tr": "The one whose last words are \"لاَ إِلَهَ إِلاَّ اللَّهُ\" (There is no god but Allah) will enter Paradise. The dying person is gently reminded of these words.",
+   "s": "Abu Dawud № 3116 · Hisn al-Muslim № 153",
+   "tl": "Lā ilāha illā-llāh"
+  },
+  "hisn.60.1": {
+   "t": "When visiting the graveyard",
+   "tr": "Peace be upon you, inhabitants of these dwellings, from among the believers and the Muslims! Indeed, we, if Allah wills, shall join you. (May Allah have mercy on those of us who have gone before and those who come later.) I ask Allah for well-being for us and for you.",
+   "s": "Muslim № 974 · Hisn al-Muslim № 165",
+   "tl": "As-salāmu ‘alaykum ahla-d-diyār, mina-l-mu’minīna wa-l-muslimīn, wa-innā in shā’a-llāhu bikum lāḥiqūn, (wayarḥamu-llāhu-l-mustaqdimīna minnā wa-l-musta’khirīn) as’alu-llāha lanā walakumu-l-‘āfiya"
+  },
+  "hisn.13.1": {
+   "t": "Upon entering the mosque",
+   "tr": "Enter with the right foot and say:\nI seek refuge in Allah the Almighty, in His noble Face and His eternal authority from the accursed devil. In the name of Allah, and prayers and peace be upon the Messenger of Allah. O Allah, open for me the gates of Your mercy.",
+   "s": "Abu Dawud № 466 · Muslim № 713 · Hisn al-Muslim № 20",
+   "tl": "A‘ūdhu bi-llāhi-l-‘aẓīm, wabiwajhihi-l-karīm, wasulṭānihi-l-qadīm, mina-sh-shayṭāni-r-rajīm, bismi-llāh, wa-ṣ-ṣalātu wa-s-salāmu ‘alā rasūli-llāh, Allāhumma-ftaḥ lī abwāba raḥmatik"
+  },
+  "hisn.24.8": {
+   "t": "Dua after the last tashahhud, before the salam (8)",
+   "tr": "O Allah, by Your knowledge of the unseen and Your power over creation - let me live as long as You know that life is good for me, and take me when You know that death is good for me. O Allah, I ask You for fear of You in secret and in public, for the word of truth in contentment and in anger, for moderation in wealth and in poverty, for bliss that does not end, for joy that does not cease, for contentment with Your decree, for an easy life after death, for the delight of looking upon Your Face and for longing to meet You - without harmful affliction and misleading trial. O Allah, adorn us with the adornment of faith and make us guides who are rightly guided.",
+   "s": "Nasa'i № 1305 · Ahmad · Hisn al-Muslim № 62",
+   "tl": "Allāhumma bi‘ilmika-l-ghayb, waqudratika ‘alā-l-khalq, aḥyinī mā ‘alimta-l-ḥayāta khayran lī, watawaffanī idhā ‘alimta-l-wafāta khayran lī, Allāhumma innī as’aluka khashyataka fī-l-ghaybi wa-sh-shahāda, wa-as’aluka kalimata-l-ḥaqqi fī-r-riḍā wa-l-ghaḍab, wa-as’aluka-l-qaṣda fī-l-ghinā wa-l-faqr, wa-as’aluka na‘īman lā yanfad, wa-as’aluka qurrata ‘aynin lā tanqaṭi‘, wa-as’aluka-r-riḍā ba‘da-l-qaḍā’, wa-as’aluka barda-l-‘ayshi ba‘da-l-mawt, wa-as’aluka ladhdhata-n-naẓari ilā wajhik, wa-sh-shawqa ilā liqā’ika fī ghayri ḍarrā’a muḍirra, walā fitnatin muḍilla, Allāhumma zayyinnā bizīnati-l-īmān, wa-j‘alnā hudātan muhtadīn"
+  },
+  "hisn.22.1": {
+   "t": "Tashahhud (sitting)",
+   "tr": "Greetings are for Allah, and also prayers and all good things. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and messenger.",
+   "s": "Bukhari № 831 · Muslim № 402 · Hisn al-Muslim № 52",
+   "tl": "At-taḥiyyātu lillāh, wa-ṣ-ṣalawāt, wa-ṭ-ṭayyibāt, as-salāmu ‘alayka ayyuhā-n-nabiyyu waraḥmatu-llāhi wabarakātuh, as-salāmu ‘alaynā wa‘alā ‘ibādi-llāhi-ṣ-ṣāliḥīn, ashhadu an lā ilāha illā-llāh, wa-ashhadu anna muḥammadan ‘abduhu warasūluh"
+  },
+  "hisn.37.2": {
+   "t": "When fearing the injustice of a ruler (2)",
+   "tr": "Allah is the Greatest! Allah is mightier than all His creation, Allah is mightier than what I fear and beware of. I seek refuge in Allah, there is no god but Him, who holds the seven heavens from falling onto the earth except by His permission - from the evil of Your servant so-and-so, his armies, followers and supporters from among the jinn and mankind. O Allah, be my protector against their evil. Great is Your praise, mighty is the one You protect, blessed is Your name, and there is no god but You. - 3 times.",
+   "s": "Bukhari, \"al-Adab al-Mufrad\" № 708 · Hisn al-Muslim № 130",
+   "tl": "Allāhu akbar, Allāhu a‘azzu min khalqihi jamī‘ā, Allāhu a‘azzu mimmā akhāfu wa-aḥdhar, a‘ūdhu bi-llāhi-l-ladhī lā ilāha illā huw, al-mumsiki-s-samāwāti-s-sab‘i an yaqa‘na ‘alā-l-arḍi illā bi-idhnih, min sharri ‘abdika fulān, wajunūdihi wa-atbā‘ihi wa-ashyā‘ih, mina-l-jinni wa-l-ins, Allāhumma kun lī jāran min sharrihim, jalla thanā’uka wa‘azza jāruk, watabāraka-smuk, walā ilāha ghayruk"
+  },
+  "hisn.130.10": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (10)",
+   "tr": "The Prophet ﷺ taught one who embraced Islam to pray:\nO Allah, forgive me, have mercy on me, guide me, grant me well-being and provide for me - these words gather for you the good of this world and the Hereafter.",
+   "s": "Muslim № 2697 · Hisn al-Muslim № 263",
+   "tl": "Allāhumma-ghfir lī, wa-rḥamnī, wa-hdinī, wa‘āfinī wa-rzuqnī"
+  },
+  "hisn.67.1": {
+   "t": "Upon sighting the new moon",
+   "tr": "Allah is the Greatest! O Allah, let this month rise over us with security and faith, with safety and Islam and with success in what You love and are pleased with, our Lord. Our Lord and your Lord is Allah.",
+   "s": "Tirmidhi № 3451 · Darimi · Hisn al-Muslim № 175",
+   "tl": "Allāhu akbar, Allāhumma ahillahu ‘alaynā bi-l-amni wa-l-īmān, wa-s-salāmati wa-l-islām, wa-t-tawfīqi limā tuḥibbu rabbanā watarḍā, rabbunā warabbuka-llāh"
+  },
+  "hisn.7.1": {
+   "t": "Upon leaving the toilet",
+   "tr": "I ask Your forgiveness.\nWhen: upon leaving; leave with the right foot.",
+   "s": "Abu Dawud № 30 · Tirmidhi № 7 · Hisn al-Muslim № 11",
+   "tl": "Ghufrānak"
+  },
+  "hisn.24.1": {
+   "t": "Dua after the last tashahhud, before the salam (1)",
+   "tr": "O Allah, I seek refuge in You from the punishment of the grave, from the punishment of Hell, from the trials of life and death and from the evil of the trial of the Dajjal.",
+   "s": "Bukhari № 1377 · Muslim № 588 · Hisn al-Muslim № 55",
+   "tl": "Allāhumma innī a‘ūdhu bika min ‘adhābi-l-qabr, wamin ‘adhābi jahannam, wamin fitnati-l-maḥyā wa-l-mamāt, wamin sharri fitnati-l-masīḥi-d-dajjāl"
+  },
+  "hisn.41.2": {
+   "t": "For settling a debt (2)",
+   "tr": "the dua from chapter 34.",
+   "s": "Bukhari № 2893 · Hisn al-Muslim № 137",
+   "tl": "Allāhumma innī a‘ūdhu bika mina-l-hammi wa-l-ḥazan…"
+  },
+  "hisn.79.1": {
+   "t": "Dua for the newlywed",
+   "tr": "May Allah bless you, send His blessing upon you and unite you both in good.",
+   "s": "Abu Dawud № 2130 · Tirmidhi № 1091 · Hisn al-Muslim № 190",
+   "tl": "Bāraka-llāhu lak, wabāraka ‘alayk, wajama‘a baynakumā fī khayr"
+  },
+  "hisn.40.1": {
+   "t": "When having doubts in faith (1)",
+   "tr": "Seek refuge in Allah (أَعُوذُ بِاللَّهِ) and stop thinking about what the doubt arose about.",
+   "s": "Bukhari № 3276 · Muslim № 134 · Hisn al-Muslim № 133",
+   "tl": "(A‘ūdhu bi-llāh)"
+  },
+  "hisn.118.1": {
+   "t": "On the hills of Safa and Marwah",
+   "tr": "Approaching Safa, the Prophet ﷺ recited: إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ (Indeed, Safa and Marwah are among the symbols of Allah) and said: أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ - I begin with what Allah began with. He climbed until he saw the Kaaba, turned towards the qiblah and said:\nAllah is the Greatest (3 times). There is no god but Allah, alone, without partner; His is the dominion and the praise, He has power over all things. There is no god but Allah, alone; He fulfilled His promise, helped His servant and alone defeated the confederates.\nSay this 3 times, making dua between them; on Marwah - the same as on Safa.",
+   "s": "Muslim № 1218 · Hisn al-Muslim № 236",
+   "tl": "Inna-ṣ-ṣafā wa-l-marwata min sha‘ā’iri-llāh\nAbda’u bimā bada’a-llāhu bih\nAllāhu akbar, Allāhu akbar, Allāhu akbar, lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, lā ilāha illā-llāhu waḥdah, anjaza wa‘dah, wanaṣara ‘abdah, wahazama-l-aḥzāba waḥdah"
+  },
+  "hisn.63.2": {
+   "t": "Supplication for rain (2)",
+   "tr": "O Allah, send us rain! (3 times)",
+   "s": "Bukhari № 1014 · Muslim № 897 · Hisn al-Muslim № 170",
+   "tl": "Allāhumma aghithnā, Allāhumma aghithnā, Allāhumma aghithnā"
+  },
+  "hisn.34.1": {
+   "t": "For anxiety and sorrow (1)",
+   "tr": "O Allah, I am Your servant, son of Your servant and of Your maidservant. My forelock is in Your hand, Your decision concerning me is carried out, Your judgement upon me is just. I ask You by every name that is Yours, by which You have named Yourself, or revealed in Your Book, or taught to any of Your creation, or kept with Yourself in the knowledge of the unseen - make the Quran the spring of my heart, the light of my chest, the removal of my sorrow and the departure of my anxiety.\nWhoever says this, Allah will remove his sorrow and replace it with joy.",
+   "s": "Ahmad № 3712 · Hisn al-Muslim № 120",
+   "tl": "Allāhumma innī ‘abduk, ibnu ‘abdik, ibnu amatik, nāṣiyatī biyadik, māḍin fiyya ḥukmuk, ‘adlun fiyya qaḍā’uk, as’aluka bikulli-smin huwa laka sammayta bihi nafsak, aw anzaltahu fī kitābik, aw ‘allamtahu aḥadan min khalqik, awi-sta’tharta bihi fī ‘ilmi-l-ghaybi ‘indak, an taj‘ala-l-qur’āna rabī‘a qalbī, wanūra ṣadrī, wajalā’a ḥuznī, wadhahāba hammī"
+  },
+  "hisn.130.11": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (11)",
+   "tr": "The best supplication is الْحَمْدُ لِلَّهِ, the best remembrance is لاَ إِلَهَ إِلاَّ اللَّهُ.",
+   "s": "Tirmidhi № 3383 · Ibn Majah № 3800 · Hisn al-Muslim № 264",
+   "tl": "Al-ḥamdu lillāh\nLā ilāha illā-llāh"
+  },
+  "hisn.28.11": {
+   "t": "Before sleep (11)",
+   "tr": "the same as No. 11 in the morning adhkar.",
+   "s": "Abu Dawud № 5067 · Tirmidhi № 3392 · Hisn al-Muslim № 109",
+   "tl": "Allāhumma ‘ālima-l-ghaybi wa-sh-shahāda…"
+  },
+  "hisn.16.2": {
+   "t": "Dua at the beginning of the prayer (after the first takbir) (2)",
+   "tr": "Glory be to You, O Allah, and praise be to You, blessed is Your name, exalted is Your majesty, and there is no god but You.",
+   "s": "Abu Dawud № 775 · Tirmidhi № 242 · Hisn al-Muslim № 28",
+   "tl": "Subḥānaka-llāhumma wabiḥamdik, watabāraka-smuk, wata‘ālā jadduk, walā ilāha ghayruk"
+  },
+  "hisn.45.1": {
+   "t": "How to drive away the devil and his whisperings",
+   "tr": "Seek refuge in Allah: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ.",
+   "s": "Abu Dawud № 4781 · Ibn Majah · Quran 16:98 · Hisn al-Muslim № 141",
+   "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
+  },
+  "hisn.53.1": {
+   "t": "Dua of one afflicted by misfortune",
+   "tr": "Indeed, we belong to Allah and to Him we return. O Allah, reward me in my misfortune and replace it for me with something better.\nWhoever says this, Allah will surely give him a better replacement.",
+   "s": "Muslim № 918 · Hisn al-Muslim № 154",
+   "tl": "Innā lillāhi wa-innā ilayhi rāji‘ūn, Allāhumma jurnī fī muṣībatī wa-akhlif lī khayran minhā"
+  },
+  "hisn.87.1": {
+   "t": "To someone who has done you a favour",
+   "tr": "May Allah reward you with good. - this expresses the best gratitude.",
+   "s": "Tirmidhi № 2035 · Hisn al-Muslim № 198",
+   "tl": "Jazāka-llāhu khayrā"
+  },
+  "hisn.90.1": {
+   "t": "To someone who offered you his wealth",
+   "tr": "May Allah bless you in your family and your wealth.",
+   "s": "Bukhari № 2049 · Hisn al-Muslim № 201",
+   "tl": "Bāraka-llāhu laka fī ahlika wamālik"
+  },
+  "hisn.28.9": {
+   "t": "Before sleep (9)",
+   "tr": "O Allah, Lord of the seven heavens and the Mighty Throne, our Lord and the Lord of all things, Splitter of the grain and the date-stone, Revealer of the Torah, the Gospel and the Quran! I seek refuge in You from the evil of everything that You hold by its forelock. O Allah, You are the First, and there is nothing before You; You are the Last, and there is nothing after You; You are the Manifest, and there is nothing above You; You are the Hidden, and there is nothing closer than You. Settle our debts and free us from poverty.",
+   "s": "Muslim № 2713 · Hisn al-Muslim № 107",
+   "tl": "Allāhumma rabba-s-samāwāti-s-sab‘i warabba-l-‘arshi-l-‘aẓīm, rabbanā warabba kulli shay’, fāliqa-l-ḥabbi wa-n-nawā, wamunzila-t-tawrāti wa-l-injīli wa-l-furqān, a‘ūdhu bika min sharri kulli shay’in anta ākhidhun bināṣiyatih. Allāhumma anta-l-awwalu falaysa qablaka shay’, wa-anta-l-ākhiru falaysa ba‘daka shay’, wa-anta-ẓ-ẓāhiru falaysa fawqaka shay’, wa-anta-l-bāṭinu falaysa dūnaka shay’, iqḍi ‘annā-d-dayna wa-aghninā mina-l-faqr"
+  },
+  "hisn.130.12": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (12)",
+   "tr": "\"The enduring good deeds\" (al-baqiyat as-salihat): سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ.",
+   "s": "Ahmad № 513 (A. Shakir) · Hisn al-Muslim № 265",
+   "tl": "Subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar, walā ḥawla walā quwwata illā bi-llāh"
+  },
+  "hisn.37.1": {
+   "t": "When fearing the injustice of a ruler (1)",
+   "tr": "O Allah, Lord of the seven heavens and the Mighty Throne, be my protector against so-and-so (name him) and his supporters from among Your creation, lest any of them hasten to harm me or transgress. Mighty is the one You protect, great is Your praise, and there is no god but You.",
+   "s": "Bukhari, \"al-Adab al-Mufrad\" № 707 · Hisn al-Muslim № 129",
+   "tl": "Allāhumma rabba-s-samāwāti-s-sab‘, warabba-l-‘arshi-l-‘aẓīm, kun lī jāran min fulāni bni fulān, wa-aḥzābihi min khalā’iqik, an yafruṭa ‘alayya aḥadun minhum aw yaṭghā, ‘azza jāruk, wajalla thanā’uk, walā ilāha illā ant"
+  },
+  "hisn.24.9": {
+   "t": "Dua after the last tashahhud, before the salam (9)",
+   "tr": "O Allah, I ask You - for You are the One, the Self-Sufficient, who neither begets nor is born, and there is none equal to You - forgive me my sins, You are the Forgiving, the Merciful.",
+   "s": "Nasa'i № 1301 · Ahmad · Hisn al-Muslim № 63",
+   "tl": "Allāhumma innī as’aluka yā-llāhu bi-annaka-l-wāḥidu-l-aḥadu-ṣ-ṣamadu-l-ladhī lam yalid walam yūlad walam yakun lahu kufūn aḥad, an taghfira lī dhunūbī innaka anta-l-ghafūru-r-raḥīm"
+  },
+  "hisn.27.13": {
+   "t": "Morning and evening adhkar (13)",
+   "tr": "I am pleased with Allah as Lord, with Islam as religion and with Muhammad ﷺ as prophet. - 3 times; Allah will surely make him pleased on the Day of Judgement.",
+   "s": "Abu Dawud № 5072 · Ahmad · Hisn al-Muslim № 87",
+   "tl": "Raḍītu bi-llāhi rabbā, wabi-l-islāmi dīnā, wabimuḥammadin ṣallā-llāhu ‘alayhi wasallama nabiyyā"
+  },
+  "hisn.112.1": {
+   "t": "Dua for someone you have insulted",
+   "tr": "O Allah, any believer whom I have insulted - make that a means of nearness to You for him on the Day of Resurrection.",
+   "s": "Bukhari № 6361 · Muslim № 2601 · Hisn al-Muslim № 230",
+   "tl": "Allāhumma fa-ayyumā mu’minin sababtuhu fa-j‘al dhālika lahu qurbatan ilayka yawma-l-qiyāma"
+  },
+  "hisn.25.7": {
+   "t": "Dhikr after the salam (after the prayer) (7)",
+   "tr": "...He gives life and causes death, and He has power over all things. - 10 times after Fajr and Maghrib.",
+   "s": "Tirmidhi № 3474 · Ahmad · Hisn al-Muslim № 72",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu yuḥyī wayumītu wahuwa ‘alā kulli shay’in qadīr"
+  },
+  "hisn.15.1": {
+   "t": "Words upon hearing the adhan (1)",
+   "tr": "Repeat after the muezzin everything except \"hayya 'ala-s-salah\" and \"hayya 'ala-l-falah\" - at these say:\nThere is no might and no power except with Allah.",
+   "s": "Bukhari № 613 · Muslim № 385 · Hisn al-Muslim № 22",
+   "tl": "Lā ḥawla walā quwwata illā bi-llāh"
+  },
+  "hisn.101.2": {
+   "t": "The one staying behind - to the traveller (2)",
+   "tr": "May Allah give you piety as provision for the road, forgive your sins and make good easy for you wherever you are.",
+   "s": "Tirmidhi № 3444 · Hisn al-Muslim № 213",
+   "tl": "Zawwadaka-llāhu-t-taqwā, waghafara dhanbak, wayassara laka-l-khayra ḥaythu mā kunt"
+  },
+  "hisn.10.2": {
+   "t": "Upon leaving the house (2)",
+   "tr": "O Allah, I seek refuge in You from going astray or being led astray, from slipping or being made to slip, from wronging or being wronged, from acting ignorantly or being treated ignorantly.",
+   "s": "Abu Dawud № 5094 · Nasa'i № 5486 · Tirmidhi · Hisn al-Muslim № 17",
+   "tl": "Allāhumma innī a‘ūdhu bika an aḍill, aw uḍall, aw azill, aw uzall, aw aẓlim, aw uẓlam, aw ajhal, aw yujhala ‘alayy"
+  },
+  "hisn.9.3": {
+   "t": "Upon completing ablution (3)",
+   "tr": "Glory be to You, O Allah, and praise be to You. I bear witness that there is no god but You, I ask Your forgiveness and I repent to You.",
+   "s": "Nasa'i · Al-Sunan al-Kubra № 9829 · Hisn al-Muslim № 15",
+   "tl": "Subḥānaka-llāhumma wabiḥamdik, ashhadu an lā ilāha illā ant, astaghfiruka wa-atūbu ilayk"
+  },
+  "hisn.34.2": {
+   "t": "For anxiety and sorrow (2)",
+   "tr": "O Allah, I seek refuge in You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, the burden of debt and oppression by people.",
+   "s": "Bukhari № 2893 · Hisn al-Muslim № 121",
+   "tl": "Allāhumma innī a‘ūdhu bika mina-l-hammi wa-l-ḥazan, wa-l-‘ajzi wa-l-kasal, wa-l-bukhli wa-l-jubn, waḍala‘i-d-dayni waghalabati-r-rijāl"
+  },
+  "hisn.27.23": {
+   "t": "Morning and evening adhkar (23)",
+   "tr": "I seek refuge in the perfect words of Allah from the evil of what He has created. - 3 times in the evening; the sting of a venomous creature will not harm him that night.",
+   "s": "Tirmidhi № 3437 · Ahmad · Hisn al-Muslim № 97",
+   "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti min sharri mā khalaq"
+  },
+  "hisn.106.2": {
+   "t": "When something pleasant or unpleasant has happened (2)",
+   "tr": "Upon something unpleasant:\nPraise be to Allah in every circumstance.",
+   "s": "Ibn Majah № 3803 · Ibn as-Sunni · al-Hakim · Hisn al-Muslim № 218",
+   "tl": "Al-ḥamdu lillāhi ‘alā kulli ḥāl"
+  },
+  "hisn.115.1": {
+   "t": "Talbiyah (in ihram during Hajj or Umrah)",
+   "tr": "Here I am before You, O Allah, here I am! Here I am, You have no partner, here I am! Indeed, praise, grace and dominion belong to You, You have no partner.",
+   "s": "Bukhari № 1549 · Muslim № 1184 · Hisn al-Muslim № 233",
+   "tl": "Labbayka-llāhumma labbayk, labbayka lā sharīka laka labbayk, inna-l-ḥamd, wa-n-ni‘ma, laka wa-l-mulk, lā sharīka lak"
+  },
+  "hisn.27.24": {
+   "t": "Morning and evening adhkar (24)",
+   "tr": "Salawat upon the Prophet ﷺ - 10 times in the morning and 10 times in the evening: اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ - such a person will receive his intercession on the Day of Judgement.",
+   "s": "Tabarani · Ibn Abi Asim · As-Salat № 61 · Hisn al-Muslim № 98",
+   "tl": "Allāhumma ṣalli wasallim ‘alā nabiyyinā muḥammad"
+  },
+  "hisn.68.2": {
+   "t": "Upon breaking the fast (iftar) (2)",
+   "tr": "O Allah, I ask You by Your mercy which encompasses all things - forgive me.",
+   "s": "Ibn Majah № 1753 · Hisn al-Muslim № 177",
+   "tl": "Allāhumma innī as’aluka biraḥmatika-l-latī wasi‘at kulla shay’in an taghfira lī"
+  },
+  "hisn.62.1": {
+   "t": "Upon hearing thunder",
+   "tr": "Glory be to the One whom the thunder glorifies with His praise, and the angels out of fear of Him.\nAbdullah ibn az-Zubayr, upon hearing thunder, would stop talking and say this.",
+   "s": "Bukhari, \"al-Adab al-Mufrad\" № 723 · Malik · Al-Muwatta 2/992 · Hisn al-Muslim № 168",
+   "tl": "Subḥāna-l-ladhī yusabbiḥu-r-ra‘du biḥamdihi wa-l-malā’ikatu min khīfatih"
+  },
+  "hisn.70.1": {
+   "t": "After eating (1)",
+   "tr": "Praise be to Allah, who fed me this and provided it for me without any might or power on my part. - past sins are forgiven.",
+   "s": "Abu Dawud № 4023 · Tirmidhi № 3458 · Ibn Majah № 3285 · Hisn al-Muslim № 180",
+   "tl": "Al-ḥamdu lillāhi-l-ladhī aṭ‘amanī hādhā, warazaqanīh, min ghayri ḥawlin minnī walā quwwa"
+  },
+  "hisn.38.1": {
+   "t": "Supplication against an enemy",
+   "tr": "O Allah, Revealer of the Book, Swift in reckoning, defeat the confederates! O Allah, defeat them and shake them.",
+   "s": "Muslim № 1742 · Hisn al-Muslim № 131",
+   "tl": "Allāhumma munzila-l-kitāb, sarī‘a-l-ḥisāb, ihzimi-l-aḥzāb, Allāhumma-hzimhum wazalzilhum"
+  },
+  "hisn.70.2": {
+   "t": "After eating (2)",
+   "tr": "Praise be to Allah - praise abundant, pure and blessed; praise that is never enough, that is never abandoned and that one cannot do without, O our Lord.",
+   "s": "Bukhari № 5458 · Hisn al-Muslim № 181",
+   "tl": "Al-ḥamdu lillāhi ḥamdan kathīran ṭayyiban mubārakan fīh, ghayra makfiyyin walā muwadda‘, walā mustaghnan ‘anhu rabbanā"
+  },
+  "hisn.9.2": {
+   "t": "Upon completing ablution (2)",
+   "tr": "O Allah, make me among those who repent and make me among those who purify themselves.",
+   "s": "Tirmidhi № 55 · Hisn al-Muslim № 14",
+   "tl": "Allāhumma-j‘alnī mina-t-tawwābīn, wa-j‘alnī mina-l-mutaṭahhirīn"
+  },
+  "hisn.5.1": {
+   "t": "Before taking off clothes",
+   "tr": "In the name of Allah. - this is a screen between the eyes of the jinn and a person's nakedness.",
+   "s": "Tirmidhi № 606 · Hisn al-Muslim № 9",
+   "tl": "Bismi-llāh"
+  },
+  "hisn.27.1": {
+   "t": "Morning and evening adhkar (1)",
+   "tr": "When: in the morning - after Fajr until sunrise; in the evening - after Asr until sunset (many scholars also permit after Maghrib).\nAyat al-Kursi (2:255, text above in chapter 25). Whoever recites it in the morning is protected from the jinn until the evening, and in the evening - until the morning.",
+   "s": "al-Hakim № 2064 · Quran 2:255 · Hisn al-Muslim № 75",
+   "tl": "Allāhu lā ilāha illā huwa-l-ḥayyu-l-qayyūmu lā ta’khudhuhu sinatun walā nawmun lahu mā fī-s-samāwāti wamā fī-l-arḍi man dhā-l-ladhī yashfa‘u ‘indahu illā bi-idhnihi ya‘lamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishay’in min ‘ilmihi illā bimā shā’a wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍa walā ya’ūduhu ḥifẓuhumā wahuwa-l-‘aliyyu-l-‘aẓīm"
+  },
+  "hisn.41.1": {
+   "t": "For settling a debt (1)",
+   "tr": "O Allah, suffice me with Your lawful against Your unlawful, and by Your bounty make me independent of all besides You. - The Prophet ﷺ said that if a person had a debt the size of a mountain, Allah would settle it.",
+   "s": "Tirmidhi № 3563 · Hisn al-Muslim № 136",
+   "tl": "Allāhumma-kfinī biḥalālika ‘an ḥarāmik, wa-aghninī bifaḍlika ‘amman siwāk"
+  },
+  "hisn.124.1": {
+   "t": "For pain in the body",
+   "tr": "Place the hand on the painful spot and say:\n3 times,\nthen 7 times:\nI seek refuge in Allah and His power from the evil of what I feel and what I fear.",
+   "s": "Muslim № 2202 · Hisn al-Muslim № 243",
+   "tl": "Bismi-llāh\nA‘ūdhu bi-llāhi waqudratihi min sharri mā ajidu wa-uḥādhir"
+  },
+  "hisn.27.14": {
+   "t": "Morning and evening adhkar (14)",
+   "tr": "O Ever-Living, O Self-Sustaining, by Your mercy I seek help: set right all my affairs and do not leave me to myself even for the blink of an eye.",
+   "s": "al-Hakim № 2000 · Nasa'i · Al-Sunan al-Kubra № 10405 · Hisn al-Muslim № 88",
+   "tl": "Yā ḥayyu yā qayyūmu biraḥmatika astaghīthu aṣliḥ lī sha’nī kullahu walā takilnī ilā nafsī ṭarfata ‘ayn"
+  },
+  "hisn.55.1": {
+   "t": "Dua for the deceased in the janazah prayer (after the third takbir) (1)",
+   "tr": "O Allah, forgive him and have mercy on him, grant him well-being and pardon him. Honour his reception, widen his entrance, wash him with water, snow and hail, cleanse him of sins as You cleanse a white garment of dirt. Give him in exchange a home better than his home, a family better than his family and a spouse better than his spouse, admit him to Paradise and protect him from the punishment of the grave and the punishment of the Fire.",
+   "s": "Muslim № 963 · Hisn al-Muslim № 156",
+   "tl": "Allāhumma-ghfir lahu wa-rḥamh, wa‘āfih, wa-‘fu ‘anh, wa-akrim nuzulah, wawassi‘ mudkhalah, wa-ghsilhu bi-l-mā’i wa-th-thalji wa-l-barad, wanaqqihi mina-l-khaṭāyā kamā naqqayta-th-thawba-l-abyaḍa mina-d-danas, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, wazawjan khayran min zawjih, wa-adkhilhu-l-janna, wa-a‘idhhu min ‘adhābi-l-qabri wa‘adhābi-n-nār"
+  },
+  "hisn.21.2": {
+   "t": "Prostration during Quran recitation (sajdat at-tilawah) (2)",
+   "tr": "O Allah, record for me a reward for this prostration, remove from me by it a burden of sin, make it a treasure for me with You and accept it from me as You accepted it from Your servant Dawud.",
+   "s": "Tirmidhi № 579 · Hisn al-Muslim № 51",
+   "tl": "Allāhumma-ktub lī bihā ‘indaka ajrā, waḍa‘ ‘annī bihā wizrā, wa-j‘alhā lī ‘indaka dhukhrā, wataqabbalhā minnī kamā taqabbaltahā min ‘abdika dāwud"
+  },
+  "hisn.19.3": {
+   "t": "In prostration (sujud) (3)",
+   "tr": "as in ruku'.",
+   "s": "Muslim № 487 · Hisn al-Muslim № 43",
+   "tl": "Subbūḥun quddūs, rabbu-l-malā’ikati wa-r-rūḥ"
+  },
+  "hisn.29.1": {
+   "t": "If you toss and turn at night",
+   "tr": "There is no god but Allah, the One, the Subduer, Lord of the heavens, the earth and what is between them, the Almighty, the Forgiving.",
+   "s": "al-Hakim № 1980 · Nasa'i · Hisn al-Muslim № 112",
+   "tl": "Lā ilāha illā-llāhu-l-wāḥidu-l-qahhār, rabbu-s-samāwāti wa-l-arḍi wamā baynahumā-l-‘azīzu-l-ghaffār"
+  },
+  "hisn.101.1": {
+   "t": "The one staying behind - to the traveller (1)",
+   "tr": "I entrust to Allah your religion, your trustworthiness and the conclusion of your deeds.",
+   "s": "Tirmidhi № 3443 · Ahmad · Hisn al-Muslim № 212",
+   "tl": "Astawdi‘u-llāha dīnak, wa-amānatak, wakhawātīma ‘amalik"
+  },
+  "hisn.17.3": {
+   "t": "In bowing (ruku') (3)",
+   "tr": "Most Glorious, Most Holy, Lord of the angels and the Spirit (Jibril).",
+   "s": "Muslim № 487 · Hisn al-Muslim № 35",
+   "tl": "Subbūḥun quddūs, rabbu-l-malā’ikati wa-r-rūḥ"
+  },
+  "hisn.119.1": {
+   "t": "On the Day of Arafah",
+   "tr": "The best supplication is the supplication on the Day of Arafah, and the best of what I and the prophets before me have said:\nThere is no god but Allah, alone, without partner; His is the dominion and the praise, He has power over all things.",
+   "s": "Tirmidhi № 3585 · Hisn al-Muslim № 237",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr"
+  },
+  "hisn.2.1": {
+   "t": "When putting on clothes",
+   "tr": "Praise be to Allah, who clothed me with this and provided it for me without any might or power on my part.",
+   "s": "Abu Dawud № 4023 · Tirmidhi · Hisn al-Muslim № 5",
+   "tl": "Al-ḥamdu lillāhi-l-ladhī kasānī hādhā (ath-thawb) warazaqanīhi min ghayri ḥawlin minnī walā quwwa"
+  },
+  "hisn.61.1": {
+   "t": "When the wind blows (1)",
+   "tr": "O Allah, I ask You for its good and I seek refuge in You from its evil.",
+   "s": "Abu Dawud № 5097 · Ibn Majah · Hisn al-Muslim № 166",
+   "tl": "Allāhumma innī as’aluka khayrahā, wa-a‘ūdhu bika min sharrihā"
+  },
+  "hisn.14.1": {
+   "t": "Upon leaving the mosque",
+   "tr": "Leave with the left foot and say:\nIn the name of Allah, and prayers and peace be upon the Messenger of Allah. O Allah, I ask You of Your bounty. O Allah, protect me from the accursed devil.",
+   "s": "Muslim № 713 · Ibn Majah № 771 · Hisn al-Muslim № 21",
+   "tl": "Bismi-llāhi wa-ṣ-ṣalātu wa-s-salāmu ‘alā rasūli-llāh, Allāhumma innī as’aluka min faḍlik, Allāhumma-‘ṣimnī mina-sh-shayṭāni-r-rajīm"
+  },
+  "hisn.31.2": {
+   "t": "If you see a bad dream",
+   "tr": "Seek refuge in Allah from the devil and from the evil of what was seen 3 times: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ.",
+   "s": "Muslim № 2262 · Hisn al-Muslim № 114",
+   "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
+  },
+  "hisn.33.1": {
+   "t": "After the salam of witr",
+   "tr": "Glory be to the King, the Most Holy. - 3 times, the third time aloud and drawn out, adding: رَبِّ الْمَلاَئِكَةِ وَالرُّوحِ - Lord of the angels and the Spirit.",
+   "s": "Nasa'i № 1699 · Daraqutni · Hisn al-Muslim № 119",
+   "tl": "Subḥāna-l-maliki-l-quddūs\nRabbi-l-malā’ikati wa-r-rūḥ"
+  },
+  "hisn.24.7": {
+   "t": "Dua after the last tashahhud, before the salam (7)",
+   "tr": "O Allah, I ask You for Paradise and I seek refuge in You from the Fire.",
+   "s": "Abu Dawud № 792 · Hisn al-Muslim № 61",
+   "tl": "Allāhumma innī as’aluka-l-jannata wa-a‘ūdhu bika mina-n-nār"
+  },
+  "hisn.92.1": {
+   "t": "When fearing to fall into shirk (polytheism)",
+   "tr": "O Allah, I seek refuge in You from knowingly associating partners with You, and I ask Your forgiveness for what I do not know.",
+   "s": "Ahmad № 19606 · Hisn al-Muslim № 203",
+   "tl": "Allāhumma innī a‘ūdhu bika an ushrika bika wa-anā a‘lam, wa-astaghfiruka limā lā a‘lam"
+  },
+  "hisn.127.1": {
+   "t": "When offering a sacrifice (slaughtering)",
+   "tr": "In the name of Allah, Allah is the Greatest. O Allah, this is from You and for You. O Allah, accept it from me.",
+   "s": "Muslim № 1967 · Bayhaqi · Hisn al-Muslim № 246",
+   "tl": "Bismi-llāhi wa-llāhu akbar, Allāhumma minka walak, Allāhumma taqabbal minnī"
+  },
+  "hisn.130.4": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (4)",
+   "tr": "saying this is more beloved to the Prophet ﷺ than everything over which the sun rises.",
+   "s": "Muslim № 2695 · Hisn al-Muslim № 257",
+   "tl": "Subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar"
+  },
+  "hisn.80.1": {
+   "t": "Dua of the bridegroom (at the first meeting with the wife) and when buying an animal",
+   "tr": "O Allah, I ask You for her good and the good of the qualities with which You created her, and I seek refuge in You from her evil and the evil of the qualities with which You created her.\nWhen: at the first meeting with the wife - place the hand on her forehead (the front of the head); when buying a camel - take hold of the top of its hump.",
+   "s": "Abu Dawud № 2160 · Ibn Majah № 2252 · Hisn al-Muslim № 191",
+   "tl": "Allāhumma innī as’aluka khayrahā wakhayra mā jabaltahā ‘alayh, wa-a‘ūdhu bika min sharrihā washarri mā jabaltahā ‘alayh"
+  },
+  "hisn.121.1": {
+   "t": "Takbir when throwing the pebbles (jamarat)",
+   "tr": "When throwing each pebble say اللَّهُ أَكْبَرُ. After the first and second pillars - move forward, stand facing the qiblah, raise the hands and make dua. After the third (Jamrat al-Aqabah) - do not stop.",
+   "s": "Bukhari № 1751 · Muslim № 1218 · Hisn al-Muslim № 239",
+   "tl": "Allāhu akbar"
+  },
+  "hisn.69.2": {
+   "t": "Before eating (2)",
+   "tr": "Whom Allah has fed, let him say:\nO Allah, bless it for us and feed us with something better.\nAnd whom He has given milk to drink:\nO Allah, bless it for us and give us more of it.",
+   "s": "Tirmidhi № 3455 · Hisn al-Muslim № 179",
+   "tl": "Allāhumma bārik lanā fīhi wa-aṭ‘imnā khayran minh\nAllāhumma bārik lanā fīhi wazidnā minh"
+  },
+  "hisn.1.2": {
+   "t": "Upon waking up (2)",
+   "tr": "There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things. Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is the Greatest, and there is no might and no power except with Allah, the Most High, the Most Great. My Lord, forgive me.\nWhen: if you wake up during the night. Whoever says this is forgiven, and if he prays, his prayer is accepted.",
+   "s": "Bukhari № 1154 · Hisn al-Muslim № 2",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr, subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar, walā ḥawla walā quwwata illā bi-llāhi-l-‘aliyyi-l-‘aẓīm, rabbi-ghfir lī"
+  },
+  "hisn.36.2": {
+   "t": "Upon meeting an enemy or a person in authority (2)",
+   "tr": "O Allah, You are my support and my helper. By You I move, by You I attack and by You I fight.",
+   "s": "Abu Dawud № 2632 · Tirmidhi · Hisn al-Muslim № 127",
+   "tl": "Allāhumma anta ‘aḍudī, wa-anta naṣīrī, bika ajūl, wabika aṣūl, wabika uqātil"
+  },
+  "hisn.27.21": {
+   "t": "Morning and evening adhkar (21)",
+   "tr": "O Allah, I ask You for beneficial knowledge, good provision and accepted deeds. - in the morning.",
+   "s": "Ibn Majah № 925 · Hisn al-Muslim № 95",
+   "tl": "Allāhumma innī as’aluka ‘ilman nāfi‘ā, warizqan ṭayyibā, wa‘amalan mutaqabbalā"
+  },
+  "hisn.98.1": {
+   "t": "Upon entering the market",
+   "tr": "There is no god but Allah, alone, without partner; His is the dominion and the praise, He gives life and causes death, and He Himself is Ever-Living and does not die. In His hand is all good, and He has power over all things.\nAllah will record a million good deeds, erase a million bad deeds and raise him a million ranks.",
+   "s": "Tirmidhi № 3428 · Ibn Majah № 2235 · Hisn al-Muslim № 209",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, yuḥyī wayumīt, wahuwa ḥayyun lā yamūt, biyadihi-l-khayr, wahuwa ‘alā kulli shay’in qadīr"
+  },
+  "hisn.24.6": {
+   "t": "Dua after the last tashahhud, before the salam (6)",
+   "tr": "O Allah, I seek refuge in You from miserliness, from cowardice, from feeble old age, from the trials of this world and the punishment of the grave.",
+   "s": "Bukhari № 6374 · Hisn al-Muslim № 60",
+   "tl": "Allāhumma innī a‘ūdhu bika mina-l-bukhl, wa-a‘ūdhu bika mina-l-jubn, wa-a‘ūdhu bika min an uradda ilā ardhali-l-‘umur, wa-a‘ūdhu bika min fitnati-d-dunyā, wa‘adhābi-l-qabr"
+  },
+  "hisn.108.3": {
+   "t": "Spreading the salam",
+   "tr": "The best in Islam is to feed people and to greet both those you know and those you do not know.\nGreeting: السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ - Peace be upon you, and the mercy of Allah and His blessings.",
+   "s": "Bukhari № 12 · Muslim № 39 · Hisn al-Muslim № 226",
+   "tl": "As-salāmu ‘alaykum waraḥmatu-llāhi wabarakātuh"
+  },
+  "hisn.18.2": {
+   "t": "Upon rising from bowing (2)",
+   "tr": "Our Lord, to You be praise - praise abundant, pure and blessed.",
+   "s": "Bukhari № 799 · Hisn al-Muslim № 39",
+   "tl": "Rabbanā walaka-l-ḥamd, ḥamdan kathīran ṭayyiban mubārakan fīh"
+  },
+  "hisn.23.1": {
+   "t": "Salawat upon the Prophet ﷺ after the tashahhud (1)",
+   "tr": "O Allah, send prayers upon Muhammad and the family of Muhammad, as You sent prayers upon Ibrahim and the family of Ibrahim - You are Praiseworthy, Glorious. O Allah, send blessings upon Muhammad and the family of Muhammad, as You sent blessings upon Ibrahim and the family of Ibrahim - You are Praiseworthy, Glorious.",
+   "s": "Bukhari № 3370 · Hisn al-Muslim № 53",
+   "tl": "Allāhumma ṣalli ‘alā muḥammad, wa‘alā āli muḥammad, kamā ṣallayta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd, Allāhumma bārik ‘alā muḥammad, wa‘alā āli muḥammad, kamā bārakta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd"
+  },
+  "hisn.57.2": {
+   "t": "Words of condolence (2)",
+   "tr": "If one says the following - it is also good:\nMay Allah increase your reward, grant you beautiful consolation and forgive your deceased.",
+   "s": "an-Nawawi, \"al-Adhkar\", p. 126 · Hisn al-Muslim № 162",
+   "tl": "A‘ẓama-llāhu ajrak, wa-aḥsana ‘azā’ak, waghafara limayyitik"
+  },
+  "hisn.103.1": {
+   "t": "The traveller at dawn",
+   "tr": "Let a hearer bear witness to our praise of Allah and His beautiful favours upon us. Our Lord, be with us and show us favour - seeking refuge in Allah from the Fire.",
+   "s": "Muslim № 2718 · Hisn al-Muslim № 215",
+   "tl": "Samma‘a sāmi‘un biḥamdi-llāhi waḥusni balā’ihi ‘alaynā, rabbanā ṣāḥibnā, wa-afḍil ‘alaynā ‘ā’idhan bi-llāhi mina-n-nār"
+  },
+  "hisn.25.5": {
+   "t": "Dhikr after the salam (after the prayer) (5)",
+   "tr": "Surahs \"Al-Ikhlas\", \"Al-Falaq\" and \"An-Nas\" (112-114) - after every prayer; after Fajr and Maghrib - 3 times each.",
+   "s": "Abu Dawud № 1523 · Nasa'i · Quran 112–114 · Hisn al-Muslim № 70",
+   "tl": "Qul huwa-llāhu aḥad Allāhu-ṣ-ṣamad lam yalid walam yūlad walam yakun llahū kufuwan aḥad qul a‘ūdhu birabbi-l-falaq min sharri mā khalaq wamin sharri ghāsiqin idhā waqab wamin sharri-n-naffāthāti fī-l-‘uqad wamin sharri ḥāsidin idhā ḥasad qul a‘ūdhu birabbi-n-nās maliki-n-nās ilāhi-n-nās min sharri-l-waswāsi-l-khannās al-ladhī yuwaswisu fī ṣudūri-n-nās mina-l-jinnati wa-n-nās"
+  },
+  "hisn.17.2": {
+   "t": "In bowing (ruku') (2)",
+   "tr": "Glory be to You, O Allah, our Lord, and praise be to You. O Allah, forgive me.",
+   "s": "Bukhari № 794 · Muslim № 484 · Hisn al-Muslim № 34",
+   "tl": "Subḥānaka-llāhumma rabbanā wabiḥamdik, Allāhumma-ghfir lī"
+  },
+  "hisn.27.11": {
+   "t": "Morning and evening adhkar (11)",
+   "tr": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things! I bear witness that there is no god but You. I seek refuge in You from the evil of my soul, from the evil of the devil and his call to polytheism, and from bringing evil upon myself or causing it to a Muslim.",
+   "s": "Abu Dawud № 5067 · Tirmidhi № 3529 · Hisn al-Muslim № 85",
+   "tl": "Allāhumma ‘ālima-l-ghaybi wa-sh-shahādati fāṭira-s-samāwāti wa-l-arḍ, rabba kulli shay’in wamalīkah, ashhadu an lā ilāha illā ant, a‘ūdhu bika min sharri nafsī, wamin sharri-sh-shayṭāni washirkih, wa-an aqtarifa ‘alā nafsī sū’ā, aw ajurrahu ilā muslim"
+  },
+  "hisn.126.1": {
+   "t": "Upon fright",
+   "tr": "There is no god but Allah.",
+   "s": "Bukhari № 3346 · Muslim · Hisn al-Muslim № 245",
+   "tl": "Lā ilāha illā-llāh"
+  },
+  "hisn.4.2": {
+   "t": "To someone who has put on new clothes (2)",
+   "tr": "Wear new, live praiseworthy and die a martyr.",
+   "s": "Ibn Majah № 3558 · Hisn al-Muslim № 8",
+   "tl": "Il-bas jadīdā, wa‘ish ḥamīdā, wamut shahīdā"
+  },
+  "hisn.27.20": {
+   "t": "Morning and evening adhkar (20)",
+   "tr": "Glory be to Allah and praise be to Him - by the number of His creation, as much as pleases Him, by the weight of His Throne and by the amount of ink for His words. - 3 times in the morning.",
+   "s": "Muslim № 2726 · Hisn al-Muslim № 94",
+   "tl": "Subḥāna-llāhi wabiḥamdih: ‘adada khalqih, wariḍā nafsih, wazinata ‘arshih, wamidāda kalimātih"
+  },
+  "hisn.17.5": {
+   "t": "In bowing (ruku') (5)",
+   "tr": "Glory be to the Possessor of all might, dominion, grandeur and majesty.",
+   "s": "Abu Dawud № 873 · Nasa'i № 1049 · Hisn al-Muslim № 37",
+   "tl": "Subḥāna dhī-l-jabarūt, wa-l-malakūt, wa-l-kibriyā’, wa-l-‘aẓama"
+  },
+  "hisn.19.1": {
+   "t": "In prostration (sujud) (1)",
+   "tr": "Glory be to my Lord, the Most High. (3 times)",
+   "s": "Tirmidhi № 261 · Muslim № 772 · Abu Dawud · Hisn al-Muslim № 41",
+   "tl": "Subḥāna rabbiya-l-a‘lā"
+  },
+  "hisn.84.1": {
+   "t": "What to say at a gathering",
+   "tr": "My Lord, forgive me and accept my repentance, You are the Accepter of repentance, the Forgiving.\nAt a single gathering of the Prophet ﷺ it was counted that he said this 100 times.",
+   "s": "Tirmidhi № 3434 · Hisn al-Muslim № 195",
+   "tl": "Rabbi-ghfir lī, watub ‘alayy, innaka anta-t-tawwābu-l-ghafūr"
+  },
+  "hisn.39.1": {
+   "t": "When fearing people",
+   "tr": "O Allah, suffice me against them with whatever You will.",
+   "s": "Muslim № 3005 · Hisn al-Muslim № 132",
+   "tl": "Allāhumma-kfinīhim bimā shi’t"
+  },
+  "hisn.19.4": {
+   "t": "In prostration (sujud) (4)",
+   "tr": "O Allah, to You I have prostrated, in You I believe, to You I have submitted. My face has prostrated before the One who created it, shaped it and brought forth its hearing and sight. Blessed is Allah, the Best of creators.",
+   "s": "Muslim № 771 · Hisn al-Muslim № 44",
+   "tl": "Allāhumma laka sajadt, wabika āmant, walaka aslamt, sajada wajhī lilladhī khalaqah, waṣawwarah, washaqqa sam‘ahu wabaṣarah, tabāraka-llāhu aḥsanu-l-khāliqīn"
+  },
+  "hisn.32.1": {
+   "t": "Dua of qunut in witr (1)",
+   "tr": "O Allah, guide me among those You have guided; grant me well-being among those You have granted well-being; take me into Your care among those You have taken into Your care; bless what You have given; protect me from the evil of what You have decreed - for You decree and none decrees over You. The one You befriend is not humiliated, and the one You take as an enemy is not honoured. Blessed are You, our Lord, and exalted.",
+   "s": "Abu Dawud № 1425 · Tirmidhi · Nasa'i · Hisn al-Muslim № 116",
+   "tl": "Allāhumma-hdinī fīman hadayt, wa‘āfinī fīman ‘āfayt, watawallanī fīman tawallayt, wabārik lī fīmā a‘ṭayt, waqinī sharra mā qaḍayt, fa-innaka taqḍī walā yuqḍā ‘alayk, innahu lā yadhillu man wālayt, walā ya‘izzu man ‘ādayt, tabārakta rabbanā wata‘ālayt"
+  },
+  "hisn.27.7": {
+   "t": "Morning and evening adhkar (7)",
+   "tr": "O Allah, whatever blessing I or any of Your creation have this morning is from You alone, without partner. To You be praise and thanks.\nIn the evening: مَا أَمْسَى بِي. Whoever says it has fulfilled the thanks for the day (for the night).",
+   "s": "Abu Dawud № 5073 · Hisn al-Muslim № 81",
+   "tl": "Allāhumma mā aṣbaḥa bī min ni‘matin aw bi-aḥadin min khalqika faminka waḥdaka lā sharīka lak, falaka-l-ḥamdu walaka-sh-shukr\nMā amsā bī"
+  },
+  "hisn.43.1": {
+   "t": "When a matter has become difficult",
+   "tr": "O Allah, nothing is easy except what You have made easy, and You make the difficult easy when You will.",
+   "s": "Ibn Hibban № 2427 · Hisn al-Muslim № 139",
+   "tl": "Allāhumma lā sahla illā mā ja‘altahu sahlā, wa-anta taj‘alu-l-ḥazna idhā shi’ta sahlā"
+  },
+  "hisn.24.10": {
+   "t": "Dua after the last tashahhud, before the salam (10)",
+   "tr": "O Allah, I ask You - for Yours is the praise, there is no god but You, alone, without partner, the Bestower. O Originator of the heavens and the earth, Possessor of majesty and honour, Ever-Living, Self-Sustaining, I ask You for Paradise and I seek refuge in You from the Fire.",
+   "s": "Abu Dawud № 1495 · Nasa'i · Hisn al-Muslim № 64",
+   "tl": "Allāhumma innī as’aluka bi-anna laka-l-ḥamda lā ilāha illā anta waḥdaka lā sharīka laka-l-mannān, yā badī‘a-s-samāwāti wa-l-arḍi yā dhā-l-jalāli wa-l-ikrām, yā ḥayyu yā qayyūmu innī as’aluka-l-jannata wa-a‘ūdhu bika mina-n-nār"
+  },
+  "hisn.106.1": {
+   "t": "When something pleasant or unpleasant has happened (1)",
+   "tr": "Upon something pleasant:\nPraise be to Allah, by whose grace good deeds are completed.",
+   "tl": "Al-ḥamdu lillāhi-l-ladhī bini‘matihi tatimmu-ṣ-ṣāliḥāt",
+   "s": "Ibn Majah № 3803 · Hisn al-Muslim № 218"
+  },
+  "hisn.28.7": {
+   "t": "Before sleep (7)",
+   "tr": "In Your name, O Allah, I die and I live.",
+   "s": "Bukhari № 6324 · Muslim · Hisn al-Muslim № 105",
+   "tl": "Bi-smika-llāhumma amūtu wa-aḥyā"
+  },
+  "hisn.125.1": {
+   "t": "When fearing to cast the evil eye",
+   "tr": "If you see something in your brother, in yourself or in your wealth that you like - ask for blessing for it (for example: بَارَكَ اللَّهُ فِيهِ - may Allah bless it), for the evil eye is real.",
+   "s": "Ibn Majah № 3509 · Ahmad · Hisn al-Muslim № 244",
+   "tl": "Bāraka-llāhu fīh"
+  },
+  "hisn.94.1": {
+   "t": "Against bad omens (superstitions)",
+   "tr": "O Allah, there is no omen except Your decree, there is no good except Your good, and there is no god but You.",
+   "s": "Ahmad № 7045 · Hisn al-Muslim № 205",
+   "tl": "Allāhumma lā ṭayra illā ṭayruk, walā khayra illā khayruk, walā ilāha ghayruk"
+  },
+  "hisn.66.1": {
+   "t": "Supplication for the rain to stop",
+   "tr": "O Allah, around us and not upon us! O Allah, upon the hills and the heights, upon the valley beds and where the trees grow.",
+   "s": "Bukhari № 1014 · Muslim · Hisn al-Muslim № 174",
+   "tl": "Allāhumma ḥawālaynā walā ‘alaynā, Allāhumma ‘alā-l-ākāmi wa-ẓ-ẓirāb, wabuṭūni-l-awdiya, wamanābiti-sh-shajar"
+  },
+  "hisn.1.1": {
+   "t": "Upon waking up (1)",
+   "tr": "Praise be to Allah, who gave us life after He had caused us to die, and to Him is the resurrection.\nWhen: immediately after waking up.",
+   "s": "Bukhari № 6312 · Hisn al-Muslim № 1",
+   "tl": "Al-ḥamdu lillāhi-l-ladhī aḥyānā ba‘da mā amātanā wa-ilayhi-n-nushūr"
+  },
+  "hisn.10.1": {
+   "t": "Upon leaving the house (1)",
+   "tr": "In the name of Allah, I put my trust in Allah, there is no might and no power except with Allah.\nTo whoever says this it is said: \"You are guided, protected and sufficed\", and the devil moves away from him.",
+   "s": "Abu Dawud № 5095 · Tirmidhi № 3426 · Hisn al-Muslim № 16",
+   "tl": "Bismi-llāh, tawakkaltu ‘alā-llāh, walā ḥawla walā quwwata illā bi-llāh"
+  },
+  "hisn.89.1": {
+   "t": "To someone who said \"I love you for the sake of Allah\"",
+   "tr": "May the One for whose sake you love me love you.",
+   "s": "Abu Dawud № 5125 · Hisn al-Muslim № 200",
+   "tl": "Aḥabbaka-l-ladhī aḥbabtanī lah"
+  },
+  "hisn.129.3": {
+   "t": "Istighfar and repentance",
+   "tr": "I ask forgiveness of Allah the Almighty, there is no god but Him, the Ever-Living, the Self-Sustaining, and I repent to Him. - he is forgiven, even if he fled from the battlefield.",
+   "s": "Abu Dawud № 1517 · Tirmidhi · Hisn al-Muslim № 250",
+   "tl": "Astaghfiru-llāha-l-‘aẓīma-l-ladhī lā ilāha illā huwa-l-ḥayyu-l-qayyūmu wa-atūbu ilayh"
+  },
+  "hisn.28.6": {
+   "t": "Before sleep (6)",
+   "tr": "O Allah, protect me from Your punishment on the day You resurrect Your servants.\nWhen: placing the right hand under the cheek, 3 times.",
+   "s": "Abu Dawud № 5045 · Tirmidhi · Hisn al-Muslim № 104",
+   "tl": "Allāhumma qinī ‘adhābaka yawma tab‘athu ‘ibādak"
+  },
+  "hisn.110.2": {
+   "t": "The crowing of the rooster and the braying of the donkey",
+   "tr": "Upon hearing a donkey bray - seek refuge in Allah from the devil: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ - it has seen a devil.",
+   "s": "Bukhari № 3303 · Muslim · Hisn al-Muslim № 228",
+   "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
+  },
+  "hisn.72.1": {
+   "t": "To someone who gave you a drink or intended to give one",
+   "tr": "O Allah, feed the one who fed me, and give drink to the one who gave me drink.",
+   "s": "Muslim № 2055 · Hisn al-Muslim № 183",
+   "tl": "Allāhumma aṭ‘im man aṭ‘amanī, wa-sqi man saqānī"
+  },
+  "hisn.19.6": {
+   "t": "In prostration (sujud) (6)",
+   "tr": "O Allah, forgive me all my sins - the small and the great, the first and the last, the open and the secret.",
+   "s": "Muslim № 483 · Hisn al-Muslim № 46",
+   "tl": "Allāhumma-ghfir lī dhanbī kullah, diqqahu wajillah, wa-awwalahu wa’ākhirah, wa‘alāniyatahu wasirrah"
+  },
+  "hisn.27.18": {
+   "t": "Morning and evening adhkar (18)",
+   "tr": "There is no god but Allah, alone, without partner; His is the dominion and the praise, He has power over all things. - 10 times (or 1 time, if there is no strength).",
+   "s": "Abu Dawud № 5077 · Nasa'i · Hisn al-Muslim № 92",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr"
+  },
+  "hisn.65.1": {
+   "t": "After rain",
+   "tr": "We have been given rain by the bounty and mercy of Allah.",
+   "s": "Bukhari № 846 · Muslim № 71 · Hisn al-Muslim № 173",
+   "tl": "Muṭirnā bifaḍli-llāhi waraḥmatih"
+  },
+  "hisn.27.12": {
+   "t": "Morning and evening adhkar (12)",
+   "tr": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing. - 3 times; nothing will harm him.",
+   "s": "Abu Dawud № 5088 · Tirmidhi № 3388 · Hisn al-Muslim № 86",
+   "tl": "Bismi-llāhi-l-ladhī lā yaḍurru ma‘a-smihi shay’un fī-l-arḍi walā fī-s-samā’i wahuwa-s-samī‘u-l-‘alīm"
+  },
+  "hisn.28.4": {
+   "t": "Before sleep (4)",
+   "tr": "In Your name, my Lord, I lay down on my side, and by You I rise. If You take my soul, have mercy on it, and if You release it, protect it as You protect Your righteous servants.\nWhen: if you got out of bed and returned - shake out the bed with the edge of the izar 3 times, saying \"bismillah\".",
+   "s": "Bukhari № 6320 · Muslim № 2714 · Hisn al-Muslim № 102",
+   "tl": "Bi-smika rabbī waḍa‘tu janbī, wabika arfa‘uh, fa-in amsakta nafsī fa-rḥamhā, wa-in arsaltahā fa-ḥfaẓhā bimā taḥfaẓu bihi ‘ibādaka-ṣ-ṣāliḥīn"
+  },
+  "hisn.20.1": {
+   "t": "Between the two prostrations (1)",
+   "tr": "My Lord, forgive me, my Lord, forgive me.",
+   "s": "Abu Dawud № 874 · Hisn al-Muslim № 48",
+   "tl": "Rabbi-ghfir lī, rabbi-ghfir lī"
+  },
+  "hisn.130.6": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (6)",
+   "tr": "for each utterance a palm tree is planted in Paradise.",
+   "s": "Tirmidhi № 3464 · Hisn al-Muslim № 259",
+   "tl": "Subḥāna-llāhi-l-‘aẓīmi wabiḥamdih"
+  },
+  "hisn.25.1": {
+   "t": "Dhikr after the salam (after the prayer) (1)",
+   "tr": "I ask Allah's forgiveness (3 times). O Allah, You are Peace, and from You is peace, blessed are You, Possessor of majesty and honour.",
+   "s": "Muslim № 591 · Hisn al-Muslim № 66",
+   "tl": "Astaghfiru-llāh (3), Allāhumma anta-s-salām, waminka-s-salām, tabārakta yā dhā-l-jalāli wa-l-ikrām"
+  },
+  "hisn.27.9": {
+   "t": "Morning and evening adhkar (9)",
+   "tr": "Allah is sufficient for me, there is no god but Him, in Him I put my trust, and He is the Lord of the Mighty Throne. - 7 times; Allah will relieve him of what worries him in this world and the Hereafter.",
+   "s": "Abu Dawud № 5081 · Hisn al-Muslim № 83",
+   "tl": "Ḥasbiya-llāhu lā ilāha illā huwa ‘alayhi tawakkaltu wahuwa rabbu-l-‘arshi-l-‘aẓīm"
+  },
+  "hisn.56.2": {
+   "t": "Dua for a deceased child in the janazah prayer (2)",
+   "tr": "If one says the following - it is also good:\nO Allah, make him a forerunner and a treasure for his parents and an intercessor whose intercession is accepted. O Allah, make their scales heavy through him and increase their reward, join him with the righteous believers, place him in the care of Ibrahim, protect him by Your mercy from the punishment of Hell and give him a home better than his home and a family better than his family. O Allah, forgive our predecessors, our children who have gone before us, and those who preceded us in faith.",
+   "tl": "Allāhumma-j‘alhu faraṭan wadhukhran liwālidayh, washafī‘an mujābā, Allāhumma thaqqil bihi mawāzīnahumā, wa-a‘ẓim bihi ujūrahumā, wa-alḥiqhu biṣāliḥi-l-mu’minīn, wa-j‘alhu fī kafālati ibrāhīm, waqihi biraḥmatika ‘adhāba-l-jaḥīm, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, Allāhumma-ghfir li-aslāfinā, wa-afrāṭinā, waman sabaqanā bi-l-īmān",
+   "s": "Ibn Qudamah · Al-Mughni 3/416 · Hisn al-Muslim № 160"
+  },
+  "hisn.27.3": {
+   "t": "Morning and evening adhkar (3)",
+   "tr": "We have reached the morning, and the dominion that belongs to Allah greets the morning. Praise be to Allah, there is no god but Allah, alone, without partner; His is the dominion and the praise, He has power over all things. My Lord, I ask You for the good of this day and of what comes after it, and I seek refuge in You from the evil of this day and of what comes after it. My Lord, I seek refuge in You from laziness and the hardship of old age. My Lord, I seek refuge in You from punishment in the Fire and in the grave.\nIn the evening: أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ … and instead of \"this day\" - \"this night\" (هَذِهِ اللَّيْلَةِ … مَا بَعْدَهَا).",
+   "s": "Muslim № 2723 · Hisn al-Muslim № 77",
+   "tl": "Aṣbaḥnā wa-aṣbaḥa-l-mulku lillāh, wa-l-ḥamdu lillāh, lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, rabbi as’aluka khayra mā fī hādhā-l-yawmi wakhayra mā ba‘dah, wa-a‘ūdhu bika min sharri mā fī hādhā-l-yawmi washarri mā ba‘dah, rabbi a‘ūdhu bika mina-l-kasali wasū’i-l-kibar, rabbi a‘ūdhu bika min ‘adhābin fī-n-nāri wa‘adhābin fī-l-qabr\nAmsaynā wa-amsā-l-mulku lillāh…\n(Hādhihi-l-layla… mā ba‘dahā)"
+  },
+  "hisn.93.1": {
+   "t": "To someone who said \"Barakallahu fik\" (May Allah bless you)",
+   "tr": "And may Allah bless you.",
+   "s": "Ibn as-Sunni № 278 · Hisn al-Muslim № 204",
+   "tl": "Wafīka bāraka-llāh"
+  },
+  "hisn.28.3": {
+   "t": "Before sleep (3)",
+   "tr": "The last two verses of Surah \"Al-Baqarah\" (2:285-286), beginning with آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ … - whoever recites them at night, they will suffice him.",
+   "s": "Bukhari № 5009 · Muslim № 808 · Quran 2:285–286 · Hisn al-Muslim № 101",
+   "tl": "Āmana-r-rasūlu bimā unzila ilayhi min rabbih…"
+  },
+  "hisn.12.1": {
+   "t": "On the way to the mosque",
+   "tr": "O Allah, place light in my heart, light on my tongue, light in my hearing, light in my sight; light above me and below me, on my right and on my left, in front of me and behind me; place light in my soul, increase and magnify light for me, give me light and make me light. O Allah, grant me light, place light in my sinews, in my flesh, in my blood, in my hair and in my skin.",
+   "s": "Muslim № 763 · Bukhari · Hisn al-Muslim № 19",
+   "tl": "Allāhumma-j‘al fī qalbī nūrā, wafī lisānī nūrā, wafī sam‘ī nūrā, wafī baṣarī nūrā, wamin fawqī nūrā, wamin taḥtī nūrā, wa‘an yamīnī nūrā, wa‘an shimālī nūrā, wamin amāmī nūrā, wamin khalfī nūrā, wa-j‘al fī nafsī nūrā, wa-a‘ẓim lī nūrā, wa‘aẓẓim lī nūrā, wa-j‘al lī nūrā, wa-j‘alnī nūrā, Allāhumma a‘ṭinī nūrā, wa-j‘al fī ‘aṣabī nūrā, wafī laḥmī nūrā, wafī damī nūrā, wafī sha‘rī nūrā, wafī basharī nūrā"
+  },
+  "hisn.36.3": {
+   "t": "Upon meeting an enemy or a person in authority (3)",
+   "tr": "Allah is sufficient for us, and how excellent a Guardian He is.",
+   "s": "Bukhari № 4563 · Hisn al-Muslim № 128",
+   "tl": "Ḥasbunā-llāhu wani‘ma-l-wakīl"
+  },
+  "hisn.86.1": {
+   "t": "To someone who said \"Ghafarallahu lak\" (May Allah forgive you)",
+   "tr": "And you.",
+   "s": "Ahmad 5/82 · Nasa'i · ʿAmal al-Yawm wa-l-Layla, 218 · Hisn al-Muslim № 197",
+   "tl": "Walak"
+  },
+  "hisn.55.3": {
+   "t": "Dua for the deceased in the janazah prayer (after the third takbir) (3)",
+   "tr": "O Allah, so-and-so, son of so-and-so, is under Your care and protection - save him from the trial of the grave and the punishment of the Fire. You are true to the promise and to the truth - forgive him and have mercy on him, You are the Forgiving, the Merciful.",
+   "s": "Abu Dawud № 3202 · Ibn Majah № 1499 · Hisn al-Muslim № 158",
+   "tl": "Allāhumma inna fulāna bna fulānin fī dhimmatik, waḥabli jiwārik, faqihi min fitnati-l-qabri wa‘adhābi-n-nār, wa-anta ahlu-l-wafā’i wa-l-ḥaqq, fa-ghfir lahu wa-rḥamhu innaka anta-l-ghafūru-r-raḥīm"
+  },
+  "hisn.25.6": {
+   "t": "Dhikr after the salam (after the prayer) (6)",
+   "tr": "Ayat al-Kursi after every prayer - nothing stands between the one who recites it and Paradise except death.\nAllah - there is no god but Him, the Ever-Living, the Self-Sustaining. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and on the earth. Who can intercede with Him except by His permission? He knows their past and their future, and they grasp of His knowledge only what He wills. His Throne encompasses the heavens and the earth, and guarding them does not tire Him. He is the Most High, the Most Great.",
+   "s": "Nasa'i · Al-Sunan al-Kubra № 9928 · Quran 2:255 · Hisn al-Muslim № 71",
+   "tl": "Allāhu lā ilāha illā huwa-l-ḥayyu-l-qayyūmu lā ta’khudhuhu sinatun walā nawmun lahu mā fī-s-samāwāti wamā fī-l-arḍi man dhā-l-ladhī yashfa‘u ‘indahu illā bi-idhnihi ya‘lamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishay’in min ‘ilmihi illā bimā shā’a wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍa walā ya’ūduhu ḥifẓuhumā wahuwa-l-‘aliyyu-l-‘aẓīm"
+  },
+  "hisn.15.2": {
+   "t": "Words upon hearing the adhan (2)",
+   "tr": "After the muezzin pronounces the shahadah:\nAnd I bear witness that there is no god but Allah, alone, without partner, and that Muhammad is His servant and messenger. I am pleased with Allah as Lord, with Muhammad as messenger and with Islam as religion.\nWhoever says this, his sins are forgiven.",
+   "s": "Muslim № 386 · Hisn al-Muslim № 23",
+   "tl": "Wa-anā ashhadu an lā ilāha illā-llāhu waḥdahu lā sharīka lah, wa-anna muḥammadan ‘abduhu warasūluh, raḍītu bi-llāhi rabbā, wabimuḥammadin rasūlā, wabi-l-islāmi dīnā"
+  },
+  "hisn.100.1": {
+   "t": "The traveller - to those staying behind",
+   "tr": "I entrust you to Allah, with whom what is entrusted is never lost.",
+   "s": "Ibn Majah № 2825 · Ahmad · Hisn al-Muslim № 211",
+   "tl": "Astawdi‘ukumu-llāha-l-ladhī lā taḍī‘u wadā’i‘uh"
+  },
+  "hisn.130.1": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (1)",
+   "tr": "100 times a day: sins are forgiven, even if they are like the foam of the sea.",
+   "s": "Bukhari № 6405 · Muslim · Hisn al-Muslim № 254",
+   "tl": "Subḥāna-llāhi wabiḥamdih"
+  },
+  "hisn.20.2": {
+   "t": "Between the two prostrations (2)",
+   "tr": "O Allah, forgive me, have mercy on me, guide me, make up for my shortcomings, grant me well-being and provision and raise me.",
+   "s": "Abu Dawud № 850 · Tirmidhi · Ibn Majah · Hisn al-Muslim № 49",
+   "tl": "Allāhumma-ghfir lī, wa-rḥamnī, wa-hdinī, wa-jburnī, wa‘āfinī, wa-rzuqnī, wa-rfa‘nī"
+  },
+  "hisn.130.5": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (5)",
+   "tr": "Say سُبْحَانَ اللَّهِ 100 times - a thousand good deeds are recorded or a thousand sins are erased.",
+   "s": "Muslim № 2698 · Hisn al-Muslim № 258",
+   "tl": "Subḥāna-llāh"
+  },
+  "hisn.35.1": {
+   "t": "In great grief (distress) (1)",
+   "tr": "There is no god but Allah, the Almighty, the Forbearing. There is no god but Allah, Lord of the Mighty Throne. There is no god but Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne.",
+   "s": "Bukhari № 6346 · Muslim № 2730 · Hisn al-Muslim № 122",
+   "tl": "Lā ilāha illā-llāhu-l-‘aẓīmu-l-ḥalīm, lā ilāha illā-llāhu rabbu-l-‘arshi-l-‘aẓīm, lā ilāha illā-llāhu rabbu-s-samāwāti warabbu-l-arḍi warabbu-l-‘arshi-l-karīm"
+  },
+  "hisn.24.11": {
+   "t": "Dua after the last tashahhud, before the salam (11)",
+   "tr": "O Allah, I ask You, bearing witness that You are Allah, there is no god but You, the One, the Self-Sufficient, who neither begets nor is born, and there is none equal to You. - The Prophet ﷺ said that this is the greatest name of Allah: whoever asks by it is given.",
+   "s": "Abu Dawud № 1493 · Tirmidhi № 3475 · Hisn al-Muslim № 65",
+   "tl": "Allāhumma innī as’aluka bi-annī ashhadu annaka anta-llāhu lā ilāha illā anta-l-aḥadu-ṣ-ṣamadu-l-ladhī lam yalid walam yūlad walam yakun lahu kufūn aḥad"
+  },
+  "hisn.28.13": {
+   "t": "Before sleep (12)",
+   "tr": "O Allah, I have surrendered my soul to You, entrusted my affair to You, turned my face to You and made You my support, out of longing for You and fear of You. There is no refuge and no escape from You except to You. I believe in Your Book which You have revealed and in Your Prophet whom You have sent.\nWhen: perform ablution, lie on the right side, and let these be the last words. If he dies that night, he will die upon the fitrah.",
+   "s": "Bukhari № 6313 · Muslim № 2710 · Hisn al-Muslim № 111",
+   "tl": "Allāhumma aslamtu nafsī ilayk, wafawwaḍtu amrī ilayk, wawajjahtu wajhī ilayk, wa-alja’tu ẓahrī ilayk, raghbatan warahbatan ilayk, lā malja’a walā manjā minka illā ilayk, āmantu bikitābika-l-ladhī anzalt, wabinabiyyika-l-ladhī arsalt"
+  },
+  "hisn.59.1": {
+   "t": "After burial",
+   "tr": "O Allah, forgive him. O Allah, make him firm.\nThe Prophet ﷺ, having finished the burial, would stand at the grave and say: \"Ask forgiveness for your brother and firmness for him - he is now being questioned\".",
+   "s": "Abu Dawud № 3221 · Hisn al-Muslim № 164",
+   "tl": "Allāhumma-ghfir lah, Allāhumma thabbith"
+  },
+  "hisn.105.1": {
+   "t": "Upon returning from a journey",
+   "tr": "On every elevation say takbir 3 times, then:\nThere is no god but Allah, alone, without partner; His is the dominion and the praise, He has power over all things. Returning, repenting, worshipping and praising our Lord. Allah has fulfilled His promise, helped His servant and alone defeated the confederates.",
+   "s": "Bukhari № 6385 · Muslim № 1344 · Hisn al-Muslim № 217",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr, āyibūn, tā’ibūn, ‘ābidūn, lirabbinā ḥāmidūn, ṣadaqa-llāhu wa‘dah, wanaṣara ‘abdah, wahazama-l-aḥzāba waḥdah"
+  },
+  "hisn.130.2": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (2)",
+   "tr": "10 times: like freeing four descendants of Isma'il.",
+   "s": "Bukhari № 6404 · Muslim · Hisn al-Muslim № 255",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr"
+  },
+  "hisn.27.22": {
+   "t": "Morning and evening adhkar (22)",
+   "tr": "I ask Allah's forgiveness and repent to Him. - 100 times a day.",
+   "s": "Muslim № 2702 · Bukhari · Hisn al-Muslim № 96",
+   "tl": "Astaghfiru-llāha wa-atūbu ilayh"
+  },
+  "hisn.58.1": {
+   "t": "When lowering the deceased into the grave",
+   "tr": "In the name of Allah and according to the sunnah of the Messenger of Allah.",
+   "s": "Abu Dawud № 3213 · Hisn al-Muslim № 163",
+   "tl": "Bismi-llāhi wa‘alā sunnati rasūli-llāh"
+  },
+  "hisn.85.1": {
+   "t": "Expiation of a gathering (at the end)",
+   "tr": "Glory be to You, O Allah, and praise be to You. I bear witness that there is no god but You, I ask Your forgiveness and I repent to You.\nWhat (was excessive) at this gathering is forgiven.",
+   "s": "Abu Dawud № 4859 · Tirmidhi № 3433 · Nasa'i · Hisn al-Muslim № 196",
+   "tl": "Subḥānaka-llāhumma wabiḥamdik, ashhadu an lā ilāha illā ant, astaghfiruka wa-atūbu ilayk"
+  },
+  "hisn.28.5": {
+   "t": "Before sleep (5)",
+   "tr": "O Allah, You created my soul and You take it; to You belong its death and its life. If You give it life, protect it, and if You cause it to die, forgive it. O Allah, I ask You for well-being.",
+   "s": "Muslim № 2712 · Hisn al-Muslim № 103",
+   "tl": "Allāhumma innaka khalaqta nafsī wa-anta tawaffāhā, laka mamātuhā wamaḥyāhā, in aḥyaytahā fa-ḥfaẓhā, wa-in amattahā fa-ghfir lahā. Allāhumma innī as’aluka-l-‘āfiya"
+  },
+  "hisn.15.3": {
+   "t": "Words upon hearing the adhan (3)",
+   "tr": "After the adhan - send salawat upon the Prophet ﷺ (for example, the \"Ibrahimi salawat\" from the tashahhud).",
+   "s": "Muslim № 406 · Hisn al-Muslim № 24",
+   "tl": "Allāhumma ṣalli ‘alā muḥammad, wa‘alā āli muḥammad, kamā ṣallayta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd, Allāhumma bārik ‘alā muḥammad, wa‘alā āli muḥammad, kamā bārakta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd"
+  },
+  "hisn.26.1": {
+   "t": "Dua of istikharah (asking for the choice of good)",
+   "tr": "When: when facing an important decision - pray 2 rak'ahs of voluntary prayer, then say:\nO Allah, I ask You to help me choose by Your knowledge, I ask for strength by Your power and I ask of Your great bounty. You are able and I am not; You know and I do not; You are the Knower of all that is hidden. O Allah, if You know that this matter (name it) is good for me in my religion, my life and the outcome of my affairs (or: now and in the future), then decree it for me, make it easy for me and bless it. And if You know that this matter is bad for me in my religion, my life and the outcome of my affairs, then turn it away from me and turn me away from it, decree for me the good wherever it may be, and make me content with it.\nThe one who seeks the choice of the Creator and consults believing people will not regret it.",
+   "s": "Bukhari № 1166 · Hisn al-Muslim № 74",
+   "tl": "Allāhumma innī astakhīruka bi‘ilmik, wa-astaqdiruka biqudratik, wa-as’aluka min faḍlika-l-‘aẓīm, fa-innaka taqdiru walā aqdir, wata‘lamu walā a‘lam, wa-anta ‘allāmu-l-ghuyūb, Allāhumma in kunta ta‘lamu anna hādhā-l-amra (wayusammī ḥājatah) khayrun lī fī dīnī wama‘āshī wa‘āqibati amrī (aw qāl: ‘ājilihi wa’ājilih) fa-qdurhu lī wayassirhu lī thumma bārik lī fīh, wa-in kunta ta‘lamu anna hādhā-l-amra sharrun lī fī dīnī wama‘āshī wa‘āqibati amrī (aw qāl: ‘ājilihi wa’ājilih) fa-ṣrifhu ‘annī wa-ṣrifnī ‘anhu wa-qdur liya-l-khayra ḥaythu kān, thumma arḍinī bih"
+  },
+  "hisn.24.4": {
+   "t": "Dua after the last tashahhud, before the salam (4)",
+   "tr": "O Allah, forgive me what I have done before and after, in secret and in public, what I have done in excess and what You know better than I. You bring forward and You hold back, there is no god but You.",
+   "s": "Muslim № 771 · Hisn al-Muslim № 58",
+   "tl": "Allāhumma-ghfir lī mā qaddamt, wamā akhkhart, wamā asrart, wamā a‘lant, wamā asraft, wamā anta a‘lamu bihi minnī, anta-l-muqaddim, wa-anta-l-mu’akhkhir, lā ilāha illā ant"
+  },
+  "hisn.71.1": {
+   "t": "Dua of the guest for the host",
+   "tr": "O Allah, bless them in what You have provided them, forgive them and have mercy on them.",
+   "s": "Muslim № 2042 · Hisn al-Muslim № 182",
+   "tl": "Allāhumma bārik lahum fīmā razaqtahum, wa-ghfir lahum wa-rḥamhum"
+  },
+  "hisn.82.1": {
+   "t": "In anger",
+   "tr": "I seek refuge in Allah from the accursed devil.",
+   "s": "Bukhari № 6115 · Muslim № 2610 · Hisn al-Muslim № 193",
+   "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
+  },
+  "hisn.28.8": {
+   "t": "Before sleep (8)",
+   "tr": "this is better than a servant.",
+   "s": "Bukhari № 3705 · Muslim № 2727 · Hisn al-Muslim № 106",
+   "tl": "Subḥāna-llāh (33), al-ḥamdu lillāh (33), Allāhu akbar (34)"
+  },
+  "hisn.113.1": {
+   "t": "How to praise a Muslim",
+   "tr": "If it is necessary to praise someone, say:\nI consider so-and-so (to be such-and-such), and Allah is his Reckoner, and I do not vouch for anyone before Allah - if you know this about him.",
+   "s": "Muslim № 3000 · Hisn al-Muslim № 231",
+   "tl": "Aḥsibu fulānā, wa-llāhu ḥasībuh, walā uzakkī ‘alā-llāhi aḥadā"
+  },
+  "hisn.27.19": {
+   "t": "Morning and evening adhkar (19)",
+   "tr": "The same - 100 times a day in the morning: a reward like freeing 10 slaves, 100 good deeds are recorded, 100 bad deeds are erased, protection from the devil until the evening.",
+   "s": "Bukhari № 6403 · Muslim · Hisn al-Muslim № 93",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr"
+  },
+  "hisn.28.1": {
+   "t": "Before sleep (1)",
+   "tr": "Cup the palms together, blow into them and recite Surahs \"Al-Ikhlas\", \"Al-Falaq\", \"An-Nas\", then wipe the palms over as much of the body as possible, starting with the head, face and front of the body. 3 times.",
+   "s": "Bukhari № 5017 · Muslim · Quran 112–114 · Hisn al-Muslim № 99",
+   "tl": "Qul huwa-llāhu aḥad Allāhu-ṣ-ṣamad lam yalid walam yūlad walam yakun llahū kufuwan aḥad qul a‘ūdhu birabbi-l-falaq min sharri mā khalaq wamin sharri ghāsiqin idhā waqab wamin sharri-n-naffāthāti fī-l-‘uqad wamin sharri ḥāsidin idhā ḥasad qul a‘ūdhu birabbi-n-nās maliki-n-nās ilāhi-n-nās min sharri-l-waswāsi-l-khannās al-ladhī yuwaswisu fī ṣudūri-n-nās mina-l-jinnati wa-n-nās"
+  },
+  "hisn.25.3": {
+   "t": "Dhikr after the salam (after the prayer) (3)",
+   "tr": "...there is no might and no power except with Allah. There is no god but Allah, and we worship none but Him. His are the blessings, the bounty and the beautiful praise. There is no god but Allah, we are sincere to Him in religion, even though the disbelievers dislike it.",
+   "s": "Muslim № 594 · Hisn al-Muslim № 68",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, lā ḥawla walā quwwata illā bi-llāh, lā ilāha illā-llāh, walā na‘budu illā iyyāh, lahu-n-ni‘matu walahu-l-faḍlu walahu-th-thanā’u-l-ḥasan, lā ilāha illā-llāhu mukhliṣīna lahu-d-dīna walaw kariha-l-kāfirūn"
+  },
+  "hisn.49.2": {
+   "t": "When visiting the sick (2)",
+   "tr": "I ask Allah the Almighty, Lord of the Mighty Throne, to cure you. - 7 times; if death has not yet come, Allah will cure him.",
+   "s": "Abu Dawud № 3106 · Tirmidhi № 2083 · Hisn al-Muslim № 148",
+   "tl": "As’alu-llāha-l-‘aẓīma rabba-l-‘arshi-l-‘aẓīmi an yashfiyak"
+  },
+  "hisn.24.2": {
+   "t": "Dua after the last tashahhud, before the salam (2)",
+   "tr": "...and I seek refuge in You from sin and from debt.",
+   "s": "Bukhari № 832 · Muslim № 589 · Hisn al-Muslim № 56",
+   "tl": "Allāhumma innī a‘ūdhu bika min ‘adhābi-l-qabr, wa-a‘ūdhu bika min fitnati-l-masīḥi-d-dajjāl, wa-a‘ūdhu bika min fitnati-l-maḥyā wa-l-mamāt, Allāhumma innī a‘ūdhu bika mina-l-ma’thami wa-l-maghram"
+  },
+  "hisn.117.1": {
+   "t": "Between the Yemeni Corner and the Black Stone",
+   "tr": "Our Lord, give us good in this world and good in the Hereafter and protect us from the punishment of the Fire.",
+   "s": "Abu Dawud № 1519 · Hisn al-Muslim № 235",
+   "tl": "Rabbanā ātinā fī-d-dunyā ḥasanatan wafī-l-ākhirati ḥasanatan waqinā ‘adhāba-n-nār"
+  },
+  "hisn.3.1": {
+   "t": "When putting on new clothes",
+   "tr": "O Allah, to You belongs the praise, You have clothed me with it. I ask You for its good and the good for which it was made, and I seek refuge in You from its evil and the evil for which it was made.",
+   "s": "Abu Dawud № 4020 · Tirmidhi · Hisn al-Muslim № 6",
+   "tl": "Allāhumma laka-l-ḥamdu anta kasawtanīh, as’aluka min khayrihi wakhayri mā ṣuni‘a lah, wa-a‘ūdhu bika min sharrihi washarri mā ṣuni‘a lah"
+  },
+  "hisn.40.2": {
+   "t": "When having doubts in faith (2)",
+   "tr": "Say: آمَنْتُ بِاللَّهِ وَرُسُلِهِ - I believe in Allah and His messengers.",
+   "s": "Muslim № 134 · Hisn al-Muslim № 134",
+   "tl": "Āmantu bi-llāhi warusulih"
+  },
+  "hisn.15.4": {
+   "t": "Words upon hearing the adhan (4)",
+   "tr": "Then:\nO Allah, Lord of this perfect call and of the prayer to be established, grant Muhammad \"al-wasilah\" (the highest rank in Paradise) and excellence, and raise him to the praiseworthy station that You have promised him.\nWhoever says this will receive the intercession of the Prophet ﷺ on the Day of Judgement.",
+   "s": "Bukhari № 614 · Hisn al-Muslim № 25",
+   "tl": "Allāhumma rabba hādhihi-d-da‘wati-t-tāmma, wa-ṣ-ṣalāti-l-qā’ima, āti muḥammadan-l-wasīlata wa-l-faḍīla, wa-b‘athhu maqāman maḥmūdan-l-ladhī wa‘adtah"
+  },
+  "hisn.19.5": {
+   "t": "In prostration (sujud) (5)",
+   "tr": "as in ruku'.",
+   "s": "Abu Dawud № 873 · Hisn al-Muslim № 45",
+   "tl": "Subḥāna dhī-l-jabarūt, wa-l-malakūt, wa-l-kibriyā’, wa-l-‘aẓama"
+  },
+  "hisn.27.5": {
+   "t": "Morning and evening adhkar (5)",
+   "tr": "Sayyid al-istighfar (the best supplication for forgiveness):\nO Allah, You are my Lord, there is no god but You. You created me, I am Your servant and I hold to Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin - forgive me, for no one forgives sins but You.\nWhoever says this during the day with conviction and dies before the evening will enter Paradise; likewise at night.",
+   "s": "Bukhari № 6306 · Hisn al-Muslim № 79",
+   "tl": "Allāhumma anta rabbī lā ilāha illā ant, khalaqtanī wa-anā ‘abduk, wa-anā ‘alā ‘ahdika wawa‘dika mā-staṭa‘t, a‘ūdhu bika min sharri mā ṣana‘t, abū’u laka bini‘matika ‘alayy, wa-abū’u bidhanbī fa-ghfir lī fa-innahu lā yaghfiru-dh-dhunūba illā ant"
+  },
+  "hisn.8.1": {
+   "t": "Before ablution (wudu)",
+   "tr": "In the name of Allah.",
+   "s": "Abu Dawud № 101 · Ibn Majah · Hisn al-Muslim № 12",
+   "tl": "Bismi-llāh"
+  },
+  "hisn.61.2": {
+   "t": "When the wind blows (2)",
+   "tr": "O Allah, I ask You for the good of this wind, the good of what is in it and the good of what it has been sent with, and I seek refuge in You from its evil, the evil of what is in it and the evil of what it has been sent with.",
+   "s": "Muslim № 899 · Bukhari · Hisn al-Muslim № 167",
+   "tl": "Allāhumma innī as’aluka khayrahā, wakhayra mā fīhā, wakhayra mā ursilat bih, wa-a‘ūdhu bika min sharrihā, washarri mā fīhā, washarri mā ursilat bih"
+  },
+  "hisn.27.10": {
+   "t": "Morning and evening adhkar (10)",
+   "tr": "O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask for pardon and well-being in my religion, my worldly affairs, my family and my wealth. O Allah, conceal my faults and calm my fears. O Allah, guard me from in front, behind, on my right, on my left and from above, and I seek refuge in Your greatness from being suddenly destroyed from beneath.",
+   "s": "Abu Dawud № 5074 · Ibn Majah · Hisn al-Muslim № 84",
+   "tl": "Allāhumma innī as’aluka-l-‘afwa wa-l-‘āfiyata fī-d-dunyā wa-l-ākhira, Allāhumma innī as’aluka-l-‘afwa wa-l-‘āfiyata fī dīnī wadunyāya wa-ahlī wamālī, Allāhumma-stur ‘awrātī, wa’āmin raw‘ātī, Allāhumma-ḥfaẓnī min bayni yadayy, wamin khalfī, wa‘an yamīnī, wa‘an shimālī, wamin fawqī, wa-a‘ūdhu bi‘aẓamatika an ughtāla min taḥtī"
+  },
+  "hisn.130.9": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (9)",
+   "tr": "The Prophet ﷺ told a Bedouin to say:\nThere is no god but Allah, alone, without partner. Allah is the Greatest, abundant praise be to Allah, glory be to Allah, Lord of the worlds, there is no might and no power except with Allah, the Almighty, the All-Wise.\nAnd for himself to ask: اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَارْزُقْنِي - O Allah, forgive me, have mercy on me, guide me and provide for me.",
+   "s": "Muslim № 2696 · Hisn al-Muslim № 262",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, Allāhu akbaru kabīrā, wa-l-ḥamdu lillāhi kathīrā, subḥāna-llāhi rabbi-l-‘ālamīn, lā ḥawla walā quwwata illā bi-llāhi-l-‘azīzi-l-ḥakīm\nAllāhumma-ghfir lī, wa-rḥamnī, wa-hdinī, wa-rzuqnī"
+  },
+  "hisn.4.1": {
+   "t": "To someone who has put on new clothes (1)",
+   "tr": "May you wear it out, and may Allah give you another in its place.",
+   "s": "Abu Dawud № 4020 · Hisn al-Muslim № 7",
+   "tl": "Tublī wayukhlifu-llāhu ta‘ālā"
+  },
+  "hisn.16.3": {
+   "t": "Dua at the beginning of the prayer (after the first takbir) (3)",
+   "tr": "I have turned my face to the One who created the heavens and the earth, as a monotheist, and I am not of the polytheists. My prayer, my worship, my life and my death are for Allah, Lord of the worlds, He has no partner; this I have been commanded, and I am of the Muslims. O Allah, You are the King, there is no god but You. You are my Lord and I am Your servant. I have wronged myself and I acknowledge my sin - forgive me all my sins, for no one forgives sins but You. Guide me to the best of character - no one guides to it but You, and turn away from me bad character - no one turns it away but You. Here I am, at Your service; all good is in Your hands, and evil is not attributed to You. I exist by You and return to You. Blessed are You and exalted, I ask Your forgiveness and I repent to You.",
+   "s": "Muslim № 771 · Hisn al-Muslim № 29",
+   "tl": "Wajjahtu wajhiya lilladhī faṭara-s-samāwāti wa-l-arḍa ḥanīfan wamā anā mina-l-mushrikīn, inna ṣalātī, wanusukī, wamaḥyāy, wamamātī lillāhi rabbi-l-‘ālamīn, lā sharīka lahu wabidhalika umirtu wa-anā mina-l-muslimīn. Allāhumma anta-l-maliku lā ilāha illā ant, anta rabbī wa-anā ‘abduk, ẓalamtu nafsī wa-‘taraftu bidhanbī fa-ghfir lī dhunūbī jamī‘an innahu lā yaghfiru-dh-dhunūba illā ant, wa-hdinī li-aḥsani-l-akhlāqi lā yahdī li-aḥsanihā illā ant, wa-ṣrif ‘annī sayyi’ahā lā yaṣrifu ‘annī sayyi’ahā illā ant, labbayka wasa‘dayk, wa-l-khayru kulluhu fī yadayk, wa-sh-sharru laysa ilayk, anā bika wa-ilayk, tabārakta wata‘ālayt, astaghfiruka wa-atūbu ilayk"
+  },
+  "hisn.35.4": {
+   "t": "In great grief (distress) (4)",
+   "tr": "Allah, Allah is my Lord, I associate nothing with Him.",
+   "s": "Abu Dawud № 1525 · Hisn al-Muslim № 125",
+   "tl": "Allāhu-llāhu rabbī lā ushriku bihi shay’ā"
+  },
+  "hisn.54.1": {
+   "t": "When closing the eyes of the deceased",
+   "tr": "O Allah, forgive (so-and-so - say the name), raise his rank among the rightly guided, be his successor for those he leaves behind, forgive us and him, O Lord of the worlds, widen his grave for him and illuminate it.",
+   "s": "Muslim № 920 · Hisn al-Muslim № 155",
+   "tl": "Allāhumma-ghfir li(fulān) wa-rfa‘ darajatahu fī-l-mahdiyyīn, wa-khlufhu fī ‘aqibihi fī-l-ghābirīn, wa-ghfir lanā walahu yā rabba-l-‘ālamīn, wa-fsaḥ lahu fī qabrih, wanawwir lahu fīh"
+  },
+  "hisn.23.2": {
+   "t": "Salawat upon the Prophet ﷺ after the tashahhud (2)",
+   "tr": "O Allah, send prayers upon Muhammad, his wives and his offspring, as You sent prayers upon the family of Ibrahim, and send blessings upon Muhammad, his wives and his offspring, as You sent blessings upon the family of Ibrahim - You are Praiseworthy, Glorious.",
+   "s": "Muslim № 407 · Bukhari · Hisn al-Muslim № 54",
+   "tl": "Allāhumma ṣalli ‘alā muḥammadin wa‘alā azwājihi wadhurriyyatih, kamā ṣallayta ‘alā āli ibrāhīm, wabārik ‘alā muḥammadin wa‘alā azwājihi wadhurriyyatih, kamā bārakta ‘alā āli ibrāhīm, innaka ḥamīdun majīd"
+  },
+  "hisn.56.1": {
+   "t": "Dua for a deceased child in the janazah prayer (1)",
+   "tr": "O Allah, protect him from the punishment of the grave.",
+   "s": "Malik № 537 · Hisn al-Muslim № 160",
+   "tl": "Allāhumma a‘idhhu min ‘adhābi-l-qabr"
+  },
+  "hisn.102.1": {
+   "t": "Takbir and tasbih on the road",
+   "tr": "When going uphill (upward) - say اللَّهُ أَكْبَرُ (Allah is the Greatest), and when going down - سُبْحَانَ اللَّهِ (Glory be to Allah).",
+   "s": "Bukhari № 2993 · Hisn al-Muslim № 214",
+   "tl": "Allāhu akbar\nSubḥāna-llāh"
+  },
+  "hisn.83.1": {
+   "t": "Upon seeing a person afflicted by misfortune (illness, trial)",
+   "tr": "Praise be to Allah, who has spared me from what He has tried you with, and has favoured me over many of those He has created.\nSay it to yourself so as not to hurt the person; then this trial will not befall you.",
+   "s": "Tirmidhi № 3431 · Hisn al-Muslim № 194",
+   "tl": "Al-ḥamdu lillāhi-l-ladhī ‘āfānī mimmā-btalāka bih, wafaḍḍalanī ‘alā kathīrin mimman khalaqa tafḍīlā"
+  },
+  "hisn.109.1": {
+   "t": "If a non-Muslim greets you",
+   "tr": "And upon you.",
+   "s": "Bukhari № 6258 · Muslim · Hisn al-Muslim № 227",
+   "tl": "Wa‘alaykum"
+  },
+  "hisn.81.1": {
+   "t": "Before marital intimacy",
+   "tr": "In the name of Allah. O Allah, keep the devil away from us and keep the devil away from what You grant us (from the child).\nIf a child is decreed for them, the devil will never harm it.",
+   "s": "Bukhari № 141 · Muslim № 1434 · Hisn al-Muslim № 192",
+   "tl": "Bismi-llāh, Allāhumma jannibnā-sh-shayṭān, wajannibi-sh-shayṭāna mā razaqtanā"
+  },
+  "hisn.128.1": {
+   "t": "Against the plots of the rebellious devils",
+   "tr": "I seek refuge in the perfect words of Allah, which neither the righteous nor the wicked can surpass - from the evil of what He has created, made and scattered; from the evil of what descends from the sky and what ascends to it; from the evil of what He has scattered on the earth and what comes out of it; from the evil of the trials of night and day; and from the evil of every night visitor, except a visitor who comes with good, O Most Merciful!",
+   "s": "Ahmad № 15461 · Hisn al-Muslim № 247",
+   "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti-l-latī lā yujāwizuhunna barrun walā fājirun min sharri mā khalaq, wabara’a wadhara’, wamin sharri mā yanzilu mina-s-samā’, wamin sharri mā ya‘ruju fīhā, wamin sharri mā dhara’a fī-l-arḍ, wamin sharri mā yakhruju minhā, wamin sharri fitani-l-layli wa-n-nahār, wamin sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bikhayrin yā raḥmān"
+  },
+  "hisn.57.1": {
+   "t": "Words of condolence (1)",
+   "tr": "Indeed, to Allah belongs what He took, and to Him belongs what He gave, and everything with Him has an appointed term. So be patient and hope for the reward of Allah.",
+   "s": "Bukhari № 7377 · Muslim № 923 · Hisn al-Muslim № 162",
+   "tl": "Inna lillāhi mā akhadh, walahu mā a‘ṭā, wakullu shay’in ‘indahu bi-ajalin musammā, faltaṣbir waltaḥtasib"
+  },
+  "hisn.130.3": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (3)",
+   "tr": "Two words, light on the tongue, heavy on the scales, beloved to the Most Merciful:\nGlory be to Allah and praise be to Him, glory be to Allah the Almighty.",
+   "s": "Bukhari № 6682 · Muslim № 2694 · Hisn al-Muslim № 256",
+   "tl": "Subḥāna-llāhi wabiḥamdih, subḥāna-llāhi-l-‘aẓīm"
+  },
+  "hisn.130.8": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (8)",
+   "tr": "The words most beloved to Allah are four: سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ - it does not matter which you begin with.",
+   "s": "Muslim № 2137 · Hisn al-Muslim № 261",
+   "tl": "Subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar"
+  },
+  "hisn.63.1": {
+   "t": "Supplication for rain (1)",
+   "tr": "O Allah, give us rain that is saving, wholesome, abundant, beneficial and not harmful, soon and not delayed.",
+   "s": "Abu Dawud № 1169 · Hisn al-Muslim № 169",
+   "tl": "Allāhumma asqinā ghaythan mughīthan marī’an marī‘ā, nāfi‘an ghayra ḍārr, ‘ājilan ghayra ājil"
+  },
+  "hisn.19.7": {
+   "t": "In prostration (sujud) (7)",
+   "tr": "O Allah, I seek refuge in Your pleasure from Your anger, in Your pardon from Your punishment, I seek refuge in You from You. I cannot count Your praises - You are as You have praised Yourself.",
+   "s": "Muslim № 486 · Hisn al-Muslim № 47",
+   "tl": "Allāhumma innī a‘ūdhu biriḍāka min sakhaṭik, wabimu‘āfātika min ‘uqūbatik, wa-a‘ūdhu bika mink, lā uḥṣī thanā’an ‘alayk, anta kamā athnayta ‘alā nafsik"
+  },
+  "hisn.24.3": {
+   "t": "Dua after the last tashahhud, before the salam (3)",
+   "tr": "O Allah, I have greatly wronged myself, and no one forgives sins but You. Forgive me with forgiveness from You and have mercy on me - You are the Forgiving, the Merciful.",
+   "s": "Bukhari № 6326 · Muslim № 2705 · Hisn al-Muslim № 57",
+   "tl": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, walā yaghfiru-dh-dhunūba illā ant, fa-ghfir lī maghfiratan min ‘indik, wa-rḥamnī, innaka anta-l-ghafūru-r-raḥīm"
+  },
+  "hisn.95.1": {
+   "t": "When mounting a means of transport (riding, getting into a car, etc.)",
+   "tr": "In the name of Allah. Praise be to Allah. Glory be to the One who has subjected this to us, for we ourselves could not have done it, and indeed, to our Lord we shall return. Praise be to Allah (3 times). Allah is the Greatest (3 times). Glory be to You, O Allah, I have wronged myself - forgive me, for no one forgives sins but You.",
+   "s": "Abu Dawud № 2602 · Tirmidhi · Hisn al-Muslim № 206",
+   "tl": "Bismi-llāh, al-ḥamdu lillāh, subḥāna-l-ladhī sakhkhara lanā hādhā wamā kunnā lahu muqrinīn, wa-innā ilā rabbinā lamunqalibūn, al-ḥamdu lillāh, al-ḥamdu lillāh, al-ḥamdu lillāh, Allāhu akbar, Allāhu akbar, Allāhu akbar, subḥānaka-llāhumma innī ẓalamtu nafsī fa-ghfir lī, fa-innahu lā yaghfiru-dh-dhunūba illā ant"
+  },
+  "hisn.36.1": {
+   "t": "Upon meeting an enemy or a person in authority (1)",
+   "tr": "O Allah, we place You before them and seek refuge in You from their evil.",
+   "s": "Abu Dawud № 1537 · Hisn al-Muslim № 126",
+   "tl": "Allāhumma innā naj‘aluka fī nuḥūrihim, wana‘ūdhu bika min shurūrihim"
+  },
+  "hisn.77.3": {
+   "t": "When sneezing (3)",
+   "tr": "The one who sneezed replies: يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ - May Allah guide you and set your affairs right.",
+   "s": "Bukhari № 6224 · Hisn al-Muslim № 188",
+   "tl": "Yahdīkumu-llāhu wayuṣliḥu bālakum"
+  },
+  "hisn.25.4": {
+   "t": "Dhikr after the salam (after the prayer) (4)",
+   "tr": "and as the hundredth:\nWhoever says this after every prayer, his sins are forgiven, even if they are like the foam of the sea.",
+   "s": "Muslim № 597 · Hisn al-Muslim № 69",
+   "tl": "Subḥāna-llāh (33), al-ḥamdu lillāh (33), Allāhu akbar (33)\nLā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr"
+  },
+  "hisn.27.8": {
+   "t": "Morning and evening adhkar (8)",
+   "tr": "O Allah, grant health to my body, my hearing and my sight, there is no god but You. O Allah, I seek refuge in You from disbelief and poverty and from the punishment of the grave, there is no god but You. - 3 times.",
+   "s": "Abu Dawud № 5090 · Ahmad · Hisn al-Muslim № 82",
+   "tl": "Allāhumma ‘āfinī fī badanī, Allāhumma ‘āfinī fī sam‘ī, Allāhumma ‘āfinī fī baṣarī, lā ilāha illā ant. Allāhumma innī a‘ūdhu bika mina-l-kufr, wa-l-faqr, wa-a‘ūdhu bika min ‘adhābi-l-qabr, lā ilāha illā ant"
+  },
+  "hisn.48.1": {
+   "t": "Protection of children",
+   "tr": "I place you both under the protection of the perfect words of Allah from every devil, every venomous creature and every evil eye.\nThis is how the Prophet ﷺ protected Hasan and Husayn. For one child: أُعِيذُكَ (to a boy) / أُعِيذُكِ (to a girl).",
+   "s": "Bukhari № 3371 · Hisn al-Muslim № 146",
+   "tl": "U‘īdhukumā bikalimāti-llāhi-t-tāmma, min kulli shayṭānin wahāmma, wamin kulli ‘aynin lāmma\nU‘īdhuk\nU‘īdhuk"
+  },
+  "hisn.32.2": {
+   "t": "Dua of qunut in witr (2)",
+   "tr": "as in chapter 19 (sujud).",
+   "s": "Abu Dawud № 1427 · Tirmidhi № 3566 · Hisn al-Muslim № 117",
+   "tl": "Allāhumma innī a‘ūdhu biriḍāka min sakhaṭik…"
+  },
+  "hisn.27.6": {
+   "t": "Morning and evening adhkar (6)",
+   "tr": "O Allah, this morning I call upon You, the bearers of Your Throne, Your angels and all Your creation to witness that You are Allah, there is no god but You, alone, without partner, and that Muhammad is Your servant and messenger.\n4 times (in the evening: أَمْسَيْتُ). Whoever says it 4 times, Allah will free him from the Fire.",
+   "s": "Abu Dawud № 5078 · Hisn al-Muslim № 80",
+   "tl": "Allāhumma innī aṣbaḥtu ushhiduk, wa-ushhidu ḥamalata ‘arshik, wamalā’ikatak, wajamī‘a khalqik, annaka anta-llāhu lā ilāha illā anta waḥdaka lā sharīka lak, wa-anna muḥammadan ‘abduka warasūluk\nAmsayt"
+  },
+  "hisn.51.1": {
+   "t": "Words of the terminally ill (1)",
+   "tr": "O Allah, forgive me, have mercy on me and join me with the Highest Companionship.",
+   "s": "Bukhari № 5674 · Muslim № 2444 · Hisn al-Muslim № 150",
+   "tl": "Allāhumma-ghfir lī wa-rḥamnī wa-alḥiqnī bi-r-rafīqi-l-a‘lā"
+  },
+  "hisn.104.1": {
+   "t": "When stopping on a journey (at any place)",
+   "tr": "I seek refuge in the perfect words of Allah from the evil of what He has created.\nNothing will harm you until you leave that place.",
+   "s": "Muslim № 2708 · Hisn al-Muslim № 216",
+   "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti min sharri mā khalaq"
+  },
+  "hisn.73.1": {
+   "t": "When breaking the fast as someone's guest",
+   "tr": "May the fasting break their fast with you, may the righteous eat your food, and may the angels pray for you.",
+   "s": "Abu Dawud № 3854 · Ibn Majah № 1747 · Hisn al-Muslim № 184",
+   "tl": "Afṭara ‘indakumu-ṣ-ṣā’imūn, wa-akala ṭa‘āmakumu-l-abrār, waṣallat ‘alaykumu-l-malā’ika"
+  },
+  "hisn.6.1": {
+   "t": "Before entering the toilet",
+   "tr": "(In the name of Allah.) O Allah, I seek refuge in You from the male and female devils (from filth and all that is filthy).\nWhen: before entering; enter with the left foot.",
+   "s": "Bukhari № 142 · Muslim № 375 · Hisn al-Muslim № 10",
+   "tl": "(Bismi-llāh)llāhumma innī a‘ūdhu bika mina-l-khubuthi wa-l-khabā’ith"
+  },
+  "hisn.63.3": {
+   "t": "Supplication for rain (3)",
+   "tr": "O Allah, give water to Your servants and Your livestock, spread Your mercy and revive Your dead land.",
+   "s": "Abu Dawud № 1176 · Hisn al-Muslim № 171",
+   "tl": "Allāhumma-sqi ‘ibādak, wabahā’imak, wa-nshur raḥmatak, wa-aḥyi baladaka-l-mayyit"
+  },
+  "hisn.78.1": {
+   "t": "If a disbeliever sneezes and praises Allah",
+   "tr": "May Allah guide you and set your affairs right.",
+   "s": "Abu Dawud № 5033 · Tirmidhi № 2739 · Hisn al-Muslim № 189",
+   "tl": "Yahdīkumu-llāhu wayuṣliḥu bālakum"
+  },
+  "hisn.91.1": {
+   "t": "To someone who lent you money - upon repayment",
+   "tr": "May Allah bless you in your family and wealth. Indeed, the recompense for a loan is gratitude and repayment.",
+   "s": "Nasa'i № 4683 · Ibn Majah · Hisn al-Muslim № 202",
+   "tl": "Bāraka-llāhu laka fī ahlika wamālik, innamā jazā’u-s-salafi-l-ḥamdu wa-l-adā’"
+  },
+  "hisn.24.5": {
+   "t": "Dua after the last tashahhud, before the salam (5)",
+   "tr": "O Allah, help me to remember You, to thank You and to worship You well.",
+   "s": "Abu Dawud № 1522 · Nasa'i № 1303 · Hisn al-Muslim № 59",
+   "tl": "Allāhumma a‘innī ‘alā dhikrik, washukrik, waḥusni ‘ibādatik"
+  },
+  "hisn.69.1": {
+   "t": "Before eating (1)",
+   "tr": "In the name of Allah.\nIf you forgot at the beginning - say: بِسْمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ - In the name of Allah at its beginning and at its end.",
+   "s": "Abu Dawud № 3767 · Tirmidhi · Hisn al-Muslim № 178",
+   "tl": "Bismi-llāh\nBismi-llāhi fī awwalihi wa’ākhirih"
+  },
+  "hisn.55.2": {
+   "t": "Dua for the deceased in the janazah prayer (after the third takbir) (2)",
+   "tr": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our men and our women. O Allah, whomever of us You keep alive, keep him alive in Islam, and whomever You take, take him with faith. O Allah, do not deprive us of the reward for him and do not let us go astray after him.",
+   "s": "Ibn Majah № 1498 · Ahmad · Hisn al-Muslim № 157",
+   "tl": "Allāhumma-ghfir liḥayyinā wamayyitinā, washāhidinā waghā’ibinā, waṣaghīrinā wakabīrinā, wadhakarinā wa-unthānā, Allāhumma man aḥyaytahu minnā fa-aḥyihi ‘alā-l-islām, waman tawaffaytahu minnā fatawaffahu ‘alā-l-īmān, Allāhumma lā taḥrimnā ajrahu walā tuḍillanā ba‘dah"
+  },
+  "hisn.130.7": {
+   "t": "The virtues of tasbih, tahmid, tahlil and takbir (7)",
+   "tr": "a treasure from the treasures of Paradise.",
+   "s": "Bukhari № 6409 · Muslim № 2704 · Hisn al-Muslim № 260",
+   "tl": "Lā ḥawla walā quwwata illā bi-llāh"
+  },
+  "hisn.51.3": {
+   "t": "Words of the terminally ill (3)",
+   "tr": "There is no god but Allah, Allah is the Greatest. There is no god but Allah, alone. There is no god but Allah, alone, without partner. There is no god but Allah, His is the dominion and the praise. There is no god but Allah, and there is no might and no power except with Allah.\nWhoever says this during illness and dies - the Fire will not touch him.",
+   "s": "Tirmidhi № 3430 · Ibn Majah № 3794 · Hisn al-Muslim № 152",
+   "tl": "Lā ilāha illā-llāhu wa-llāhu akbar, lā ilāha illā-llāhu waḥdah, lā ilāha illā-llāhu waḥdahu lā sharīka lah, lā ilāha illā-llāhu lahu-l-mulku walahu-l-ḥamd, lā ilāha illā-llāhu walā ḥawla walā quwwata illā bi-llāh"
+  },
+  "hisn.27.16": {
+   "t": "Morning and evening adhkar (16)",
+   "tr": "We have reached the morning upon the natural disposition of Islam, upon the word of sincerity (monotheism), upon the religion of our Prophet Muhammad ﷺ and upon the faith of our father Ibrahim, who was a monotheist, a Muslim, and was not of the polytheists. In the evening: أَمْسَيْنَا.",
+   "s": "Ahmad № 15360 · Hisn al-Muslim № 90",
+   "tl": "Aṣbaḥnā ‘alā fiṭrati-l-islām, wa‘alā kalimati-l-ikhlāṣ, wa‘alā dīni nabiyyinā muḥammadin ṣallā-llāhu ‘alayhi wasallam, wa‘alā millati abīnā ibrāhīm, ḥanīfan musliman wamā kāna mina-l-mushrikīn\nAmsaynā"
+  },
+  "hisn.114.1": {
+   "t": "When you are praised",
+   "tr": "O Allah, do not take me to account for what they say, forgive me what they do not know (and make me better than they think).",
+   "s": "Bukhari, \"al-Adab al-Mufrad\" № 761 · Hisn al-Muslim № 232",
+   "tl": "Allāhumma lā tu’ākhidhnī bimā yaqūlūn, wa-ghfir lī mā lā ya‘lamūn, (wa-j‘alnī khayran mimmā yaẓunnūn)"
+  },
+  "hisn.27.4": {
+   "t": "Morning and evening adhkar (4)",
+   "tr": "O Allah, by You we have reached the morning and the evening, by You we live and die, and to You is the resurrection.\nIn the evening: اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ - ...and to You is the return.",
+   "s": "Tirmidhi № 3391 · Hisn al-Muslim № 78",
+   "tl": "Allāhumma bika aṣbaḥnā, wabika amsaynā, wabika naḥyā, wabika namūtu wa-ilayka-n-nushūr\nAllāhumma bika amsaynā, wabika aṣbaḥnā, wabika naḥyā, wabika namūtu wa-ilayka-l-maṣīr"
+  },
+  "hisn.21.1": {
+   "t": "Prostration during Quran recitation (sajdat at-tilawah) (1)",
+   "tr": "My face has prostrated before the One who created it and brought forth its hearing and sight by His might and power. Blessed is Allah, the Best of creators.",
+   "s": "Tirmidhi № 580 · Ahmad · Hisn al-Muslim № 50",
+   "tl": "Sajada wajhī lilladhī khalaqah, washaqqa sam‘ahu wabaṣarahu biḥawlihi waquwwatih, fatabāraka-llāhu aḥsanu-l-khāliqīn"
+  },
+  "hisn.116.1": {
+   "t": "Takbir at the Black Stone",
+   "tr": "The Prophet ﷺ performed tawaf riding a camel, and every time he came to the corner with the Black Stone, he pointed to it with something in his hand and said: اللَّهُ أَكْبَرُ.",
+   "s": "Bukhari № 1613 · Hisn al-Muslim № 234",
+   "tl": "Allāhu akbar"
+  },
+  "hisn.97.1": {
+   "t": "Upon entering a village or town",
+   "tr": "O Allah, Lord of the seven heavens and all they shade, Lord of the seven earths and all they carry, Lord of the devils and all they lead astray, Lord of the winds and all they scatter! I ask You for the good of this village, the good of its inhabitants and of what is in it, and I seek refuge in You from its evil, the evil of its inhabitants and of what is in it.",
+   "s": "Ibn as-Sunni № 524 · al-Hakim · Hisn al-Muslim № 208",
+   "tl": "Allāhumma rabba-s-samāwāti-s-sab‘i wamā aẓlaln, warabba-l-araḍīna-s-sab‘i wamā aqlaln, warabba-sh-shayāṭīni wamā aḍlaln, warabba-r-riyāḥi wamā dharayn, as’aluka khayra hādhihi-l-qarya, wakhayra ahlihā, wakhayra mā fīhā, wa-a‘ūdhu bika min sharrihā, washarri ahlihā, washarri mā fīhā"
+  },
+  "hisn.99.1": {
+   "t": "If the vehicle (animal) stumbles",
+   "tr": "In the name of Allah.",
+   "s": "Abu Dawud № 4982 · Hisn al-Muslim № 210",
+   "tl": "Bismi-llāh"
+  },
+  "hisn.47.2": {
+   "t": "Congratulations on the birth of a child and the reply to it (2)",
+   "tr": "The parent's reply:\nMay Allah bless you and send His blessing upon you, reward you with good, grant you the like of it and generously reward you.",
+   "s": "an-Nawawi, \"al-Adhkar\", p. 289 · Hisn al-Muslim № 145",
+   "tl": "Bāraka-llāhu laka wabāraka ‘alayk, wajazāka-llāhu khayrā, warazaqaka-llāhu mithlah, wa-ajzala thawābak"
+  },
+  "hisn.40.3": {
+   "t": "When having doubts in faith (3)",
+   "tr": "Recite: هُوَ الأَوَّلُ وَالآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ\nHe is the First and the Last, the Manifest and the Hidden, and He has knowledge of all things. (57:3)",
+   "s": "Abu Dawud № 5110 · Hisn al-Muslim № 135",
+   "tl": "Huwa-l-awwalu wa-l-ākhiru wa-ẓ-ẓāhiru wa-l-bāṭinu wahuwa bikulli shay’in ‘alīm"
+  },
+  "hisn.16.4": {
+   "t": "Dua at the beginning of the prayer (after the first takbir) (4)",
+   "tr": "O Allah, Lord of Jibril, Mika'il and Israfil, Creator of the heavens and the earth, Knower of the unseen and the seen! You will judge between Your servants in that wherein they differed. Guide me by Your permission to the truth in that wherein they differed - You guide whom You will to a straight path.\nWhen: the Prophet ﷺ began the night prayer with this.",
+   "s": "Muslim № 770 · Hisn al-Muslim № 30",
+   "tl": "Allāhumma rabba jibrā’īla wamīkā’īla wa-isrāfīl, fāṭira-s-samāwāti wa-l-arḍ, ‘ālima-l-ghaybi wa-sh-shahāda, anta taḥkumu bayna ‘ibādika fīmā kānū fīhi yakhtalifūn, ihdinī limā-khtulifa fīhi mina-l-ḥaqqi bi-idhnik, innaka tahdī man tashā’u ilā ṣirāṭin mustaqīm"
+  },
+  "hisn.25.8": {
+   "t": "Dhikr after the salam (after the prayer) (8)",
+   "tr": "O Allah, I ask You for beneficial knowledge, good provision and accepted deeds. - after the salam of Fajr.",
+   "s": "Ibn Majah № 925 · Hisn al-Muslim № 73",
+   "tl": "Allāhumma innī as’aluka ‘ilman nāfi‘ā, warizqan ṭayyibā, wa‘amalan mutaqabbalā"
+  },
+  "hisn.27.2": {
+   "t": "Morning and evening adhkar (2)",
+   "tr": "Surahs \"Al-Ikhlas\", \"Al-Falaq\", \"An-Nas\" - 3 times each morning and evening; this suffices as protection from everything.",
+   "s": "Abu Dawud № 5082 · Tirmidhi № 3575 · Quran 112–114 · Hisn al-Muslim № 76",
+   "tl": "Qul huwa-llāhu aḥad Allāhu-ṣ-ṣamad lam yalid walam yūlad walam yakun llahū kufuwan aḥad qul a‘ūdhu birabbi-l-falaq min sharri mā khalaq wamin sharri ghāsiqin idhā waqab wamin sharri-n-naffāthāti fī-l-‘uqad wamin sharri ḥāsidin idhā ḥasad qul a‘ūdhu birabbi-n-nās maliki-n-nās ilāhi-n-nās min sharri-l-waswāsi-l-khannās al-ladhī yuwaswisu fī ṣudūri-n-nās mina-l-jinnati wa-n-nās"
+  },
+  "hisn.16.6": {
+   "t": "Dua at the beginning of the prayer (after the first takbir) (6)",
+   "tr": "O Allah, to You belongs the praise: You are the light of the heavens and the earth and all who are in them; You are the One who sustains them; You are their Lord; Yours is the dominion over them; You are their King. You are the Truth, Your promise is truth, Your word is truth, the meeting with You is truth, Paradise is truth, Hell is truth, the prophets are truth, Muhammad ﷺ is truth, the Hour is truth. O Allah, to You I have submitted, in You I trust, in You I believe, to You I turn, by You I dispute (with the opponents of truth) and to Your judgement I refer. Forgive me what I have done before and after, in secret and in public. You are the One who brings forward and the One who holds back, there is no god but You, You are my God, there is no god but You.\nWhen: the Prophet ﷺ said this when rising at night for prayer.",
+   "s": "Bukhari № 1120 · Muslim № 769 · Hisn al-Muslim № 32",
+   "tl": "Allāhumma laka-l-ḥamdu anta nūru-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu anta qayyimu-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu anta rabbu-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu laka mulku-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu anta maliku-s-samāwāti wa-l-arḍ, walaka-l-ḥamdu anta-l-ḥaqq, wawa‘duka-l-ḥaqq, waqawluka-l-ḥaqq, waliqā’uka-l-ḥaqq, wa-l-jannatu ḥaqq, wa-n-nāru ḥaqq, wa-n-nabiyyūna ḥaqq, wamuḥammadun ṣallā-llāhu ‘alayhi wasallama ḥaqq, wa-s-sā‘atu ḥaqq, Allāhumma laka aslamt, wa‘alayka tawakkalt, wabika āmant, wa-ilayka anabt, wabika khāṣamt, wa-ilayka ḥākamt, fa-ghfir lī mā qaddamt, wamā akhkhart, wamā asrart, wamā a‘lant, anta-l-muqaddim, wa-anta-l-mu’akhkhir, lā ilāha illā ant, anta ilāhī lā ilāha illā ant"
+  },
+  "hisn.42.1": {
+   "t": "For whisperings (waswasah) in prayer or when reciting the Quran",
+   "tr": "I seek refuge in Allah from the accursed devil - and lightly spit (without saliva) to the left 3 times. This is from a devil named Khanzab.",
+   "s": "Muslim № 2203 · Hisn al-Muslim № 138",
+   "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
+  },
+  "hisn.77.2": {
+   "t": "When sneezing (2)",
+   "tr": "His brother or companion replies: يَرْحَمُكَ اللَّهُ - May Allah have mercy on you.",
+   "tl": "Yarḥamuka-llāh",
+   "s": "Bukhari № 6224 · Hisn al-Muslim № 188"
+  },
+  "hisn.17.4": {
+   "t": "In bowing (ruku') (4)",
+   "tr": "O Allah, to You I have bowed, in You I believe, to You I have submitted. My hearing, sight, brain, bones, sinews and all that my feet carry are humbled before You.",
+   "s": "Muslim № 771 · Hisn al-Muslim № 36",
+   "tl": "Allāhumma laka raka‘t, wabika āmant, walaka aslamt, khasha‘a laka sam‘ī, wabaṣarī, wamukhkhī, wa‘aẓmī, wa‘aṣabī, wamā-staqalla bihi qadamī"
+  },
+  "hisn.25.2": {
+   "t": "Dhikr after the salam (after the prayer) (2)",
+   "tr": "There is no god but Allah, alone, without partner; His is the dominion and the praise, He has power over all things. O Allah, none can withhold what You give, and none can give what You withhold, and the wealth of the wealthy will not avail him before You.",
+   "s": "Bukhari № 844 · Muslim № 593 · Hisn al-Muslim № 67",
+   "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, Allāhumma lā māni‘a limā a‘ṭayt, walā mu‘ṭiya limā mana‘t, walā yanfa‘u dhā-l-jaddi minka-l-jadd"
+  },
+  "hisn.49.1": {
+   "t": "When visiting the sick (1)",
+   "tr": "No harm, it is a purification, if Allah wills.",
+   "s": "Bukhari № 3616 · Hisn al-Muslim № 147",
+   "tl": "Lā ba-sa ṭahūrun in shā’a-llāh"
+  },
+  "hisn.28.10": {
+   "t": "Before sleep (10)",
+   "tr": "Praise be to Allah, who fed us and gave us drink, sufficed us and gave us shelter. How many there are who have no one to suffice them and no one to shelter them!",
+   "s": "Muslim № 2715 · Hisn al-Muslim № 108",
+   "tl": "Al-ḥamdu lillāhi-l-ladhī aṭ‘amanā wasaqānā, wakafānā, wa’āwānā, fakam mimman lā kāfiya lahu walā mu’wiy"
+  },
+  "hisn.75.1": {
+   "t": "If a fasting person is insulted",
+   "tr": "I am fasting, I am fasting.",
+   "s": "Muslim № 1151 · Bukhari · Hisn al-Muslim № 186",
+   "tl": "Innī ṣā’im, innī ṣā’im"
+  },
+  "hisn.68.1": {
+   "t": "Upon breaking the fast (iftar) (1)",
+   "tr": "The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.",
+   "s": "Abu Dawud № 2357 · Hisn al-Muslim № 176",
+   "tl": "Dhahaba-ẓ-ẓama’u wa-btallati-l-‘urūq, wathabata-l-ajru in shā’a-llāh"
+  },
+  "hisn.47.1": {
+   "t": "Congratulations on the birth of a child and the reply to it (1)",
+   "tr": "The one congratulating says:\nMay Allah bless you in the one who has been granted to you; may you be grateful to the Giver; may he reach maturity, and may you be granted his dutifulness.",
+   "tl": "Bāraka-llāhu laka fī-l-mawhūbi lak, washakarta-l-wāhib, wabalagha ashuddah, waruziqta birrah",
+   "s": "Ibn al-Jaʿd · Musnad № 3398 (variant) · Hisn al-Muslim № 145"
+  },
+  "hisn.16.5": {
+   "t": "Dua at the beginning of the prayer (after the first takbir) (5)",
+   "tr": "Allah is the Greatest (3 times), abundant praise be to Allah (3 times), glory be to Allah morning and evening (3 times). I seek refuge in Allah from the devil - from his arrogance, his poetry and his madness (insinuation).",
+   "s": "Abu Dawud № 764 · Ibn Majah · Hisn al-Muslim № 31",
+   "tl": "Allāhu akbaru kabīrā, Allāhu akbaru kabīrā, Allāhu akbaru kabīrā, wa-l-ḥamdu lillāhi kathīrā, wa-l-ḥamdu lillāhi kathīrā, wa-l-ḥamdu lillāhi kathīrā, wasubḥāna-llāhi bukratan wa-aṣīlan (thalāthā), a‘ūdhu bi-llāhi mina-sh-shayṭān: min nafkhih, wanafthih, wahamzih"
+  },
+  "hisn.96.1": {
+   "t": "Dua for travel",
+   "tr": "Allah is the Greatest (3 times). Glory be to the One who has subjected this to us... and to our Lord we shall return. O Allah, we ask You on this journey of ours for righteousness and piety and for such deeds as please You. O Allah, make this journey easy for us and shorten its distance for us. O Allah, You are the Companion on the journey and the Successor over the family. O Allah, I seek refuge in You from the hardships of travel, from a distressing sight and from an evil return to wealth and family.\nUpon returning, say the same and add:\nReturning, repenting, worshipping and praising our Lord.",
+   "s": "Muslim № 1342 · Hisn al-Muslim № 207",
+   "tl": "Allāhu akbar, Allāhu akbar, Allāhu akbar, subḥāna-l-ladhī sakhkhara lanā hādhā wamā kunnā lahu muqrinīn, wa-innā ilā rabbinā lamunqalibūn, Allāhumma innā nas’aluka fī safarinā hādhā-l-birra wa-t-taqwā, wamina-l-‘amali mā tarḍā, Allāhumma hawwin ‘alaynā safaranā hādhā wa-ṭwi ‘annā bu‘dah, Allāhumma anta-ṣ-ṣāḥibu fī-s-safar, wa-l-khalīfatu fī-l-ahl, Allāhumma innī a‘ūdhu bika min wa‘thā’i-s-safar, waka’ābati-l-manẓar, wasū’i-l-munqalabi fī-l-māli wa-l-ahl\nĀyibūn, tā’ibūn, ‘ābidūn, lirabbinā ḥāmidūn"
+  },
+  "hisn.55.4": {
+   "t": "Dua for the deceased in the janazah prayer (after the third takbir) (4)",
+   "tr": "O Allah, Your servant, son of Your maidservant, is in need of Your mercy, and You have no need of his punishment. If he did good, increase his good deeds, and if he did evil, pardon him.\nFor a woman the pronouns are put in the feminine form (لَهَا، ارْحَمْهَا etc.).",
+   "s": "al-Hakim № 1342 · Hisn al-Muslim № 159",
+   "tl": "Allāhumma ‘abduka wa-bnu amatika-ḥtāja ilā raḥmatik, wa-anta ghaniyyun ‘an ‘adhābih, in kāna muḥsinan fazid fī ḥasanātih, wa-in kāna musī’an fatajāwaz ‘anh"
+  },
+  "hisn.17.1": {
+   "t": "In bowing (ruku') (1)",
+   "tr": "Glory be to my Lord, the Almighty. (3 times)",
+   "s": "Tirmidhi № 261 · Muslim № 772 · Abu Dawud · Hisn al-Muslim № 33",
+   "tl": "Subḥāna rabbiya-l-‘aẓīm"
+  },
+  "hisn.1.3": {
+   "t": "Upon waking up (3)",
+   "tr": "Praise be to Allah, who restored health to my body, returned my soul to me and allowed me to remember Him.\nWhen: after waking up.",
+   "s": "Tirmidhi № 3401 · Hisn al-Muslim № 3",
+   "tl": "Al-ḥamdu lillāhi-l-ladhī ‘āfānī fī jasadī, waradda ‘alayya rūḥī, wa-adhina lī bidhikrih"
+  },
+  "hisn.122.1": {
+   "t": "Upon amazement and a joyful event",
+   "tr": "Glory be to Allah.\nAllah is the Greatest.",
+   "s": "Bukhari № 283 · Muslim № 371 · Bukhari № 3062 · Tirmidhi № 2180 · Hisn al-Muslim № 240–241",
+   "tl": "Subḥāna-llāh\nAllāhu akbar"
+  },
+  "hisn.51.2": {
+   "t": "Words of the terminally ill (2)",
+   "tr": "Before his death the Prophet ﷺ dipped his hands in water, wiped his face and said:\nThere is no god but Allah, indeed, death has its agonies.",
+   "s": "Bukhari № 4449 · Hisn al-Muslim № 151",
+   "tl": "Lā ilāha illā-llāh, inna lilmawti lasakarāt"
+  },
+  "hisn.35.2": {
+   "t": "In great grief (distress) (2)",
+   "tr": "O Allah, it is Your mercy that I hope for - do not leave me to myself even for the blink of an eye, and set right all my affairs, there is no god but You.",
+   "s": "Abu Dawud № 5090 · Hisn al-Muslim № 123",
+   "tl": "Allāhumma raḥmataka arjū falā takilnī ilā nafsī ṭarfata ‘ayn, wa-aṣliḥ lī sha’nī kullah, lā ilāha illā ant"
+  },
+  "hisn.28.2": {
+   "t": "Before sleep (2)",
+   "tr": "Ayat al-Kursi - there will be a guardian from Allah all night, and the devil will not come near until the morning.",
+   "s": "Bukhari № 2311 · Quran 2:255 · Hisn al-Muslim № 100",
+   "tl": "Allāhu lā ilāha illā huwa-l-ḥayyu-l-qayyūmu lā ta’khudhuhu sinatun walā nawmun lahu mā fī-s-samāwāti wamā fī-l-arḍi man dhā-l-ladhī yashfa‘u ‘indahu illā bi-idhnihi ya‘lamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishay’in min ‘ilmihi illā bimā shā’a wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍa walā ya’ūduhu ḥifẓuhumā wahuwa-l-‘aliyyu-l-‘aẓīm"
+  },
+  "hisn.77.1": {
+   "t": "When sneezing (1)",
+   "tr": "The one who sneezed says: الْحَمْدُ لِلَّهِ - Praise be to Allah.",
+   "tl": "Al-ḥamdu lillāh",
+   "s": "Bukhari № 6224 · Hisn al-Muslim № 188"
+  },
+  "hisn.46.1": {
+   "t": "When something you did not want has happened, or what you intended did not work out",
+   "tr": "This is the decree of Allah, and He did what He willed.\nThe Prophet ﷺ said: the strong believer is better and more beloved to Allah than the weak one, and in each of them there is good. Strive for what benefits you, ask Allah for help and do not give up. And if something befalls you, do not say \"if only I had done such-and-such...\", but say these words, for \"if only\" opens the way to the work of the devil.",
+   "s": "Muslim № 2664 · Hisn al-Muslim № 144",
+   "tl": "Qadaru-llāhi wamā shā’a fa‘al"
+  },
+  "hisn.27.17": {
+   "t": "Morning and evening adhkar (17)",
+   "tr": "Glory be to Allah and praise be to Him. - 100 times; sins are forgiven, even if they are like the foam of the sea.",
+   "s": "Muslim № 2692 · Hisn al-Muslim № 91",
+   "tl": "Subḥāna-llāhi wabiḥamdih"
+  },
+  "hisn.27.15": {
+   "t": "Morning and evening adhkar (15)",
+   "tr": "We have reached the morning, and the dominion belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of this day: its openings, victory, light, blessing and guidance, and I seek refuge in You from the evil that is in it and after it.\nIn the evening: أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ: فَتْحَهَا، وَنَصْرَهَا، وَنُورَهَا، وَبَرَكَتَهَا، وَهُدَاهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهَا وَشَرِّ مَا بَعْدَهَا",
+   "s": "Abu Dawud № 5084 · Hisn al-Muslim № 89",
+   "tl": "Aṣbaḥnā wa-aṣbaḥa-l-mulku lillāhi rabbi-l-‘ālamīn, Allāhumma innī as’aluka khayra hādhā-l-yawm: fatḥah, wanaṣrah, wanūrah, wabarakatah, wahudāh, wa-a‘ūdhu bika min sharri mā fīhi washarri mā ba‘dah\nAmsaynā wa-amsā-l-mulku lillāhi rabbi-l-‘ālamīn, Allāhumma innī as’aluka khayra hādhihi-l-layla: fatḥahā, wanaṣrahā, wanūrahā, wabarakatahā, wahudāhā, wa-a‘ūdhu bika min sharri mā fīhā washarri mā ba‘dahā"
+  },
+  "hisn.35.3": {
+   "t": "In great grief (distress) (3)",
+   "tr": "There is no god but You, glory be to You, indeed, I have been among the wrongdoers. - the supplication of Yunus (peace be upon him); any Muslim who asks for anything with it will be answered.",
+   "s": "Tirmidhi № 3505 · Hisn al-Muslim № 124",
+   "tl": "Lā ilāha illā anta subḥānaka innī kuntu mina-ẓ-ẓālimīn"
+  },
+  "hisn.76.1": {
+   "t": "Upon seeing the first fruits",
+   "tr": "O Allah, bless for us our fruits, our city, our sa' and our mudd (measures of volume).\nThen give the fruit to the youngest of the children present.",
+   "s": "Muslim № 1373 · Hisn al-Muslim № 187",
+   "tl": "Allāhumma bārik lanā fī thamarinā, wabārik lanā fī madīnatinā, wabārik lanā fī ṣā‘inā, wabārik lanā fī muddinā"
+  },
+  "hisn.16.1": {
+   "t": "Dua at the beginning of the prayer (after the first takbir) (1)",
+   "tr": "O Allah, distance me from my sins as You have distanced the East from the West. O Allah, cleanse me of my sins as a white garment is cleansed of dirt. O Allah, wash away my sins with snow, water and hail.",
+   "s": "Bukhari № 744 · Muslim · Hisn al-Muslim № 27",
+   "tl": "Allāhumma bā‘id baynī wabayna khaṭāyāya kamā bā‘adta bayna-l-mashriqi wa-l-maghrib, Allāhumma naqqinī min khaṭāyāya kamā yunaqqā-th-thawbu-l-abyaḍu mina-d-danas, Allāhumma-ghsilnī min khaṭāyāya bi-th-thalji wa-l-mā’i wa-l-barad"
+  },
+  "hisn.64.1": {
+   "t": "When it rains",
+   "tr": "O Allah, (make it) a beneficial rain.",
+   "s": "Bukhari № 1032 · Hisn al-Muslim № 172",
+   "tl": "Allāhumma ṣayyiban nāfi‘ā"
+  },
+  "m1": {
+   "t": "O Allah, You are my Lord",
+   "tr": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep my covenant and promise to You as much as I can. I seek refuge in You from the evil I have done. I acknowledge Your favour upon me, and I confess my sin. Forgive me, for none forgives sins but You.",
+   "s": "Bukhari № 6306",
+   "tl": "Allahumma anta Rabbi, la ilaha illa anta, khalaqtani wa ana ʿabduka, wa ana ʿala ʿahdika wa waʿdika mastataʿtu, aʿudhu bika min sharri ma sanaʿtu, abu'u laka bi-niʿmatika ʿalayya, wa abu'u laka bi-dhanbi, faghfir li fa-innahu la yaghfiru-dh-dhunuba illa anta"
+  },
+  "e1": {
+   "t": "O Allah, You are my Lord",
+   "tr": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep my covenant and promise to You as much as I can. I seek refuge in You from the evil I have done. I acknowledge Your favour upon me, and I confess my sin. Forgive me, for none forgives sins but You.",
+   "s": "Bukhari № 6306",
+   "tl": "Allahumma anta Rabbi, la ilaha illa anta, khalaqtani wa ana ʿabduka, wa ana ʿala ʿahdika wa waʿdika mastataʿtu, aʿudhu bika min sharri ma sanaʿtu, abu'u laka bi-niʿmatika ʿalayya, wa abu'u laka bi-dhanbi, faghfir li fa-innahu la yaghfiru-dh-dhunuba illa anta"
+  },
+  "m2": {
+   "t": "Glory and praise be to Allah",
+   "tr": "Glory and praise be to Allah. (100 times)",
+   "s": "Muslim № 2692",
+   "tl": "Subhanallahi wa bi-hamdihi"
+  },
+  "e2": {
+   "t": "Glory and praise be to Allah",
+   "tr": "Glory and praise be to Allah. (100 times)",
+   "s": "Muslim № 2692",
+   "tl": "Subhanallahi wa bi-hamdihi"
+  },
+  "m3": {
+   "t": "I seek refuge in the perfect words of Allah…",
+   "tr": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+   "s": "Muslim № 2709",
+   "tl": "Aʿudhu bi-kalimatillahi-t-tammati min sharri ma khalaq"
+  },
+  "e3": {
+   "t": "I seek refuge in the perfect words of Allah…",
+   "tr": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+   "s": "Muslim № 2709",
+   "tl": "Aʿudhu bi-kalimatillahi-t-tammati min sharri ma khalaq"
+  },
+  "m4": {
+   "t": "O Allah, Creator of the heavens and the earth",
+   "tr": "O Allah, Creator of the heavens and the earth, Knower of the unseen and the seen! There is no god but You, Lord and Sovereign of all things. I seek refuge in You from the evil of my own self, from the evil of Satan and his incitement to shirk, and from causing harm to myself or to any Muslim.",
+   "s": "Tirmidhi № 3529 · Ahmad № 6812",
+   "tl": "Allahumma Fatira-s-samawati wa-l-ardi, ʿalima-l-ghaybi wa-sh-shahadati, la ilaha illa anta, Rabba kulli shay'in wa Malikahu, aʿudhu bika min sharri nafsi, wa min sharri-sh-shaytani wa shirkihi, wa an aqtarifa ʿala nafsi su'an aw ajurrahu ila muslim"
+  },
+  "e4": {
+   "t": "O Allah, Creator of the heavens and the earth",
+   "tr": "O Allah, Creator of the heavens and the earth, Knower of the unseen and the seen! There is no god but You, Lord and Sovereign of all things. I seek refuge in You from the evil of my own self, from the evil of Satan and his incitement to shirk, and from causing harm to myself or to any Muslim.",
+   "s": "Tirmidhi № 3529 · Ahmad № 6812",
+   "tl": "Allahumma Fatira-s-samawati wa-l-ardi, ʿalima-l-ghaybi wa-sh-shahadati, la ilaha illa anta, Rabba kulli shay'in wa Malikahu, aʿudhu bika min sharri nafsi, wa min sharri-sh-shaytani wa shirkihi, wa an aqtarifa ʿala nafsi su'an aw ajurrahu ila muslim"
+  },
+  "m5": {
+   "t": "O Allah, I ask You for well-being in this…",
+   "tr": "O Allah, I ask You for well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion, worldly life, family and wealth. O Allah, conceal my faults and calm my fears. O Allah, guard me from the front, behind, my right, my left and from above; and I seek refuge in Your greatness from being destroyed from beneath me.",
+   "s": "Abu Dawud № 5074",
+   "tl": "Allahumma inni as'aluka-l-ʿafiyata fi-d-dunya wa-l-akhirah, Allahumma inni as'aluka-l-ʿafwa wa-l-ʿafiyata fi dini wa dunyaya wa ahli wa mali, Allahumma-stur ʿawrati wa amin rawʿati, Allahumma-hfazni min bayni yadayya wa min khalfi wa ʿan yamini wa ʿan shimali wa min fawqi, wa aʿudhu bi-ʿazamatika an ughtala min tahti"
+  },
+  "e5": {
+   "t": "O Allah, I ask You for well-being in this…",
+   "tr": "O Allah, I ask You for well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion, worldly life, family and wealth. O Allah, conceal my faults and calm my fears. O Allah, guard me from the front, behind, my right, my left and from above; and I seek refuge in Your greatness from being destroyed from beneath me.",
+   "s": "Abu Dawud № 5074",
+   "tl": "Allahumma inni as'aluka-l-ʿafiyata fi-d-dunya wa-l-akhirah, Allahumma inni as'aluka-l-ʿafwa wa-l-ʿafiyata fi dini wa dunyaya wa ahli wa mali, Allahumma-stur ʿawrati wa amin rawʿati, Allahumma-hfazni min bayni yadayya wa min khalfi wa ʿan yamini wa ʿan shimali wa min fawqi, wa aʿudhu bi-ʿazamatika an ughtala min tahti"
+  },
+  "m6": {
+   "t": "O Allah, by You we reach the morning and the…",
+   "tr": "Morning: \"O Allah, by You we reach the morning and the evening, by You we live and die, and to You is the resurrection.\" Evening: \"…and to You is the (final) return.\"",
+   "s": "Abu Dawud № 5068 · Tirmidhi № 3391",
+   "tl": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu wa ilayka-n-nushur"
+  },
+  "e6": {
+   "t": "O Allah, by You we reach the morning and the…",
+   "tr": "Morning: \"O Allah, by You we reach the morning and the evening, by You we live and die, and to You is the resurrection.\" Evening: \"…and to You is the (final) return.\"",
+   "s": "Abu Dawud № 5068 · Tirmidhi № 3391",
+   "tl": "Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu wa ilayka-l-masir"
+  },
+  "m7": {
+   "t": "There is no god but Allah alone",
+   "tr": "There is no god but Allah alone, with no partner. To Him belongs the dominion and praise, and He is over all things capable. (100 times a day)",
+   "s": "Bukhari № 6403",
+   "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
+  },
+  "e7": {
+   "t": "There is no god but Allah alone",
+   "tr": "There is no god but Allah alone, with no partner. To Him belongs the dominion and praise, and He is over all things capable. (100 times a day)",
+   "s": "Bukhari № 6403",
+   "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
+  },
+  "m8": {
+   "t": "The same testimony of oneness",
+   "tr": "The same testimony of oneness — said once in the morning and once in the evening.",
+   "s": "Abu Dawud № 5077",
+   "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
+  },
+  "e8": {
+   "t": "The same testimony of oneness",
+   "tr": "The same testimony of oneness — said once in the morning and once in the evening.",
+   "s": "Abu Dawud № 5077",
+   "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
+  },
+  "m9": {
+   "t": "O Ever-Living, O Sustainer",
+   "tr": "O Ever-Living, O Sustainer! By Your mercy I seek help. Set right all my affairs, and do not leave me to myself even for the blink of an eye.",
+   "s": "Nasa'i · Al-Sunan al-Kubra № 10405 · al-Hakim № 2000",
+   "tl": "Ya Hayyu ya Qayyum, bi-rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata ʿayn"
+  },
+  "e9": {
+   "t": "O Ever-Living, O Sustainer",
+   "tr": "O Ever-Living, O Sustainer! By Your mercy I seek help. Set right all my affairs, and do not leave me to myself even for the blink of an eye.",
+   "s": "Nasa'i · Al-Sunan al-Kubra № 10405 · al-Hakim № 2000",
+   "tl": "Ya Hayyu ya Qayyum, bi-rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata ʿayn"
+  },
+  "m10": {
+   "t": "We have reached the evening and the dominion…",
+   "tr": "We have reached the evening and the dominion belongs to Allah; praise be to Allah. There is no god but Allah alone, with no partner; to Him belongs the dominion and praise, and He is over all things capable. My Lord, I ask You for the good of this night and what follows, and I seek refuge from their evil. My Lord, I seek refuge from laziness and the misery of old age, and from punishment in the Fire and the grave. (In the morning: \"We have reached the morning…\")",
+   "s": "Muslim, no. 2723",
+   "tl": "Amsayna wa amsa-l-mulku lillahi, wa-l-hamdu lillahi, la ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir, Rabbi as'aluka khayra ma fi hadhihi-l-laylati wa khayra ma baʿdaha, wa aʿudhu bika min sharri ma fi hadhihi-l-laylati wa sharri ma baʿdaha, Rabbi aʿudhu bika mina-l-kasali wa su'i-l-kibari, Rabbi aʿudhu bika min ʿadhabin fi-n-nari wa ʿadhabin fi-l-qabri"
+  },
+  "e10": {
+   "t": "We have reached the evening and the dominion…",
+   "tr": "We have reached the evening and the dominion belongs to Allah; praise be to Allah. There is no god but Allah alone, with no partner; to Him belongs the dominion and praise, and He is over all things capable. My Lord, I ask You for the good of this night and what follows, and I seek refuge from their evil. My Lord, I seek refuge from laziness and the misery of old age, and from punishment in the Fire and the grave. (In the morning: \"We have reached the morning…\")",
+   "s": "Muslim № 2723",
+   "tl": "Amsayna wa amsa-l-mulku lillahi, wa-l-hamdu lillahi, la ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir, Rabbi as'aluka khayra ma fi hadhihi-l-laylati wa khayra ma baʿdaha, wa aʿudhu bika min sharri ma fi hadhihi-l-laylati wa sharri ma baʿdaha, Rabbi aʿudhu bika mina-l-kasali wa su'i-l-kibari, Rabbi aʿudhu bika min ʿadhabin fi-n-nari wa ʿadhabin fi-l-qabri"
+  },
+  "m11": {
+   "t": "I am content with Allah as Lord",
+   "tr": "I am content with Allah as Lord, Islam as religion, and Muhammad ﷺ as Prophet. (3 times)",
+   "s": "Abu Dawud № 5072 · Ahmad № 18967",
+   "tl": "Raditu billahi Rabban, wa bi-l-islami dinan, wa bi-Muhammadin sallallahu ʿalayhi wa sallama nabiyyan"
+  },
+  "e11": {
+   "t": "I am content with Allah as Lord",
+   "tr": "I am content with Allah as Lord, Islam as religion, and Muhammad ﷺ as Prophet. (3 times)",
+   "s": "Abu Dawud № 5072 · Ahmad № 18967",
+   "tl": "Raditu billahi Rabban, wa bi-l-islami dinan, wa bi-Muhammadin sallallahu ʿalayhi wa sallama nabiyyan"
+  },
+  "m12": {
+   "t": "Reciting Surahs al-Ikhlas (112)",
+   "tr": "Reciting Surahs al-Ikhlas (112), al-Falaq (113) and an-Nas (114) three times each, morning and evening — it suffices against all harm.",
+   "s": "Tirmidhi № 3575 · Abu Dawud № 5082 · Quran 112–114",
+   "tl": "Qul huwa-llāhu ahad. Allāhu-s-samad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan ahad. Qul a‘ūdhu bi-rabbi-l-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharri-n-naffāthāti fī-l-‘uqad. Wa min sharri hāsidin idhā hasad. Qul a‘ūdhu bi-rabbi-n-nās. Maliki-n-nās. Ilāhi-n-nās. Min sharri-l-waswāsi-l-khannās. Alladhī yuwaswisu fī sudūri-n-nās. Mina-l-jinnati wa-n-nās."
+  },
+  "e12": {
+   "t": "Reciting Surahs al-Ikhlas (112)",
+   "tr": "Reciting Surahs al-Ikhlas (112), al-Falaq (113) and an-Nas (114) three times each, morning and evening — it suffices against all harm.",
+   "s": "Tirmidhi № 3575 · Abu Dawud № 5082 · Quran 112–114",
+   "tl": "Qul huwa-llāhu ahad. Allāhu-s-samad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan ahad. Qul a‘ūdhu bi-rabbi-l-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharri-n-naffāthāti fī-l-‘uqad. Wa min sharri hāsidin idhā hasad. Qul a‘ūdhu bi-rabbi-n-nās. Maliki-n-nās. Ilāhi-n-nās. Min sharri-l-waswāsi-l-khannās. Alladhī yuwaswisu fī sudūri-n-nās. Mina-l-jinnati wa-n-nās."
+  },
+  "m13": {
+   "t": "In the name of Allah",
+   "tr": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, All-Knowing. (3 times)",
+   "s": "Abu Dawud № 5088 · Tirmidhi № 3388",
+   "tl": "Bismillahi-lladhi la yadurru maʿa-smihi shay'un fi-l-ardi wa la fi-s-sama'i, wa huwa-s-Samiʿu-l-ʿAlim"
+  },
+  "e13": {
+   "t": "In the name of Allah",
+   "tr": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, All-Knowing. (3 times)",
+   "s": "Abu Dawud № 5088 · Tirmidhi № 3388",
+   "tl": "Bismillahi-lladhi la yadurru maʿa-smihi shay'un fi-l-ardi wa la fi-s-sama'i, wa huwa-s-Samiʿu-l-ʿAlim"
+  },
+  "m14": {
+   "t": "Allah is sufficient for me",
+   "tr": "Allah is sufficient for me; there is no god but He; in Him I put my trust, and He is the Lord of the Mighty Throne. (7 times)",
+   "s": "Abu Dawud № 5081",
+   "tl": "Hasbiya-llahu la ilaha illa huwa ʿalayhi tawakkaltu wa huwa Rabbu-l-ʿarshi-l-ʿazim"
+  },
+  "e14": {
+   "t": "Allah is sufficient for me",
+   "tr": "Allah is sufficient for me; there is no god but He; in Him I put my trust, and He is the Lord of the Mighty Throne. (7 times)",
+   "s": "Abu Dawud № 5081",
+   "tl": "Hasbiya-llahu la ilaha illa huwa ʿalayhi tawakkaltu wa huwa Rabbu-l-ʿarshi-l-ʿazim"
+  },
+  "m15": {
+   "t": "Glory and praise be to Allah",
+   "tr": "Glory and praise be to Allah — as much as the number of His creation, as much as pleases Him, as the weight of His Throne, and the ink of His words. (3 times)",
+   "s": "Muslim № 2726",
+   "tl": "Subhanallahi wa bi-hamdihi ʿadada khalqihi, wa rida nafsihi, wa zinata ʿarshihi, wa midada kalimatihi"
+  },
+  "e15": {
+   "t": "Glory and praise be to Allah",
+   "tr": "Glory and praise be to Allah — as much as the number of His creation, as much as pleases Him, as the weight of His Throne, and the ink of His words. (3 times)",
+   "s": "Muslim № 2726",
+   "tl": "Subhanallahi wa bi-hamdihi ʿadada khalqihi, wa rida nafsihi, wa zinata ʿarshihi, wa midada kalimatihi"
+  },
+  "p0": {
+   "t": "Astaghfirullāh × 3, then \"O Allah, You are Peace...\"",
+   "tr": "I seek forgiveness from Allah (×3). O Allah, You are Peace, and from You is peace. Blessed are You, O Possessor of Majesty and Honour.",
+   "s": "Muslim № 591",
+   "tl": "Astaghfirullāh (3 times). Allāhumma anta-s-Salām, wa minka-s-salām, tabārakta yā Dha-l-Jalāli wa-l-Ikrām"
+  },
+  "p1": {
+   "t": "There is no god but Allah alone, He has no partner...",
+   "tr": "There is no god but Allah alone, He has no partner. To Him belongs the dominion, to Him belongs all praise, and He is over all things capable. O Allah, none can prevent what You give, and none can give what You prevent, and the fortune of the fortunate avails not against You.",
+   "s": "Bukhari № 844 · Muslim № 593",
+   "tl": "Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamd, wa huwa ‘alā kulli shay’in qadīr. Allāhumma lā māni‘a li-mā a‘ṭayt, wa lā mu‘ṭiya li-mā mana‘t, wa lā yanfa‘u dha-l-jaddi minka-l-jadd"
+  },
+  "p2": {
+   "t": "Ayat al-Kursi",
+   "tr": "Allah — there is no god but Him, the Ever-Living, the Sustainer of existence. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is before them and what is behind them, and they encompass nothing of His knowledge except what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great. (Quran 2:255)",
+   "s": "Nasa'i · Al-Sunan al-Kubra № 9928 · Quran 2:255",
+   "tl": "Allāhu lā ilāha illā huwa-l-Ḥayyu-l-Qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahu mā fī-s-samāwāti wa mā fī-l-arḍ, man dhā-l-ladhī yashfa‘u ‘indahū illā bi-idhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shay’in min ‘ilmihī illā bi-mā shā’, wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍ, wa lā ya’ūduhū ḥifẓuhumā, wa huwa-l-‘Aliyyu-l-‘Aẓīm"
+  },
+  "p3": {
+   "t": "Al-Ikhlas, al-Falaq, an-Nas — once after each prayer",
+   "tr": "After Fajr and Maghrib these surahs are recited three times each; after Zuhr, Asr, and Isha — once each.",
+   "s": "Abu Dawud № 1523 · Tirmidhi № 2903 · Quran 112–114",
+   "tl": "Surahs 112 (al-Ikhlas), 113 (al-Falaq), 114 (an-Nas)"
+  },
+  "p4": {
+   "t": "SubḥānAllāh × 33, al-Ḥamdu lillāh × 33, Allāhu Akbar × 33, then Lā ilāha illā-llāh...",
+   "tr": "Glory be to Allah (×33), Praise be to Allah (×33), Allah is the Greatest (×33), and to complete one hundred: \"There is no god but Allah alone, He has no partner; His is the dominion and His is the praise, and He is over all things capable.\"",
+   "s": "Muslim № 597",
+   "tl": "SubḥānAllāh (×33), al-Ḥamdu lillāh (×33), Allāhu Akbar (×33), then once: Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamd, wa huwa ‘alā kulli shay’in qadīr"
+  },
+  "p5": {
+   "t": "O Allah, help me to remember You...",
+   "tr": "O Allah, help me to remember You, to thank You, and to worship You in the best manner.",
+   "s": "Abu Dawud № 1522 · Nasa'i № 1303",
+   "tl": "Allāhumma a‘innī ‘alā dhikrika, wa shukrika, wa ḥusni ‘ibādatik"
+  },
+  "p6": {
+   "t": "Lā ilāha illa-llāh... — 10 times (after Fajr and Maghrib)",
+   "tr": "There is no god but Allah alone, He has no partner. To Him belongs the dominion, to Him belongs all praise, He gives life and causes death, and He is over all things capable.",
+   "s": "Tirmidhi № 3474",
+   "tl": "Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamd, yuḥyī wa yumīt, wa huwa ‘alā kulli shay’in qadīr"
+  },
+  "s0": {
+   "t": "Ayat al-Kursi",
+   "tr": "Allah — there is no god but Him, the Ever-Living, the Sustainer of existence. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is before them and what is behind them, and they encompass nothing of His knowledge except what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great. (Quran 2:255)",
+   "s": "Bukhari № 2311 · Quran 2:255",
+   "tl": "Allāhu lā ilāha illā huwa-l-Ḥayyu-l-Qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahu mā fī-s-samāwāti wa mā fī-l-arḍ, man dhā-l-ladhī yashfa‘u ‘indahū illā bi-idhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shay’in min ‘ilmihī illā bi-mā shā’, wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍ, wa lā ya’ūduhū ḥifẓuhumā, wa huwa-l-‘Aliyyu-l-‘Aẓīm"
+  },
+  "s1": {
+   "t": "Last two verses of Surah al-Baqarah (2:285–286)",
+   "tr": "The Messenger has believed in what was revealed to him from his Lord, and the believers... \"Our Lord, do not impose blame upon us if we forget or err. Our Lord, do not lay upon us a burden like that which You laid upon those before us. Our Lord, do not burden us with that which we have no ability to bear. Pardon us, forgive us, and have mercy on us. You are our Protector, so grant us victory over the disbelieving people.\" (Quran 2:285–286)",
+   "s": "Bukhari № 5040 · Muslim № 808 · Quran 2:285–286",
+   "tl": "Āmana-r-rasūlu bi-mā unzila ilayhi min Rabbihi wa-l-mu’minūn, kullun āmana bi-llāhi wa malā’ikatihī wa kutubihī wa rusulih... Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, wa-‘fu ‘annā wa-ghfir lanā wa-rḥamnā, anta mawlānā fa-nṣurnā ‘alā-l-qawmi-l-kāfirīn"
+  },
+  "s2": {
+   "t": "Al-Ikhlas, al-Falaq, an-Nas with blowing into the palms — 3 times",
+   "tr": "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, and there is none comparable to Him. Say: I seek refuge in the Lord of the daybreak, from the evil of what He created, from the evil of darkness when it settles, from the evil of those who blow on knots, and from the evil of an envier when he envies. Say: I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer, who whispers in the breasts of mankind, from among the jinn and mankind.",
+   "s": "Bukhari № 5017 · Quran 112–114",
+   "tl": "Qul huwa-llāhu ahad. Allāhu-s-samad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan ahad. Qul a‘ūdhu bi-rabbi-l-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharri-n-naffāthāti fī-l-‘uqad. Wa min sharri hāsidin idhā hasad. Qul a‘ūdhu bi-rabbi-n-nās. Maliki-n-nās. Ilāhi-n-nās. Min sharri-l-waswāsi-l-khannās. Alladhī yuwaswisu fī sudūri-n-nās. Mina-l-jinnati wa-n-nās."
+  },
+  "s3": {
+   "t": "In Your name, O Allah, I die and live",
+   "tr": "In Your name, O Allah, I die and I live.",
+   "s": "Bukhari № 6314",
+   "tl": "Bismika-llāhumma amūtu wa aḥyā"
+  },
+  "s4": {
+   "t": "SubḥānAllāh × 33, al-Ḥamdu lillāh × 33, Allāhu Akbar × 34",
+   "tr": "Glory be to Allah (33 times), Praise be to Allah (33 times), Allah is the Greatest (34 times).",
+   "s": "Bukhari № 3705 · Muslim № 2727",
+   "tl": "SubḥānAllāh (33), al-Ḥamdu lillāh (33), Allāhu Akbar (34)"
+  },
+  "s5": {
+   "t": "O Allah, I submit myself to You...",
+   "tr": "O Allah, I submit myself to You, entrust my affair to You, turn my face to You, and lean on You — in hope of You and fear of You. There is no refuge or escape from You except to You. I believe in the Book You revealed and the Prophet You sent.",
+   "s": "Bukhari № 6311 · Muslim № 2710",
+   "tl": "Allāhumma aslamtu nafsī ilayk, wa fawwaḍtu amrī ilayk, wa wajjahtu wajhī ilayk, wa alja’tu ẓahrī ilayk, raghbatan wa rahbatan ilayk, lā malja’a wa lā manjā minka illā ilayk, āmantu bi-kitābika-l-ladhī anzalt, wa bi-nabiyyika-l-ladhī arsalt"
+  }
+ }
+}

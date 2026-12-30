@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "Ieškoti suros…",
+   "prev": "‹  Ankstesnė",
+   "next": "Kita  ›",
+   "surah": "SURA",
+   "ayah": "Ajatas",
+   "settings": "Nustatymai",
+   "showTranslation": "Rodyti vertimą",
+   "showTranslit": "Rodyti transkripciją",
+   "arFontSize": "Arabiško šrifto dydis",
+   "trFontSize": "Vertimo šrifto dydis",
+   "translitSize": "Transkripcijos dydis",
+   "white": "Balta",
+   "appLang": "Programėlės kalba",
+   "done": "Atlikta",
+   "notes": "Užrašai",
+   "noNotes": "Užrašų dar nėra",
+   "offlineReady": "Atsisiųsta · prieinama be interneto",
+   "offlineDelete": "Ištrinti",
+   "offlineError": "Atsisiųsti nepavyko. Patikrinkite interneto ryšį.",
+   "ayahOne": "ajatas",
+   "ayahFew": "ajatai",
+   "ayahMany": "ajatų",
+   "pluralRule": "lt",
+   "contactDev": "Susisiekti su kūrėju",
+   "contactMail": "El. paštas",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Vėliau",
+   "jumuahRead": "Skaityti",
+   "emailCopied": "El. pašto adresas nukopijuotas",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Koranas",
+   "hUnit": "val.",
+   "minUnit": "min.",
+   "jumuahPopText": "Laikas perskaityti sūrą Al-Kahf",
+   "rateApp": "Įvertinkite programėlę",
+   "aiCardOpen": "Atidaryti",
+   "guestTitle": "Prisijunkite prie paskyros",
+   "guestSub": "Kad neprarastumėte:",
+   "guestBm": "Žymės visuose įrenginiuose",
+   "guestMp3": "Mėgstami skaitovai ir sūros",
+   "guestProgress": "Skaitymo pažanga",
+   "guestAi": "Prieiga prie DI asistento prenumeratos",
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Pridėta prie žymių",
+   "favRemoved": "Pašalinta iš žymių",
+   "dlDone": "Atsisiųsta: {name}",
+   "dlStarted": "Atsisiuntimas pradėtas: {n}",
+   "deletedN": "Ištrinta: {n}"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Užrašas",
+   "copy": "Kopijuoti",
+   "audio": "Garsas",
+   "noteAdded": "Užrašas pridėtas",
+   "noteRemoved": "Užrašas pašalintas",
+   "copied": "Ajatas nukopijuotas",
+   "notReady": "Ši sura ruošiama",
+   "ayahBg": "Ajato fonas",
+   "bg_white": "Baltas",
+   "bg_sepia": "Sepija",
+   "bg_grey": "Pilkas",
+   "bg_night": "Naktinis",
+   "bg_black": "Juodas",
+   "allSurahs": "Visos suros",
+   "bookmarks": "Žymės",
+   "empty": "Čia dar nieko nėra",
+   "auto": "Automatinė",
+   "close": "Uždaryti",
+   "whole": "Ištisai",
+   "byPages": "Puslapiais",
+   "quranFull": "Visas Koranas",
+   "translationMode": "Vertimas",
+   "mode": "Režimas",
+   "pages": "Puslapiai",
+   "font": "Šriftas",
+   "reciter": "Skaitovas",
+   "all": "Visos",
+   "ready": "Paruoštos",
+   "continue": "Tęsti skaitymą",
+   "startReading": "Pradėti skaityti",
+   "bookmarksLow": "Žymės",
+   "preparing": "Ruošiama",
+   "home": "Pradžia",
+   "audioError": "Nepavyko įkelti garso",
+   "aaDownloadQ": "Atsisiųsti visų šio skaitovo ajatų garsą? Tai užima daug vietos.",
+   "aaDeleteQ": "Ištrinti atsisiųstą šio skaitovo ajatų garsą?",
+   "aaError": "Nepavyko atsisiųsti garso. Patikrinkite ryšį.",
+   "aaOffline": "be interneto",
+   "copiedShort": "Nukopijuota",
+   "hintAyah": "Palieskite ajato numerį",
+   "hintAyahSub": "Žymė, kopijavimas, garsas"
+  },
+  "ai_chat": {
+   "left": "Šiandien liko klausimų: {n}",
+   "hint": "Klausti",
+   "choose": "Ką paaiškinti šiame ajate?",
+   "c_tafsir": "Tafsyras",
+   "c_tajwid": "Tadžvidas",
+   "q_tajwid": "Išanalizuok šį ajatą pagal tadžvido taisykles: kokios taisyklės pasitaiko, kuriuose žodžiuose ir kaip juos teisingai skaityti.",
+   "q_explain": "Paaiškink šio ajato prasmę remdamasis patikimais tafsyrais ir nurodyk šaltinius, kuriais remiesi.",
+   "c_explain": "Paaiškinti ajatą",
+   "c_context": "Kontekstas",
+   "c_surah": "Apie šią surą",
+   "c_themes": "Pagrindinės temos",
+   "needPremium": "DI asistentas yra „Premium“ dalis",
+   "subscribe": "Prenumeruoti",
+   "copy": "Kopijuoti",
+   "copied": "Nukopijuota",
+   "error": "Nepavyko gauti atsakymo. Bandykite dar kartą.",
+   "leftShort": "Liko: {n}",
+   "history": "Istorija",
+   "backToChat": "Pokalbis",
+   "newChat": "Naujas pokalbis",
+   "noChats": "Išsaugotų pokalbių dar nėra",
+   "expand": "Visas ekranas",
+   "collapse": "Suskleisti",
+   "ayahWord": "ajatas",
+   "aiNote": "DI gali klysti. Tikrinkite atsakymus tafsyre ir kreipkitės į mokslininką."
+  },
+  "ai_history": {
+   "history": "Istorija",
+   "bills": "Kvitai",
+   "deleteAll": "Ištrinti viską",
+   "deleteAllText": "Ištrinti visą užklausų istoriją? Šio veiksmo anuliuoti negalima.",
+   "emptyHistory": "DI užklausų dar nėra",
+   "emptyBills": "Mokėjimų dar nėra",
+   "paid": "Apmokėta",
+   "managePlay": "Tvarkyti „Google Play“"
+  },
+  "mp3": {
+   "reciters": "Skaitovai",
+   "all": "Visi",
+   "listen": "Klausytis surų",
+   "pickSurah": "Pasirinkite surą žemiau",
+   "notAvailable": "Šis skaitovas jos neturi",
+   "loading": "Įkeliami skaitovai…",
+   "playError": "Nepavyko paleisti garso",
+   "retry": "Bandyti dar kartą",
+   "searchReciter": "Ieškoti skaitovo",
+   "shuffle": "Atsitiktine tvarka",
+   "repeat": "Kartoti surą",
+   "download": "Atsisiųsti",
+   "downloadError": "Nepavyko atsisiųsti suros",
+   "deleteDownload": "Pašalinti atsisiųstą surą iš šio telefono?",
+   "delete": "Pašalinti",
+   "cancel": "Atšaukti",
+   "surahsShort": "surų",
+   "reciter": "Skaitovas",
+   "surahs": "Suros",
+   "downloadAllQ": "Atsisiųsti visas šio skaitovo suras? Tai užima daug vietos.",
+   "deleteAllQ": "Ištrinti atsisiųstas šio skaitovo suras?",
+   "size": "Dydis",
+   "allSurahsN": "Visos suros",
+   "left": "Liko atsisiųsti",
+   "sizeUnknown": "Nepavyko sužinoti dydžio",
+   "noNet": "Nėra interneto ryšio",
+   "noNetHint": "Be interneto prieinamos tik atsisiųstos suros",
+   "more": "Daugiau"
+  },
+  "premium": {
+   "title": "„Premium“ su DI asistentu",
+   "perDay": "Klausimų per dieną",
+   "period": "LAIKOTARPIS",
+   "p_day": "Diena",
+   "p_week": "Savaitė",
+   "p_2weeks": "2 savaitės",
+   "p_month": "Mėnuo",
+   "p_6months": "6 mėnesiai",
+   "p_year": "Metai",
+   "per_week": "per savaitę",
+   "per_month": "per mėnesį",
+   "per_6months": "už 6 mėnesius",
+   "per_year": "per metus",
+   "total": "Iš viso klausimų: {n} · {p} už 100 klausimų",
+   "buy": "Įsigyti už {p}",
+   "renew": "Atnaujinama automatiškai. Atšaukti galite bet kada „Google Play“.",
+   "pending": "Mokėjimas apdorojamas. „Premium“ įsijungs automatiškai.",
+   "notDone": "Pirkimas neužbaigtas",
+   "forAccount": "„Premium“ bus susieta su paskyra:",
+   "transferTitle": "Prenumerata yra kitoje paskyroje",
+   "transferText": "Ši prenumerata apmokėta, bet susieta su kita programėlės paskyra. Perkelti „Premium“ į dabartinę paskyrą? Kitoje paskyroje DI asistentas bus išjungtas.",
+   "transferYes": "Perkelti",
+   "transferNo": "Atšaukti",
+   "linkHere": "Susieti su šia paskyra",
+   "subscribed": "Prenumeruojama",
+   "alreadyOwned": "Šį planą jau turite"
+  },
+  "profile": {
+   "signIn": "Prisijungti",
+   "profile": "Profilis",
+   "guestTitle": "Jūs neprisijungę",
+   "aiTitle": "DI asistentas",
+   "aiSub": "Paaiškinimai ir atsakymai apie ajatus ir žodžius",
+   "cancelSub": "Atšaukti prenumeratą",
+   "deleteProfile": "Ištrinti profilį",
+   "deleteQ": "Ištrinti profilį?",
+   "cancelSubQ": "Atšaukti prenumeratą?",
+   "keepSub": "Palikti",
+   "toCancel": "Taip, atšaukti",
+   "cancel": "Atgal",
+   "delete": "Ištrinti",
+   "signOut": "Atsijungti",
+   "subBlockTitle": "Pirmiausia atšaukite prenumeratą",
+   "subBlockText": "Turite „Premium“ prenumeratą, kuri atnaujinama automatiškai. Paskyros ištrynimas jos neatšaukia: „Google Play“ ir toliau nurašytų mokestį. Atšaukite prenumeratą „Google Play“, tada galėsite ištrinti paskyrą.",
+   "delWillTitle": "Bus ištrinta visam laikui:",
+   "delBookmarks": "Žymės",
+   "delProgress": "Skaitymo pažanga",
+   "delAiHistory": "DI istorija",
+   "delSubNote": "Jūsų „Google Play“ prenumerata dėl to neatšaukiama.",
+   "subNextTitle": "Kas bus toliau:",
+   "subOpensPlay": "Atsidarys „Google Play“",
+   "subWorksUntil": "„Premium“ veikia iki laikotarpio pabaigos",
+   "subNoCharges": "Naujų nurašymų nebus"
+  },
+  "onboarding": {
+   "lang": "KALBA",
+   "terms": "Tęsdami sutinkate su Sąlygomis ir Privatumo politika",
+   "soon": "Prisijungimas su „Google“ netrukus bus prieinamas",
+   "netError": "Nėra interneto. Kalba neatsisiųsta. Prisijunkite prie tinklo ir bandykite dar kartą",
+   "retry": "Bandyti dar kartą",
+   "loading": "Įkeliama kalba…",
+   "failed": "Prisijungti nepavyko. Bandykite dar kartą",
+   "offTitle": "Atsisiųsti viską skaitymui be interneto?",
+   "offText": "Tekstai jūsų kalba liks telefone. Tai galite padaryti ir vėliau nustatymuose, kalbos pasirinkime.",
+   "offNow": "Atsisiunčiama…"
+  },
+  "legal": {
+   "terms": "Sąlygos",
+   "privacy": "Privatumas",
+   "offline": "Įkelti nepavyko. Patikrinkite interneto ryšį ir bandykite dar kartą."
+  },
+  "recite": {
+   "mode_voice": "Mintinai",
+   "voiceTap": "Palieskite ir skaitykite",
+   "voiceListening": "Klausausi",
+   "voiceLoading": "Įkeliamas modelis…",
+   "voiceNoStt": "Kalbos atpažinimas neprieinamas. Atsisiųskite modelį žemiau.",
+   "voiceNoArabic": "Arabiška balso įvestis neįdiegta. Atsisiųskite modelį žemiau.",
+   "voiceMic": "Nėra prieigos prie mikrofono. Leiskite ją telefono nustatymuose.",
+   "voiceLoad": "Nepavyko paleisti atpažinimo. Bandykite dar kartą.",
+   "voiceUseSystem": "Naudoti sistemos atpažinimą",
+   "voiceErr": "Klaida",
+   "voiceDone": "Perskaityta",
+   "tileErr": "klaidos",
+   "tileTime": "laikas",
+   "tileHints": "užuominos",
+   "repeat": "Kartoti",
+   "asrLog": "Atpažinimo žurnalas",
+   "asrCopy": "Kopijuoti",
+   "modelTitle": "Tikslus skaitymo atpažinimas",
+   "modelSub": "Korano modelis, 60 MB. Veikia be interneto",
+   "modelDownload": "Atsisiųsti",
+   "modelCancel": "Atšaukti",
+   "modelDelete": "Ištrinti",
+   "modelReady": "Modelis įdiegtas",
+   "modelError": "Atsisiųsti nepavyko. Patikrinkite ryšį",
+   "surahOf": "Sura {n} iš {t}",
+   "pageOf": "Puslapis {p} iš {n}",
+   "voiceNoNet": "Nėra interneto. Atsisiųskite Korano modelį Nustatymuose: jis veikia be interneto.",
+   "reciteClose": "Uždaryti",
+   "hint_read": "Skaitykite garsiai",
+   "hint_readSub": "Tekstas paslėptas. Žodžiai atsiranda, kai juos skaitote.",
+   "hint_hint": "Palieskite ajato numerį",
+   "hint_hintSub": "Užuomina: kitas žodis akimirkai parodomas.",
+   "hint_err": "Klaida: ajatas iš naujo",
+   "hint_errSub": "Ajatas vėl paslepiamas. Perskaitykite jį nuo pradžios.",
+   "hint_start": "Pradėti"
+  },
+  "rate": {
+   "title": "Įvertinkite programėlę „Qurb“",
+   "cancel": "Atšaukti"
+  },
+  "deen": {
+   "addError": "Šis failas netinka. Pasirinkite MP3, M4A arba WAV iki 30 MB",
+   "appNews": "Programėlės naujienos",
+   "azanLow": "Adhanas",
+   "azanVoice": "Adhano balsas",
+   "azkarAfter": "Adhkar po maldos",
+   "azkarBig": "Visas ekranas",
+   "azkarClose": "Uždaryti",
+   "azkarOfDay": "Dienos dhikr",
+   "azkarSmall": "Suskleisti",
+   "azkarVoice": "Adhkar balsas",
+   "before": "Priminti iš anksto",
+   "categories": "Kategorijos",
+   "chooseCityHint": "Pasirinkite miestą, kad matytumėte laikus",
+   "city": "Miestas",
+   "cityAuto": "Nustatyti automatiškai",
+   "cityAutoSub": "Pagal telefono vietą",
+   "cityFind": "Nustatyti automatiškai",
+   "cityLocating": "Nustatoma…",
+   "cityNone": "Miestas nepasirinktas",
+   "clear": "Išvalyti",
+   "copied": "Nukopijuota",
+   "date": "Data",
+   "dayFew": "dienos",
+   "dayMany": "dienų",
+   "dayOne": "diena",
+   "day_memo": "Atmintina",
+   "day_must": "Privaloma",
+   "day_want": "Rekomenduojama",
+   "days": "Svarbios dienos",
+   "daysHint": "Datos apskaičiuotos. Paskelbta diena gali skirtis viena ar dviem dienomis",
+   "days_fast": "Pasninkai",
+   "days_holiday": "Šventės",
+   "days_special": "Ypatingos",
+   "done": "Perskaityta",
+   "duaOfDay": "Dienos dua",
+   "duaVoice": "Dua balsas",
+   "favs": "Žymės",
+   "find_all": "Visos",
+   "find_azkar": "Adhkar",
+   "find_dua": "Dua",
+   "find_name": "99 Alacho vardai",
+   "find_surah": "Suros",
+   "fixMin": "Koregavimas, minutės",
+   "fixReset": "Pradėti iš naujo",
+   "fullMeaning": "Visa reikšmė",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Slėpti vertimą",
+   "high": "Aukštų platumų taisyklė",
+   "high_auto": "Automatinė",
+   "high_auto_s": "",
+   "high_middle": "Nakties vidurys",
+   "high_middle_s": "",
+   "high_seventh": "Septintoji nakties dalis",
+   "high_seventh_s": "",
+   "hijri": "Muh|Saf|Rabi I|Rabi II|Džum I|Džum II|Radžabas|Šabanas|Ramadanas|Šavalis|Zul-k|Zul-h",
+   "holyDo": "Ką daryti",
+   "holyText": "Pažiūrėkite, ką daryti šią dieną. Vėliau rasite Naujienose",
+   "holyToday": "Šiandien",
+   "hourShort": "val.",
+   "iqMin": "Ikama po adhano, minutės",
+   "iqVoice": "Ikamos balsas",
+   "iqamahLow": "Ikama",
+   "iqamahName": "Ikama",
+   "jumaIn": "Džuma:",
+   "jumaToday": "Džuma: šiandien",
+   "jumaTomorrow": "Džuma: rytoj",
+   "kind_azkar": "Adhkar",
+   "kind_dua": "Dua",
+   "kind_name": "99 Alacho vardai",
+   "kind_surah": "Suros",
+   "listen": "Klausyti",
+   "madhab": "Mokykla (Asr laikas)",
+   "madhabHanafi": "Hanafi",
+   "madhabOther": "Kitos",
+   "md": "{m} {d} d.",
+   "method": "Skaičiavimo metodas",
+   "minShort": "min.",
+   "minus": "−",
+   "modeOff": "Išjungta",
+   "modeSound": "Garsas",
+   "modeVibrate": "Vibracija",
+   "months": "Sausis|Vasaris|Kovas|Balandis|Gegužė|Birželis|Liepa|Rugpjūtis|Rugsėjis|Spalis|Lapkritis|Gruodis",
+   "monthsOf": "sausio|vasario|kovo|balandžio|gegužės|birželio|liepos|rugpjūčio|rugsėjo|spalio|lapkričio|gruodžio",
+   "monthsShort": "saus|vas|kov|bal|geg|birž|liep|rugp|rugs|spal|lapkr|gruod",
+   "n_azkar": "Adhkar",
+   "n_azkar_s": "Sąrašas ekrano viduryje",
+   "n_dua": "Dua po adhano",
+   "n_dua_s": "5 sekundės po adhano",
+   "n_wake": "Pažadinti Fadžrui",
+   "n_wake_s": "Kaip žadintuvas, net tyliuoju režimu",
+   "nameOfDay": "Dienos vardas",
+   "names": "99 Alacho vardai",
+   "navNames": "99 Vardai",
+   "needCity": "Miestas nežinomas, adhanas neskambės. Palieskite, kad nustatytumėte",
+   "news": "Naujienos",
+   "noCity": "Šio miesto dar nėra. Pasirinkite artimiausią didmiestį",
+   "noFavAzkar": "Čia dar nieko nėra",
+   "noFavs": "Čia dar nieko nėra",
+   "noSignIn": "Prisijungti su Google dar negalima",
+   "nothing": "Nieko nerasta",
+   "now": "dabar",
+   "ntfAzkarBody": "Palieskite, kad atvertumėte sąrašą",
+   "ntfDuaBody": "Perskaitykite dua po adhano",
+   "ntfDuaTitle": "Dua po adhano",
+   "ntfIqBody": "Metas stoti maldai",
+   "ntfPrayBody": "Metas melstis",
+   "ntfWakeBody": "Fadžro laikas. Malda geriau už miegą",
+   "off": "Išjungta",
+   "pdfError": "Nepavyko sukurti PDF",
+   "pdf_print": "Spausdinti",
+   "pdf_save": "Atsisiųsti",
+   "pdf_share": "Bendrinti",
+   "permExact": "Leiskite tikslius žadintuvus, kad adhanas skambėtų laiku",
+   "permNotify": "Pranešimai užblokuoti. Palieskite, kad leistumėte",
+   "placeTitle": "Vieta",
+   "place_denied": "Nėra prieigos prie vietos. Leiskite ją nustatymuose",
+   "place_none": "Vietos nustatyti nepavyko. Bandykite vėliau",
+   "place_off": "Vietos nustatymas išjungtas. Įjunkite ir bandykite dar kartą",
+   "play": "Klausyti",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Maldų laikai",
+   "prayTimesMenu": "Maldų laikai",
+   "prayers": "Fadžras,Zuhras,Asras,Magribas,Iša",
+   "qibla": "Kiblos kompasas",
+   "refresh": "Atnaujinti",
+   "remTitle": "Priminimai",
+   "reset": "Pradėti iš naujo",
+   "savedAzkar": "Žymės",
+   "savedDua": "Žymės",
+   "savedPdf": "PDF išsaugotas Atsisiuntimuose",
+   "scheduleView": "Tvarkaraščio išvaizda",
+   "search": "Ieškoti",
+   "searchCity": "Ieškoti miesto",
+   "searchDua": "Ieškoti",
+   "searchHint": "Ieškoti",
+   "searchName": "Ieškoti vardo",
+   "set_pray": "Malda",
+   "set_sound": "Garsas",
+   "set_view": "Išvaizda",
+   "showTr": "Rodyti vertimą",
+   "soundOwn": "Jūsų failas",
+   "startApp": "Pradėti",
+   "stop": "Stabdyti",
+   "sunrise": "Saulėtekis",
+   "surahOfDay": "Dienos sūra",
+   "tab_month": "Mėnuo",
+   "tab_week": "Savaitė",
+   "tab_year": "Metai",
+   "thisWeek": "Ši savaitė",
+   "timeFormat": "Laiko formatas",
+   "today": "šiandien",
+   "trLoading": "Įkeliamas vertimas…",
+   "trOffline": "Nėra interneto: vertimas neįkeltas",
+   "trRetry": "Vertimas neįkeltas. Palieskite, kad kartotumėte",
+   "tzHint": "",
+   "untilIqamah": "Ikama:",
+   "untilNext": "Maldų laikai",
+   "vAdd": "Pridėti savo",
+   "vBuiltIn": "Įtaisyta",
+   "vDownload": "Atsisiųsti",
+   "vError": "Atsisiųsti nepavyko. Patikrinkite ryšį",
+   "vNet": "Neatsisiųsta",
+   "vRemove": "Ištrinti",
+   "vSaved": "Atsisiųsta",
+   "viewCards": "Kortelės",
+   "viewList": "Sąrašas",
+   "volAzan": "Adhanas",
+   "volDua": "Dua",
+   "volHint": "100 % yra telefono pranešimų garsumas",
+   "volRem": "Priminimas",
+   "volTitle": "Garsumas",
+   "weekdays": "pr|an|tr|kt|pn|št|sk",
+   "whatToDo": "Ką daryti",
+   "wall": "Fonas",
+   "wall_none": "Be fono",
+   "wall_lights": "Švieselės",
+   "wall_clouds": "Debesys",
+   "wall_stars": "Žvaigždės",
+   "wall_rain": "Lietus",
+   "wall_snow": "Sniegas",
+   "wall_net": "Tinklas",
+   "wall_auto": "Dinaminiai",
+   "wall_auto_s": "Kaskart atidarius programėlę – kitas fonas",
+   "n_screen": "Kaip rodyti adhan",
+   "n_screen_s": "Atsidaro, kai telefonas užrakintas. Garsas – šoniniais mygtukais",
+   "permFull": "Kad adhan ekranas atsidarytų užrakintame telefone, leiskite viso ekrano pranešimus. Palieskite čia",
+   "azanOff": "Išjungti",
+   "n_show_n": "Pranešimas",
+   "n_show_a": "Kaip žadintuvas",
+   "m_mwl": "Pasaulio musulmonų lyga",
+   "m_karachi": "Karačis",
+   "m_egypt": "Egiptas",
+   "m_makkah": "Umm al-Qura, Meka",
+   "m_isna": "Šiaurės Amerika (ISNA)",
+   "m_russia": "Rusija (16° / 15°)"
+  },
+  "holy": {
+   "fitr.todo": "Pay zakat al-fitr before the Eid prayer.\nDo ghusl and put on your best clean clothes.\nBefore the prayer eat an odd number of dates or something sweet.\nGo to the Eid prayer saying takbir on the way.\nGreet your family, visit relatives, make peace with those you have quarrelled with.\nFasting on this day is not allowed.",
+   "adha.todo": "Do ghusl and put on your best clean clothes.\nIt is better not to eat before the Eid prayer.\nGo to the Eid prayer saying takbir aloud.\nAfter the prayer offer the qurban if you are able.\nShare the meat: for yourself, your relatives and those in need.\nFasting on this day is not allowed.",
+   "tashriq.todo": "Days of eating, drinking and remembering Allah — fasting is not allowed.\nAfter every obligatory prayer say the takbir at-tashriq.\nThe qurban can be offered until sunset on the third day of Eid.",
+   "lastten.todo": "Seek the Night of Decree, especially in the odd nights.\nStand in night prayers and read the Quran.\nSay the dua: “Allahumma innaka ‘afuwwun tuhibbul-‘afwa fa‘fu ‘anni”.\nPerform i‘tikaf in the mosque if you are able.\nGive more sadaqah.",
+   "dhulhijja.todo": "The best days of the year: more good deeds, dhikr and sadaqah.\nFast on these days, especially on the Day of Arafah.\nSay takbir, tahlil and tahmid often.\nWhoever intends to offer qurban should not cut hair or nails until the qurban.",
+   "shaban.todo": "The Prophet ﷺ fasted in Sha‘ban more than in other months.\nMake up missed fasts of Ramadan.\nPrepare for Ramadan: read more Quran and make dua.",
+   "ramadan.todo": "Fast every day from dawn to sunset.\nMake the intention to fast at night, eat suhur before dawn.\nBreak the fast right after sunset, preferably with dates or water.\nPray tarawih, read the Quran.\nGuard your tongue and deeds, give more sadaqah.",
+   "white.todo": "Recommended fast on the 13th, 14th and 15th of the lunar month.\nThree days of fasting every month are like fasting the whole year.",
+   "shawwal.todo": "Fast six days in the month of Shawwal after Eid.\nIn a row or separately, until the end of Shawwal.\nRamadan and six days of Shawwal are like fasting the whole year.",
+   "arafah.todo": "Fast if you are not on Hajj: the fast expiates the sins of the past and the coming year.\nMake more dua — the best dua is the dua on the Day of Arafah.\nStart the takbir at-tashriq from the Fajr prayer.",
+   "ashura.todo": "Fast on this day: the fast expiates the sins of the past year.\nIt is recommended to add a fast on the 9th or 11th of Muharram.\nBe more generous to your family.",
+   "monday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "thursday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "fitr": "Id al-Fitras",
+   "adha": "Id al-Adha",
+   "tashriq": "Tašriko dienos",
+   "lastten": "Paskutinės 10 naktų",
+   "dhulhijja": "10 zul-hidžos dienų",
+   "shaban": "Šabano pradžia",
+   "ramadan": "Ramadano pradžia",
+   "white": "Baltosios dienos",
+   "shawwal": "6 šavalio dienos",
+   "arafah": "Arafato diena",
+   "ashura": "Ašuros diena",
+   "monday": "Pirmadienio pasninkas",
+   "thursday": "Ketvirtadienio pasninkas"
+  },
+  "allah": {
+   "n1": "The Most Gracious",
+   "n2": "The Most Merciful",
+   "n3": "The King",
+   "n4": "The Most Holy",
+   "n5": "The Source of Peace",
+   "n6": "The Giver of Security",
+   "n7": "The Guardian",
+   "n8": "The Almighty",
+   "n9": "The Compeller",
+   "n10": "The Supreme in Greatness",
+   "n11": "The Creator",
+   "n12": "The Maker",
+   "n13": "The Fashioner",
+   "n14": "The Ever-Forgiving",
+   "n15": "The All-Subduer",
+   "n16": "The Bestower",
+   "n17": "The Provider",
+   "n18": "The Opener, the Judge",
+   "n19": "The All-Knowing",
+   "n20": "The Withholder",
+   "n21": "The Extender",
+   "n22": "The Abaser",
+   "n23": "The Exalter",
+   "n24": "The Giver of Honour",
+   "n25": "The Giver of Dishonour",
+   "n26": "The All-Hearing",
+   "n27": "The All-Seeing",
+   "n28": "The Judge",
+   "n29": "The Just",
+   "n30": "The Subtle, the Kind",
+   "n31": "The All-Aware",
+   "n32": "The Forbearing",
+   "n33": "The Magnificent",
+   "n34": "The All-Forgiving",
+   "n35": "The Appreciative",
+   "n36": "The Most High",
+   "n37": "The Most Great",
+   "n38": "The Preserver",
+   "n39": "The Sustainer",
+   "n40": "The Reckoner",
+   "n41": "The Majestic",
+   "n42": "The Generous",
+   "n43": "The Watchful",
+   "n44": "The Responsive",
+   "n45": "The All-Encompassing",
+   "n46": "The All-Wise",
+   "n47": "The Loving",
+   "n48": "The Glorious",
+   "n49": "The Resurrector",
+   "n50": "The Witness",
+   "n51": "The Truth",
+   "n52": "The Trustee",
+   "n53": "The Most Strong",
+   "n54": "The Firm",
+   "n55": "The Protecting Friend",
+   "n56": "The Praiseworthy",
+   "n57": "The Accounter",
+   "n58": "The Originator",
+   "n59": "The Restorer",
+   "n60": "The Giver of Life",
+   "n61": "The Bringer of Death",
+   "n62": "The Ever-Living",
+   "n63": "The Self-Subsisting Sustainer",
+   "n64": "The Self-Sufficient Finder",
+   "n65": "The Noble",
+   "n66": "The One",
+   "n67": "The Unique",
+   "n68": "The Eternal Refuge",
+   "n69": "The Able",
+   "n70": "The All-Powerful",
+   "n71": "The Expediter",
+   "n72": "The Delayer",
+   "n73": "The First",
+   "n74": "The Last",
+   "n75": "The Manifest",
+   "n76": "The Hidden",
+   "n77": "The Governor",
+   "n78": "The Most Exalted",
+   "n79": "The Source of Goodness",
+   "n80": "The Accepter of Repentance",
+   "n81": "The Avenger",
+   "n82": "The Pardoner",
+   "n83": "The Most Kind",
+   "n84": "Owner of All Sovereignty",
+   "n85": "Owner of Majesty and Honour",
+   "n86": "The Equitable",
+   "n87": "The Gatherer",
+   "n88": "The Self-Sufficient",
+   "n89": "The Enricher",
+   "n90": "The Preventer",
+   "n91": "The Creator of Harm",
+   "n92": "The Creator of Good",
+   "n93": "The Light",
+   "n94": "The Guide",
+   "n95": "The Incomparable Originator",
+   "n96": "The Everlasting",
+   "n97": "The Inheritor",
+   "n98": "The Guide to the Right Path",
+   "n99": "The Most Patient",
+   "x1": "Šis vardas nurodo Allaho gailestingumo platybę, apimančią Jo kūriniją.",
+   "x2": "Šis vardas nurodo Allaho gailestingumą Savo tarnams. Juo Jis veda juos teisingu keliu ir padeda Jam paklusti.",
+   "x3": "Allahui priklauso visa valdžia. Visa kūrinija yra Jo valioje.",
+   "x4": "Allahas yra laisvas nuo bet kokio netobulumo ir vertas šlovinimo.",
+   "x5": "Allahas yra laisvas nuo bet kokio trūkumo Savo esme, savybėmis ir darbais.",
+   "x6": "Viena iš reikšmių – kūrinija yra saugi nuo neteisybės iš Jo pusės. Allahas nieko neskriaudžia.",
+   "x7": "Allahas stebi Savo kūriniją ir yra jos darbų liudytojas.",
+   "x8": "Allahas turi tobulą galią. Niekas negali Jo įveikti.",
+   "x9": "Visa kūrinija pavaldi Allaho galiai, ir Jis sustiprina palūžusius.",
+   "x10": "Didybė ir aukštybė priklauso Allahui. Jis yra laisvas nuo trūkumų ir neteisybės.",
+   "src1": "Šaltinis: Ibn Bazas, „Kitab at-Tawhid“ paaiškinimas",
+   "src2": "Šaltinis: Ibn Kasiras ir as-Saadis, 59:23 aiškinimas"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

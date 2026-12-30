@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "Sure ara…",
+   "prev": "‹  Önceki",
+   "next": "Sonraki  ›",
+   "surah": "SURE",
+   "ayah": "Ayet",
+   "settings": "Ayarlar",
+   "showTranslation": "Çeviriyi göster",
+   "showTranslit": "Okunuşu göster",
+   "arFontSize": "Arapça yazı boyutu",
+   "trFontSize": "Çeviri yazı boyutu",
+   "translitSize": "Okunuş boyutu",
+   "white": "Beyaz",
+   "appLang": "Uygulama dili",
+   "done": "Tamam",
+   "notes": "Notlar",
+   "noNotes": "Henüz not yok",
+   "offlineReady": "İndirildi · çevrimdışı kullanılabilir",
+   "offlineDelete": "Sil",
+   "offlineError": "İndirilemedi. İnternet bağlantınızı kontrol edin.",
+   "ayahOne": "ayet",
+   "ayahFew": "ayet",
+   "ayahMany": "ayet",
+   "pluralRule": "none",
+   "contactDev": "Geliştiriciyle iletişime geçin",
+   "contactMail": "E-posta",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Sonra",
+   "jumuahRead": "Oku",
+   "emailCopied": "E-posta kopyalandı",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Kuran",
+   "hUnit": "sa",
+   "minUnit": "dk",
+   "jumuahPopText": "Kehf suresini okuma vakti",
+   "rateApp": "Uygulamayı değerlendir",
+   "aiCardOpen": "Aç",
+   "guestTitle": "Hesabınıza giriş yapın",
+   "guestSub": "Kaybetmemek için:",
+   "guestBm": "Tüm cihazlarda yer imleri",
+   "guestMp3": "Favori kâriler ve sureler",
+   "guestProgress": "Okuma ilerlemesi",
+   "guestAi": "Yapay zekâ asistanına abone olma",
+   "jumuahPopTitle": "Cuma!",
+   "favAdded": "Yer imlerine eklendi",
+   "favRemoved": "Yer imlerinden kaldırıldı",
+   "dlDone": "İndirildi: {name}",
+   "dlStarted": "İndirme başladı: {n}",
+   "deletedN": "Silindi: {n}"
+  },
+  "place": {
+   "Мекканская": "Mekke",
+   "Мединская": "Medine"
+  },
+  "reader": {
+   "note": "Not",
+   "copy": "Kopyala",
+   "audio": "Ses",
+   "noteAdded": "Not eklendi",
+   "noteRemoved": "Not silindi",
+   "copied": "Ayet kopyalandı",
+   "notReady": "Bu sure hazırlanıyor",
+   "ayahBg": "Ayet arka planı",
+   "bg_white": "Beyaz",
+   "bg_sepia": "Sepya",
+   "bg_grey": "Gri",
+   "bg_night": "Gece",
+   "bg_black": "Siyah",
+   "allSurahs": "Tüm sureler",
+   "bookmarks": "Yer imleri",
+   "empty": "Henüz boş",
+   "auto": "Oto",
+   "close": "Kapat",
+   "whole": "Kesintisiz",
+   "byPages": "Sayfa sayfa",
+   "quranFull": "Tam Kur’an",
+   "translationMode": "Çeviri",
+   "mode": "Mod",
+   "pages": "Sayfalar",
+   "font": "Yazı tipi",
+   "reciter": "Kâri",
+   "all": "Tümü",
+   "ready": "Hazır",
+   "continue": "Okumaya devam",
+   "startReading": "Okumaya başla",
+   "bookmarksLow": "Yer imleri",
+   "preparing": "Hazırlanıyor",
+   "home": "Ana sayfa",
+   "audioError": "Ses yüklenemedi",
+   "aaDownloadQ": "Bu okuyucunun tüm ayetlerinin sesi indirilsin mi? Çok yer kaplar.",
+   "aaDeleteQ": "Bu okuyucunun indirilen ayet sesleri silinsin mi?",
+   "aaError": "Ses indirilemedi. İnternet bağlantınızı kontrol edin.",
+   "aaOffline": "çevrimdışı",
+   "copiedShort": "Kopyalandı",
+   "hintAyah": "Ayet numarasına dokunun",
+   "hintAyahSub": "Yer imi, kopyala, ses"
+  },
+  "ai_chat": {
+   "left": "Bugün {n} soru kaldı",
+   "hint": "Sor",
+   "choose": "Bu ayette neyi açıklayayım?",
+   "c_tafsir": "Tefsir",
+   "c_tajwid": "Tecvid",
+   "q_tajwid": "Bu ayeti tecvid kurallarına göre incele: hangi kurallar var, hangi kelimelerde ve nasıl doğru okunur.",
+   "q_explain": "Bu ayetin anlamını güvenilir tefsirlere dayanarak açıkla ve dayandığın kaynakları belirt.",
+   "c_explain": "Ayeti açıkla",
+   "c_context": "Bağlam",
+   "c_surah": "Sure hakkında",
+   "c_themes": "Ana konular",
+   "needPremium": "Yapay zekâ asistanı Premium ile kullanılabilir",
+   "subscribe": "Abone ol",
+   "copy": "Kopyala",
+   "copied": "Kopyalandı",
+   "error": "Yanıt alınamadı. Tekrar deneyin.",
+   "leftShort": "Kalan: {n}",
+   "history": "Geçmiş",
+   "backToChat": "Sohbet",
+   "newChat": "Yeni sohbet",
+   "noChats": "Henüz kayıtlı sohbet yok",
+   "expand": "Tam ekran",
+   "collapse": "Küçült",
+   "ayahWord": "ayet",
+   "aiNote": "Yapay zekâ hata yapabilir. Yanıtları tefsirden kontrol edin ve bir âlime danışın."
+  },
+  "ai_history": {
+   "history": "Geçmiş",
+   "bills": "Faturalar",
+   "deleteAll": "Tümünü sil",
+   "deleteAllText": "Tüm istek geçmişi silinsin mi? Bu işlem geri alınamaz.",
+   "emptyHistory": "Henüz yapay zekâ isteği yok",
+   "emptyBills": "Henüz ödeme yok",
+   "paid": "Ödendi",
+   "managePlay": "Google Play'de yönet"
+  },
+  "mp3": {
+   "reciters": "Kurralar",
+   "all": "Tümü",
+   "listen": "Sureleri dinle",
+   "pickSurah": "Aşağıdan bir sure seçin",
+   "notAvailable": "Bu kârîde yok",
+   "loading": "Kurralar yükleniyor…",
+   "playError": "Ses çalınamadı",
+   "retry": "Tekrar dene",
+   "searchReciter": "Kurra ara",
+   "shuffle": "Karışık çal",
+   "repeat": "Sureyi tekrarla",
+   "download": "İndir",
+   "downloadError": "Sure indirilemedi",
+   "deleteDownload": "İndirilen sure telefondan silinsin mi?",
+   "delete": "Sil",
+   "cancel": "İptal",
+   "surahsShort": "sure",
+   "reciter": "Kâri",
+   "surahs": "Sureler",
+   "downloadAllQ": "Bu kârinin tüm sureleri indirilsin mi? Çok yer kaplar.",
+   "deleteAllQ": "Bu kârinin indirilen sureleri silinsin mi?",
+   "size": "Boyut",
+   "allSurahsN": "Tüm sureler",
+   "left": "İndirilecek",
+   "sizeUnknown": "Boyut alınamadı",
+   "noNet": "İnternet yok",
+   "noNetHint": "İnternetsiz yalnızca indirilen sureler dinlenebilir",
+   "more": "Daha fazla"
+  },
+  "premium": {
+   "title": "Yapay zekâ asistanlı Premium",
+   "perDay": "Günlük soru",
+   "period": "SÜRE",
+   "p_day": "Gün",
+   "p_week": "Hafta",
+   "p_2weeks": "2 hafta",
+   "p_month": "Ay",
+   "p_6months": "6 ay",
+   "p_year": "Yıl",
+   "per_week": "haftalık",
+   "per_month": "aylık",
+   "per_6months": "6 aylık",
+   "per_year": "yıllık",
+   "total": "Toplam {n} soru · 100 soru {p}",
+   "buy": "{p} karşılığında al",
+   "renew": "Otomatik yenilenir. Google Play üzerinden istediğiniz zaman iptal edin.",
+   "pending": "Ödeme işleniyor. Premium otomatik olarak açılacak.",
+   "notDone": "Satın alma tamamlanmadı",
+   "forAccount": "Premium şu hesaba bağlanacak:",
+   "transferTitle": "Abonelik başka bir hesapta",
+   "transferText": "Bu abonelik ödendi ancak başka bir uygulama hesabına bağlı. Premium bu hesaba taşınsın mı? Diğer hesapta yapay zekâ asistanı kapanacak.",
+   "transferYes": "Taşı",
+   "transferNo": "İptal",
+   "linkHere": "Bu hesaba bağla",
+   "subscribed": "Abone olundu",
+   "alreadyOwned": "Bu plana zaten sahipsiniz"
+  },
+  "profile": {
+   "signIn": "Giriş",
+   "profile": "Profil",
+   "guestTitle": "Giriş yapmadınız",
+   "aiTitle": "Yapay zekâ asistanı",
+   "aiSub": "Ayetler ve kelimeler hakkında açıklamalar",
+   "cancelSub": "Aboneliği iptal et",
+   "deleteProfile": "Profili sil",
+   "deleteQ": "Profil silinsin mi?",
+   "cancelSubQ": "Abonelik iptal edilsin mi?",
+   "keepSub": "Devam et",
+   "toCancel": "Evet, iptal et",
+   "cancel": "Vazgeç",
+   "delete": "Sil",
+   "signOut": "Çıkış yap",
+   "subBlockTitle": "Önce aboneliğinizi iptal edin",
+   "subBlockText": "Otomatik yenilenen bir Premium aboneliğiniz var. Hesabı silmek aboneliği iptal etmez — Google Play ödeme almaya devam eder. Aboneliği Google Play’de iptal edin, ardından hesabınızı silebilirsiniz.",
+   "delWillTitle": "Kalıcı olarak silinecek:",
+   "delBookmarks": "Yer imleri",
+   "delProgress": "Okuma ilerlemesi",
+   "delAiHistory": "YZ geçmişi",
+   "delSubNote": "Google Play aboneliğiniz bununla iptal edilmez.",
+   "subNextTitle": "Bundan sonra ne olacak:",
+   "subOpensPlay": "Google Play açılacak",
+   "subWorksUntil": "Premium dönem sonuna kadar çalışır",
+   "subNoCharges": "Yeni ücret alınmaz"
+  },
+  "onboarding": {
+   "lang": "DİL",
+   "terms": "Devam ederek Koşulları ve Gizlilik Politikasını kabul edersiniz",
+   "soon": "Google ile giriş yakında",
+   "netError": "İnternet yok. Dil indirilemedi — bağlanıp tekrar deneyin",
+   "retry": "Tekrar dene",
+   "loading": "Dil yükleniyor…",
+   "failed": "Giriş başarısız. Tekrar deneyin",
+   "offTitle": "İnternetsiz okumak için her şey indirilsin mi?",
+   "offText": "Dilinizdeki metinler telefonunuzda kalır. Bunu daha sonra Ayarlar’da, dil seçiminden de yapabilirsiniz.",
+   "offNow": "İndiriliyor…"
+  },
+  "legal": {
+   "terms": "Koşullar",
+   "privacy": "Gizlilik",
+   "offline": "Yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "recite": {
+   "mode_voice": "Ezberden",
+   "voiceTap": "Dokunun ve okuyun",
+   "voiceListening": "Dinliyorum",
+   "voiceLoading": "Model yükleniyor…",
+   "voiceNoStt": "Konuşma tanıma kullanılamıyor. Aşağıdaki modeli indirin.",
+   "voiceNoArabic": "Telefonda Arapça sesli giriş yok. Aşağıdaki modeli indirin.",
+   "voiceMic": "Mikrofon izni yok. Telefon ayarlarından izin verin.",
+   "voiceLoad": "Tanıma başlatılamadı. Tekrar deneyin.",
+   "voiceUseSystem": "Sistem tanımayı kullan",
+   "voiceErr": "Hata",
+   "voiceDone": "Okundu",
+   "tileErr": "hata",
+   "tileTime": "süre",
+   "tileHints": "ipucu",
+   "repeat": "Tekrarla",
+   "asrLog": "Tanıma günlüğü",
+   "asrCopy": "Kopyala",
+   "modelTitle": "Hassas okuma tanıma",
+   "modelSub": "Kuran modeli, 60 MB. İnternetsiz çalışır",
+   "modelDownload": "İndir",
+   "modelCancel": "İptal",
+   "modelDelete": "Sil",
+   "modelReady": "Model yüklendi",
+   "modelError": "İndirilemedi. İnternetinizi kontrol edin",
+   "surahOf": "Sure {n} / {t}",
+   "pageOf": "Sayfa {p} / {n}",
+   "voiceNoNet": "İnternet yok. Ayarlardan Kuran modelini indirin — internetsiz çalışır.",
+   "reciteClose": "Kapat",
+   "hint_read": "Sesli okuyun",
+   "hint_readSub": "Metin gizli. Kelimeler okudukça görünür.",
+   "hint_hint": "Ayet numarasına dokunun",
+   "hint_hintSub": "İpucu: sonraki kelime bir anlığına görünür.",
+   "hint_err": "Hata — ayet baştan",
+   "hint_errSub": "Ayetin kelimeleri yeniden gizlenir — baştan okuyun.",
+   "hint_start": "Başla"
+  },
+  "rate": {
+   "title": "Qurb uygulamasını değerlendirin",
+   "cancel": "İptal"
+  },
+  "deen": {
+   "addError": "Bu dosya uygun değil. 30 MB’a kadar MP3, M4A veya WAV seçin",
+   "appNews": "Uygulama haberleri",
+   "azanLow": "Ezan",
+   "azanVoice": "Ezan sesi",
+   "azkarAfter": "Namazdan sonraki zikirler",
+   "azkarBig": "Tam ekran",
+   "azkarClose": "Kapat",
+   "azkarOfDay": "Günün zikri",
+   "azkarSmall": "Küçült",
+   "azkarVoice": "Zikir sesi",
+   "before": "Önceden hatırlat",
+   "categories": "Kategoriler",
+   "chooseCityHint": "Vakitleri görmek için şehrinizi seçin",
+   "city": "Şehir",
+   "cityAuto": "Otomatik belirle",
+   "cityAutoSub": "Telefonun konumuna göre",
+   "cityFind": "Otomatik belirle",
+   "cityLocating": "Belirleniyor…",
+   "cityNone": "Şehir seçilmedi",
+   "clear": "Temizle",
+   "copied": "Kopyalandı",
+   "date": "Tarih",
+   "dayFew": "gün",
+   "dayMany": "gün",
+   "dayOne": "gün",
+   "day_memo": "Anma",
+   "day_must": "Farz",
+   "day_want": "Müstehap",
+   "days": "Önemli günler",
+   "daysHint": "Tarihler hesaplanmıştır. İlan edilen gün bir iki gün farklı olabilir",
+   "days_fast": "Oruçlar",
+   "days_holiday": "Bayramlar",
+   "days_special": "Özel",
+   "done": "Okundu",
+   "duaOfDay": "Günün duası",
+   "duaVoice": "Dua sesi",
+   "favs": "Yer imleri",
+   "find_all": "Tümü",
+   "find_azkar": "Zikirler",
+   "find_dua": "Dua",
+   "find_name": "Allah’ın 99 ismi",
+   "find_surah": "Sureler",
+   "fixMin": "Düzeltme, dakika",
+   "fixReset": "Baştan başla",
+   "fullMeaning": "Tam anlamı",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Çeviriyi gizle",
+   "high": "Yüksek enlem kuralı",
+   "high_auto": "Oto",
+   "high_auto_s": "",
+   "high_middle": "Gece yarısı",
+   "high_middle_s": "",
+   "high_seventh": "Gecenin yedide biri",
+   "high_seventh_s": "",
+   "hijri": "Muh|Safer|R.evvel|R.ahir|C.evvel|C.ahir|Recep|Şaban|Ramazan|Şevval|Zilk|Zilh",
+   "holyDo": "Ne yapmalı",
+   "holyText": "Bu günde ne yapılacağına bakın. Sonra Haberler’de bulabilirsiniz",
+   "holyToday": "Bugün",
+   "hourShort": "sa",
+   "iqMin": "Ezandan sonra kamet, dakika",
+   "iqVoice": "Kamet sesi",
+   "iqamahLow": "Kamet",
+   "iqamahName": "Kamet",
+   "jumaIn": "Cuma:",
+   "jumaToday": "Cuma: bugün",
+   "jumaTomorrow": "Cuma: yarın",
+   "kind_azkar": "Zikirler",
+   "kind_dua": "Dua",
+   "kind_name": "Allah’ın 99 ismi",
+   "kind_surah": "Sureler",
+   "listen": "Dinle",
+   "madhab": "Mezhep (İkindi vakti)",
+   "madhabHanafi": "Hanefi",
+   "madhabOther": "Diğerleri",
+   "md": "{d} {m}",
+   "method": "Hesaplama yöntemi",
+   "minShort": "dk",
+   "minus": "−",
+   "modeOff": "Kapalı",
+   "modeSound": "Ses",
+   "modeVibrate": "Titreşim",
+   "months": "Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık",
+   "monthsOf": "Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık",
+   "monthsShort": "Oca|Şub|Mar|Nis|May|Haz|Tem|Ağu|Eyl|Eki|Kas|Ara",
+   "n_azkar": "Zikirler",
+   "n_azkar_s": "Ekranın ortasında liste",
+   "n_dua": "Ezandan sonraki dua",
+   "n_dua_s": "Ezandan 5 saniye sonra",
+   "n_wake": "Sabah namazına uyandır",
+   "n_wake_s": "Alarm gibi, sessiz modda bile çalar",
+   "nameOfDay": "Günün ismi",
+   "names": "Allah’ın 99 ismi",
+   "navNames": "99 isim",
+   "needCity": "Şehir belirlenmedi, ezan okunmayacak. Belirlemek için dokunun",
+   "news": "Haberler",
+   "noCity": "Bu şehir henüz yok. En yakın büyük şehri seçin",
+   "noFavAzkar": "Henüz boş",
+   "noFavs": "Henüz boş",
+   "noSignIn": "Google ile giriş henüz yok",
+   "nothing": "Hiçbir şey bulunamadı",
+   "now": "şimdi",
+   "ntfAzkarBody": "Listeyi açmak için dokunun",
+   "ntfDuaBody": "Ezandan sonra okunan duayı okuyun",
+   "ntfDuaTitle": "Ezandan sonraki dua",
+   "ntfIqBody": "Namaza kalkma vakti",
+   "ntfPrayBody": "Namaz vakti girdi",
+   "ntfWakeBody": "Sabah vakti. Namaz uykudan hayırlıdır",
+   "off": "Kapalı",
+   "pdfError": "PDF oluşturulamadı",
+   "pdf_print": "Yazdır",
+   "pdf_save": "İndir",
+   "pdf_share": "Paylaş",
+   "permExact": "Ezanın tam vaktinde okunması için alarmlara izin verin",
+   "permNotify": "Bildirimler engellendi. İzin vermek için dokunun",
+   "placeTitle": "Konum",
+   "place_denied": "Konum izni yok. Telefon ayarlarından izin verin",
+   "place_none": "Konum bulunamadı. Daha sonra deneyin",
+   "place_off": "Konum kapalı. Açıp tekrar deneyin",
+   "play": "Dinle",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Namaz vakitleri",
+   "prayTimesMenu": "Namaz vakitleri",
+   "prayers": "Sabah,Öğle,İkindi,Akşam,Yatsı",
+   "qibla": "Kıble pusulası",
+   "refresh": "Yenile",
+   "remTitle": "Hatırlatmalar",
+   "reset": "Baştan başla",
+   "savedAzkar": "Yer imleri",
+   "savedDua": "Yer imleri",
+   "savedPdf": "PDF İndirilenler’e kaydedildi",
+   "scheduleView": "Takvim görünümü",
+   "search": "Ara",
+   "searchCity": "Şehir ara",
+   "searchDua": "Ara",
+   "searchHint": "Ara",
+   "searchName": "İsim ara",
+   "set_pray": "Namaz",
+   "set_sound": "Ses",
+   "set_view": "Görünüm",
+   "showTr": "Çeviriyi göster",
+   "soundOwn": "Kendi dosyanız",
+   "startApp": "Başla",
+   "stop": "Durdur",
+   "sunrise": "Güneş",
+   "surahOfDay": "Günün suresi",
+   "tab_month": "Ay",
+   "tab_week": "Hafta",
+   "tab_year": "Yıl",
+   "thisWeek": "Bu hafta",
+   "timeFormat": "Saat biçimi",
+   "today": "bugün",
+   "trLoading": "Çeviri yükleniyor…",
+   "trOffline": "İnternet yok: meal yüklenmedi",
+   "trRetry": "Meal yüklenmedi. Tekrar denemek için dokunun",
+   "tzHint": "",
+   "untilIqamah": "Kamet:",
+   "untilNext": "Namaz vakitleri",
+   "vAdd": "Kendinizinkini ekleyin",
+   "vBuiltIn": "Uygulamada",
+   "vDownload": "İndir",
+   "vError": "İndirilemedi. İnternetinizi kontrol edin",
+   "vNet": "İndirilmedi",
+   "vRemove": "Sil",
+   "vSaved": "İndirildi",
+   "viewCards": "Kartlar",
+   "viewList": "Liste",
+   "volAzan": "Ezan",
+   "volDua": "Dua",
+   "volHint": "%100, telefonun bildirim sesidir",
+   "volRem": "Hatırlatma",
+   "volTitle": "Ses düzeyi",
+   "weekdays": "Pzt|Sal|Çar|Per|Cum|Cmt|Paz",
+   "whatToDo": "Ne yapmalı",
+   "wall": "Duvar kâğıdı",
+   "wall_none": "Yok",
+   "wall_lights": "Işıklar",
+   "wall_clouds": "Bulutlar",
+   "wall_stars": "Yıldızlar",
+   "wall_rain": "Yağmur",
+   "wall_snow": "Kar",
+   "wall_net": "Ağ",
+   "wall_auto": "Dinamik",
+   "wall_auto_s": "Uygulamayı her açışta sıradaki duvar kâğıdı",
+   "n_screen": "Ezan nasıl gösterilsin",
+   "n_screen_s": "Telefon kilitliyken açılır. Ses yan tuşlarla ayarlanır",
+   "permFull": "Ezan ekranının kilitli telefonda açılması için tam ekran bildirimlerine izin verin. Buraya dokunun",
+   "azanOff": "Kapat",
+   "n_show_n": "Bildirim",
+   "n_show_a": "Alarm gibi",
+   "m_mwl": "Dünya İslam Birliği",
+   "m_karachi": "Karaçi",
+   "m_egypt": "Mısır",
+   "m_makkah": "Ümmü’l-Kurâ, Mekke",
+   "m_isna": "Kuzey Amerika (ISNA)",
+   "m_russia": "Rusya (16° / 15°)"
+  },
+  "holy": {
+   "fitr": "Ramazan Bayramı",
+   "fitr.todo": "Fitre sadakasını bayram namazından önce ver.\nGusül abdesti al, en güzel temiz kıyafetini giy.\nNamazdan önce tek sayıda hurma ya da tatlı bir şey ye.\nBayram namazına giderken yolda tekbir getir.\nAileni tebrik et, akrabalarını ziyaret et, küs olduklarınla barış.\nBu gün oruç tutulmaz.",
+   "adha": "Kurban Bayramı",
+   "adha.todo": "Gusül abdesti al, en güzel temiz kıyafetini giy.\nBayram namazından önce bir şey yememek daha iyidir.\nBayram namazına giderken yüksek sesle tekbir getir.\nNamazdan sonra imkânın varsa kurban kes.\nEti paylaştır: kendine, akrabalarına ve ihtiyaç sahiplerine.\nBu gün oruç tutulmaz.",
+   "tashriq": "Teşrik Günleri",
+   "tashriq.todo": "Yeme, içme ve Allah'ı anma günleri — oruç tutulmaz.\nHer farz namazdan sonra teşrik tekbiri getir.\nKurban, bayramın üçüncü günü güneş batana kadar kesilebilir.",
+   "lastten": "Ramazan’ın son 10 gecesi",
+   "lastten.todo": "Kadir gecesini ara, özellikle tek gecelerde.\nGece namazlarına kalk, Kur'an oku.\nDuayı oku: «Allâhümme inneke afüvvün tuhibbü'l-afve fa'fu annî».\nİmkânın varsa camide itikâfa gir.\nDaha çok sadaka ver.",
+   "dhulhijja": "Zilhicce’nin ilk 10 günü",
+   "dhulhijja.todo": "Yılın en hayırlı günleri: daha çok salih amel, zikir ve sadaka.\nBu günlerde oruç tut, özellikle Arefe günü.\nSıkça tekbir, tehlil ve tahmid getir.\nKurban kesecek kişi kurbana kadar saç ve tırnak kesmesin.",
+   "shaban": "Şaban ayının başlangıcı",
+   "shaban.todo": "Peygamber ﷺ Şaban ayında diğer aylardan daha çok oruç tutardı.\nRamazan'dan kalan oruçları kaza et.\nRamazana hazırlan: daha çok Kur'an oku ve dua et.",
+   "ramadan": "Ramazan’ın başlangıcı",
+   "ramadan.todo": "Her gün imsaktan gün batımına kadar oruç tut.\nGeceden oruca niyet et, imsaktan önce sahura kalk.\nGüneş batınca hemen iftar et, tercihen hurma veya suyla.\nTeravih kıl, Kur'an oku.\nDiline ve davranışlarına dikkat et, daha çok sadaka ver.",
+   "white": "Beyaz günler",
+   "white.todo": "Kameri ayın 13, 14 ve 15'inde müstehap oruç.\nHer ay üç gün oruç — bütün yılı oruçlu geçirmek gibidir.",
+   "shawwal": "Şevval’in 6 gün orucu",
+   "shawwal.todo": "Bayramdan sonra Şevval ayında altı gün oruç tut.\nPeş peşe ya da ayrı ayrı, Şevval sonuna kadar.\nRamazan ve Şevval'in altı günü — bütün yılı oruçlu geçirmek gibidir.",
+   "arafah": "Arefe Günü",
+   "arafah.todo": "Hacda olmayanlar oruç tutsun: bu oruç geçmiş ve gelecek yılın günahlarına kefarettir.\nDaha çok dua et — en hayırlı dua Arefe günü yapılan duadır.\nSabah namazından itibaren teşrik tekbirine başla.",
+   "ashura": "Aşure Günü",
+   "ashura.todo": "Bu gün oruç tut: bu oruç geçen yılın günahlarına kefarettir.\nMuharrem'in 9'u veya 11'inde de oruç tutmak müstehaptır.\nAilene karşı daha cömert ol.",
+   "monday": "Pazartesi orucu",
+   "monday.todo": "Oruç tut\nKur'an oku\nZikir çek\nİmkânın varsa dua ve sadakayı unutma",
+   "thursday": "Perşembe orucu",
+   "thursday.todo": "Oruç tut\nKur'an oku\nZikir çek\nİmkânın varsa dua ve sadakayı unutma"
+  },
+  "allah": {
+   "n1": "Dünyada bütün canlılara merhamet eden; rahmeti her şeyi kuşatan",
+   "n2": "Ahirette yalnız müminlere özel rahmet eden",
+   "n3": "Bütün kâinatın sahibi ve mutlak hükümdarı",
+   "n4": "Her türlü eksiklik ve kusurdan münezzeh olan",
+   "n5": "Her çeşit ayıp ve afetten salim olan; esenlik veren",
+   "n6": "Güven veren; kullarını emniyete kavuşturan",
+   "n7": "Her şeyi gözetip koruyan; görüp denetleyen",
+   "n8": "Mağlup edilemeyen, her şeye galip, izzet sahibi",
+   "n9": "İradesi her şeye üstün gelen; dilediğini yaptıran",
+   "n10": "Büyüklük ve azamet yalnız kendisine ait olan",
+   "n11": "Her şeyi yoktan yaratan",
+   "n12": "Yarattıklarını uyum ve düzen içinde var eden",
+   "n13": "Her varlığa ayrı bir şekil ve suret veren",
+   "n14": "Günahları tekrar tekrar bağışlayan",
+   "n15": "Her şeye dilediğini yapacak şekilde galip ve hâkim olan",
+   "n16": "Karşılıksız bol bol veren, ihsan eden",
+   "n17": "Bütün yaratılmışların rızkını veren",
+   "n18": "Hayır kapılarını açan; zorlukları kolaylaştıran",
+   "n19": "Gizli açık her şeyi bilen",
+   "n20": "Hikmetiyle rızkı ve canları tutan, daraltan",
+   "n21": "Dilediğine rızkı ve nimeti genişletip açan",
+   "n22": "Dilediğini alçaltan, dereceleri düşüren",
+   "n23": "Dilediğini yücelten, dereceleri yükselten",
+   "n24": "Dilediğine izzet ve şeref veren",
+   "n25": "Dilediğini zillete düşüren",
+   "n26": "Her şeyi işiten",
+   "n27": "Her şeyi gören",
+   "n28": "Kulları arasında hükmeden, son hükmü veren",
+   "n29": "Mutlak adalet sahibi; asla zulmetmeyen",
+   "n30": "Kullarına lütufkâr; en ince işleri bilen",
+   "n31": "Her şeyin iç yüzünden, gizli yönlerinden haberdar olan",
+   "n32": "Cezada acele etmeyen; yumuşak davranan",
+   "n33": "Büyüklük ve azamet sahibi, pek yüce",
+   "n34": "Bütün günahları bağışlayan",
+   "n35": "Az amele çok mükâfat veren; şükre değer veren",
+   "n36": "Her şeyden yüce, pek yüksek olan",
+   "n37": "Büyüklükte eşi olmayan, en büyük",
+   "n38": "Her şeyi koruyup gözeten",
+   "n39": "Bütün canlıların rızkını ve gıdasını veren",
+   "n40": "Kullarını hesaba çeken; herkese yeten",
+   "n41": "Celal ve azamet sahibi; ululuk sahibi",
+   "n42": "Çok cömert; istemeden veren, ikram sahibi",
+   "n43": "Bütün varlıkları gözetleyip kontrol eden",
+   "n44": "Dualara karşılık veren; isteklere cevap veren",
+   "n45": "İlmi ve rahmeti her şeyi kuşatan, geniş olan",
+   "n46": "Her işi hikmetli; her şeyi yerli yerinde yapan",
+   "n47": "Kullarını çok seven; sevilmeye en lâyık olan",
+   "n48": "Şanı ve şerefi yüce; izzet ve ikram sahibi",
+   "n49": "Ölüleri dirilten; kıyamette yeniden hayat veren",
+   "n50": "Her zaman ve her yerde hazır olup her şeye şahit olan",
+   "n51": "Varlığı hiç değişmeyen; mutlak gerçek olan",
+   "n52": "Kendisine güvenenlerin işlerini en iyi gören",
+   "n53": "Çok güçlü; kudreti sonsuz olan",
+   "n54": "Kuvveti çok sağlam ve sarsılmaz olan",
+   "n55": "Müminlerin dostu; işlerini üstlenen",
+   "n56": "Her türlü övgüye lâyık olan",
+   "n57": "Her şeyin sayısını tek tek bilen",
+   "n58": "Maddesiz ve örneksiz yaratmaya başlayan",
+   "n59": "Yarattıklarını yok edip sonra yeniden dirilten",
+   "n60": "Can veren, dirilten",
+   "n61": "Ölümü yaratan; canlıların ölümünü takdir eden",
+   "n62": "Ezelî ve ebedî hayat ile diri olan, hiç ölmeyen",
+   "n63": "Kendi kendine var olan; her şeyi ayakta tutan",
+   "n64": "Hiçbir şeye muhtaç olmayan; dilediğini bulan",
+   "n65": "Şanı yüce; kadri ve keremi büyük olan",
+   "n66": "Tek olan; eşi ve ortağı bulunmayan",
+   "n67": "Zatında ve sıfatlarında tek ve benzersiz olan",
+   "n68": "Hiçbir şeye muhtaç olmayıp her şeyin kendisine muhtaç olduğu",
+   "n69": "Her şeye gücü yeten",
+   "n70": "Kudret sahipleri üzerinde de mutlak kudretli olan",
+   "n71": "Dilediğini öne alan, ileri geçiren",
+   "n72": "Dilediğini geriye bırakan, erteleyen",
+   "n73": "Başlangıcı olmayan; her şeyden önce var olan",
+   "n74": "Sonu olmayan; her şey yok olduktan sonra bâki kalan",
+   "n75": "Varlığı apaçık olan; her şeyin üstünde olan",
+   "n76": "Akılların idrak edemeyeceği; her şeye en yakın olan",
+   "n77": "Bütün kâinatı idare eden; işlerini yöneten",
+   "n78": "Her türlü eksiklikten münezzeh; aklın alabileceğinden yüce olan",
+   "n79": "Kullarına karşı çok iyilik ve ihsan eden",
+   "n80": "Tövbeleri kabul eden; kullarını tövbeye döndüren",
+   "n81": "Suçluları hak ettikleri cezaya çarptıran",
+   "n82": "Günahları affeden, bağışlayan",
+   "n83": "Çok şefkatli, çok merhametli olan",
+   "n84": "Mülkün gerçek sahibi; dilediği gibi tasarruf eden",
+   "n85": "Celal, azamet ve ikram sahibi",
+   "n86": "Bütün işlerini denk ve adaletle yapan",
+   "n87": "Mahşerde bütün varlıkları bir araya toplayan",
+   "n88": "Hiçbir şeye muhtaç olmayan, çok zengin olan",
+   "n89": "Dilediğini zengin eden; ihtiyacını gideren",
+   "n90": "Dilediğine vermeyen; kötü şeylere engel olan",
+   "n91": "Hikmeti gereği dilediğine zarar veren",
+   "n92": "Dilediğine fayda ve menfaat veren",
+   "n93": "Âlemleri nurlandıran; göklerin ve yerin nuru olan",
+   "n94": "Kullarına hidayet veren; doğru yolu gösteren",
+   "n95": "Örneksiz ve eşsiz olarak yaratan",
+   "n96": "Varlığının sonu olmayan, ebedî kalan",
+   "n97": "Her şeyin gerçek sahibi olarak bâki kalan",
+   "n98": "Bütün işleri ezelî hikmetine göre en doğru sonuca ulaştıran; irşad eden",
+   "n99": "Çok sabırlı; cezada acele etmeyen",
+   "x1": "Bu isim, Allah’ın bütün yaratılmışları kuşatan rahmetinin genişliğini ifade eder.",
+   "x2": "Bu isim, Allah’ın kullarına olan merhametini ifade eder. Rahmetiyle onlara doğru yolu gösterir ve Kendisine itaatte yardım eder.",
+   "x3": "Her şeyin mülkü Allah’ındır. Bütün yaratılmışlar O’nun yönetimindedir.",
+   "x4": "Allah her türlü eksiklikten münezzehtir ve yüceltilmeye layıktır.",
+   "x5": "Allah zatında, sıfatlarında ve fiillerinde her kusurdan uzaktır.",
+   "x6": "Anlamlarından biri şudur: Yaratılmışlar O’nun tarafından haksızlığa uğramaktan güvendedir. Allah kimseye zulmetmez.",
+   "x7": "Allah yarattıklarını gözetir ve amellerine şahittir.",
+   "x8": "Allah tam bir kudret sahibidir. Hiç kimse O’na galip gelemez.",
+   "x9": "Bütün yaratılmışlar Allah’ın kudretine boyun eğer; O, gücünü yitirenleri onarır.",
+   "x10": "Büyüklük ve ululuk Allah’a aittir. O, eksiklikten ve zulümden münezzehtir.",
+   "src1": "Kaynak: İbn Bâz, Kitâbü’t-Tevhîd şerhi",
+   "src2": "Kaynak: İbn Kesîr ve Sa‘dî, 59:23 tefsiri"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Fâtiha",
+   "Açılış"
+  ],
+  "2": [
+   "Bakara",
+   "İnek"
+  ],
+  "3": [
+   "Ali Imran",
+   "İmran Ailesi"
+  ],
+  "4": [
+   "An-Nisa",
+   "Kadınlar"
+  ],
+  "5": [
+   "Mâide",
+   "Sofra"
+  ],
+  "6": [
+   "En‘âm",
+   "Hayvanlar"
+  ],
+  "7": [
+   "A‘râf",
+   "Yüksek Yerler"
+  ],
+  "8": [
+   "Enfâl",
+   "Ganimetler"
+  ],
+  "9": [
+   "Tevbe",
+   "Tövbe"
+  ],
+  "10": [
+   "Yûnus",
+   "Yûnus"
+  ],
+  "11": [
+   "Hûd",
+   "Hûd"
+  ],
+  "12": [
+   "Yûsuf",
+   "Yûsuf"
+  ],
+  "13": [
+   "Ra‘d",
+   "Gök Gürültüsü"
+  ],
+  "14": [
+   "İbrahim",
+   "İbrahim"
+  ],
+  "15": [
+   "Hicr",
+   "Taşlık Vadi"
+  ],
+  "16": [
+   "Nahl",
+   "Arılar"
+  ],
+  "17": [
+   "İsrâ",
+   "Gece Yolculuğu"
+  ],
+  "18": [
+   "Kehf",
+   "Mağara"
+  ],
+  "19": [
+   "Meryem",
+   "Meryem"
+  ],
+  "20": [
+   "Tâ Hâ",
+   "Tâ Hâ"
+  ],
+  "21": [
+   "Enbiyâ",
+   "Peygamberler"
+  ],
+  "22": [
+   "Hac",
+   "Hac"
+  ],
+  "23": [
+   "Müminûn",
+   "Müminler"
+  ],
+  "24": [
+   "Nûr",
+   "Işık"
+  ],
+  "25": [
+   "Furkân",
+   "Ayırt Etme"
+  ],
+  "26": [
+   "Şuarâ",
+   "Şairler"
+  ],
+  "27": [
+   "Neml",
+   "Karıncalar"
+  ],
+  "28": [
+   "Kasas",
+   "Kıssalar"
+  ],
+  "29": [
+   "Ankebût",
+   "Örümcek"
+  ],
+  "30": [
+   "Rûm",
+   "Romalılar"
+  ],
+  "31": [
+   "Lokman",
+   "Lokman"
+  ],
+  "32": [
+   "Secde",
+   "Secde"
+  ],
+  "33": [
+   "Ahzâb",
+   "Birleşik topluluklar"
+  ],
+  "34": [
+   "Sebe",
+   "Sebe"
+  ],
+  "35": [
+   "Fâtır",
+   "Yaratan"
+  ],
+  "36": [
+   "Yâsîn",
+   "Yâ ve Sîn harfleri"
+  ],
+  "37": [
+   "Sâffât",
+   "Saf Tutanlar"
+  ],
+  "38": [
+   "Sâd",
+   "Sâd harfi"
+  ],
+  "39": [
+   "Zümer",
+   "Gruplar"
+  ],
+  "40": [
+   "Gâfir",
+   "Bağışlayan"
+  ],
+  "41": [
+   "Fussilet",
+   "Ayrıntılı Açıklanan"
+  ],
+  "42": [
+   "Şûrâ",
+   "Danışma"
+  ],
+  "43": [
+   "Zuhruf",
+   "Süsler"
+  ],
+  "44": [
+   "Duhân",
+   "Duman"
+  ],
+  "45": [
+   "Câsiye",
+   "Diz çöken"
+  ],
+  "46": [
+   "Ahkâf",
+   "Kum tepeleri"
+  ],
+  "47": [
+   "Muhammed",
+   "Muhammed"
+  ],
+  "48": [
+   "Fetih",
+   "Fetih"
+  ],
+  "49": [
+   "Hucurât",
+   "Odalar"
+  ],
+  "50": [
+   "Kâf",
+   "Kâf harfi"
+  ],
+  "51": [
+   "Zâriyât",
+   "Savuranlar"
+  ],
+  "52": [
+   "Tûr",
+   "Dağ"
+  ],
+  "53": [
+   "Necm",
+   "Yıldız"
+  ],
+  "54": [
+   "Kamer",
+   "Ay"
+  ],
+  "55": [
+   "Rahmân",
+   "Rahmân"
+  ],
+  "56": [
+   "Vâkıa",
+   "Kıyamet"
+  ],
+  "57": [
+   "Hadîd",
+   "Demir"
+  ],
+  "58": [
+   "Mücâdele",
+   "Mücadele Eden Kadın"
+  ],
+  "59": [
+   "Haşr",
+   "Sürgün"
+  ],
+  "60": [
+   "Mümtehine",
+   "İmtihan Edilen Kadın"
+  ],
+  "61": [
+   "Saf",
+   "Saf"
+  ],
+  "62": [
+   "Cuma",
+   "Cuma"
+  ],
+  "63": [
+   "Münâfikûn",
+   "Münafıklar"
+  ],
+  "64": [
+   "Teğâbün",
+   "Aldanış"
+  ],
+  "65": [
+   "Talâk",
+   "Boşanma"
+  ],
+  "66": [
+   "Tahrîm",
+   "Yasaklama"
+  ],
+  "67": [
+   "Mülk",
+   "Hükümranlık"
+  ],
+  "68": [
+   "Kalem",
+   "Kalem"
+  ],
+  "69": [
+   "Hâkka",
+   "Gerçekleşen"
+  ],
+  "70": [
+   "Meâric",
+   "Yükselme Yolları"
+  ],
+  "71": [
+   "Nûh",
+   "Nûh"
+  ],
+  "72": [
+   "Cin",
+   "Cinler"
+  ],
+  "73": [
+   "Müzzemmil",
+   "Örtünen"
+  ],
+  "74": [
+   "Müddessir",
+   "Bürünen"
+  ],
+  "75": [
+   "Kıyâme",
+   "Kıyamet"
+  ],
+  "76": [
+   "İnsân",
+   "İnsan"
+  ],
+  "77": [
+   "Mürselât",
+   "Gönderilenler"
+  ],
+  "78": [
+   "Nebe’",
+   "Büyük Haber"
+  ],
+  "79": [
+   "Nâziât",
+   "Söküp Çıkaranlar"
+  ],
+  "80": [
+   "Abese",
+   "Yüzünü Ekşitti"
+  ],
+  "81": [
+   "Tekvîr",
+   "Dürülme"
+  ],
+  "82": [
+   "İnfitâr",
+   "Yarılma"
+  ],
+  "83": [
+   "Mutaffifîn",
+   "Eksik Ölçenler"
+  ],
+  "84": [
+   "İnşikâk",
+   "Yarılma"
+  ],
+  "85": [
+   "Burûc",
+   "Burçlar"
+  ],
+  "86": [
+   "Târık",
+   "Gece Gelen"
+  ],
+  "87": [
+   "A‘lâ",
+   "En Yüce"
+  ],
+  "88": [
+   "Gâşiye",
+   "Kuşatan"
+  ],
+  "89": [
+   "Fecr",
+   "Tan Yeri"
+  ],
+  "90": [
+   "Beled",
+   "Şehir"
+  ],
+  "91": [
+   "Şems",
+   "Güneş"
+  ],
+  "92": [
+   "Leyl",
+   "Gece"
+  ],
+  "93": [
+   "Duhâ",
+   "Kuşluk Vakti"
+  ],
+  "94": [
+   "İnşirâh",
+   "Açılma"
+  ],
+  "95": [
+   "Tîn",
+   "İncir"
+  ],
+  "96": [
+   "Alak",
+   "Alak (Kan pıhtısı)"
+  ],
+  "97": [
+   "Kadir",
+   "Kadir"
+  ],
+  "98": [
+   "Beyyine",
+   "Apaçık Delil"
+  ],
+  "99": [
+   "Zilzâl",
+   "Deprem"
+  ],
+  "100": [
+   "Âdiyât",
+   "Koşanlar"
+  ],
+  "101": [
+   "Kâria",
+   "Kapıyı Çalan"
+  ],
+  "102": [
+   "Tekâsür",
+   "Çoğaltma Yarışı"
+  ],
+  "103": [
+   "Asr",
+   "Zaman"
+  ],
+  "104": [
+   "Hümeze",
+   "Çekiştiren"
+  ],
+  "105": [
+   "Fîl",
+   "Fil"
+  ],
+  "106": [
+   "Kureyş",
+   "Kureyş"
+  ],
+  "107": [
+   "Mâûn",
+   "Yardımlaşma"
+  ],
+  "108": [
+   "Kevser",
+   "Bolluk"
+  ],
+  "109": [
+   "Kâfirûn",
+   "Kâfirler"
+  ],
+  "110": [
+   "Nasr",
+   "Yardım"
+  ],
+  "111": [
+   "Tebbet",
+   "Hurma lifi"
+  ],
+  "112": [
+   "İhlâs",
+   "Samimiyet"
+  ],
+  "113": [
+   "Felak",
+   "Şafak"
+  ],
+  "114": [
+   "Nâs",
+   "İnsanlar"
+  ]
+ }
+}

@@ -1,0 +1,1167 @@
+{
+ "groups": {
+  "app": {
+   "search": "수라 검색…",
+   "prev": "‹  이전",
+   "next": "다음  ›",
+   "surah": "수라",
+   "ayah": "절",
+   "settings": "설정",
+   "showTranslation": "번역 표시",
+   "showTranslit": "발음 표기 표시",
+   "arFontSize": "아랍어 글자 크기",
+   "trFontSize": "번역 글자 크기",
+   "translitSize": "발음 표기 크기",
+   "white": "흰색",
+   "appLang": "앱 언어",
+   "done": "완료",
+   "notes": "메모",
+   "noNotes": "아직 메모가 없습니다",
+   "offlineReady": "다운로드됨 · 오프라인 사용 가능",
+   "offlineDelete": "삭제",
+   "offlineError": "다운로드하지 못했습니다. 인터넷 연결을 확인하세요.",
+   "ayahOne": "절",
+   "ayahFew": "절",
+   "ayahMany": "절",
+   "pluralRule": "none",
+   "contactDev": "개발자에게 문의",
+   "contactMail": "이메일",
+   "contactTelegram": "텔레그램",
+   "jumuahLater": "나중에",
+   "jumuahRead": "읽기",
+   "emailCopied": "이메일을 복사했습니다",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "꾸란",
+   "hUnit": "시간",
+   "minUnit": "분",
+   "jumuahPopText": "알카흐프 장을 읽을 시간입니다",
+   "rateApp": "앱 평가하기",
+   "aiCardOpen": "열기",
+   "guestTitle": "계정에 로그인하세요",
+   "guestSub": "잃어버리지 않도록:",
+   "guestBm": "모든 기기에서 북마크",
+   "guestMp3": "즐겨찾는 낭송자와 장",
+   "guestProgress": "읽기 진행 상황",
+   "guestAi": "AI 도우미 구독 이용",
+   "jumuahPopTitle": "주마!",
+   "favAdded": "북마크에 추가됨",
+   "favRemoved": "북마크에서 삭제됨",
+   "dlDone": "다운로드 완료: {name}",
+   "dlStarted": "다운로드 시작: {n}",
+   "deletedN": "삭제됨: {n}"
+  },
+  "place": {
+   "Мекканская": "메카",
+   "Мединская": "메디나"
+  },
+  "reader": {
+   "note": "메모",
+   "copy": "복사",
+   "audio": "오디오",
+   "noteAdded": "메모를 추가했습니다",
+   "noteRemoved": "메모를 삭제했습니다",
+   "copied": "절을 복사했습니다",
+   "notReady": "이 수라는 준비 중입니다",
+   "ayahBg": "절 배경",
+   "bg_white": "흰색",
+   "bg_sepia": "세피아",
+   "bg_grey": "회색",
+   "bg_night": "밤",
+   "bg_black": "검정",
+   "allSurahs": "모든 수라",
+   "bookmarks": "북마크",
+   "empty": "아직 아무것도 없습니다",
+   "auto": "자동",
+   "close": "닫기",
+   "whole": "이어서",
+   "byPages": "페이지별",
+   "quranFull": "꾸란 전체",
+   "translationMode": "번역",
+   "mode": "모드",
+   "pages": "페이지",
+   "font": "글꼴",
+   "reciter": "낭송자",
+   "all": "전체",
+   "ready": "준비됨",
+   "continue": "이어서 읽기",
+   "startReading": "읽기 시작",
+   "bookmarksLow": "북마크",
+   "preparing": "준비 중",
+   "home": "홈",
+   "audioError": "오디오를 불러오지 못했습니다",
+   "aaDownloadQ": "이 낭송자의 모든 절 오디오를 다운로드할까요? 저장 공간을 많이 차지합니다.",
+   "aaDeleteQ": "이 낭송자의 다운로드한 절 오디오를 삭제할까요?",
+   "aaError": "오디오를 다운로드하지 못했습니다. 연결을 확인하세요.",
+   "aaOffline": "오프라인",
+   "copiedShort": "복사됨",
+   "hintAyah": "절 번호를 누르세요",
+   "hintAyahSub": "북마크, 복사, 오디오"
+  },
+  "ai_chat": {
+   "left": "오늘 남은 질문: {n}",
+   "hint": "질문하기",
+   "choose": "이 절에서 무엇을 설명할까요?",
+   "c_tafsir": "타프시르",
+   "c_tajwid": "타즈위드",
+   "q_tajwid": "이 절을 타즈위드 규칙에 따라 분석해 주세요. 어떤 규칙이 어느 단어에 나타나는지, 어떻게 올바르게 읽는지 알려 주세요.",
+   "q_explain": "신뢰할 수 있는 타프시르를 바탕으로 이 절의 의미를 설명하고, 근거로 삼은 출처를 밝혀 주세요.",
+   "c_explain": "절 설명",
+   "c_context": "맥락",
+   "c_surah": "이 수라에 대해",
+   "c_themes": "주요 주제",
+   "needPremium": "AI 도우미는 프리미엄에 포함됩니다",
+   "subscribe": "구독",
+   "copy": "복사",
+   "copied": "복사됨",
+   "error": "답변을 받지 못했습니다. 다시 시도하세요.",
+   "leftShort": "남음: {n}",
+   "history": "기록",
+   "backToChat": "채팅",
+   "newChat": "새 채팅",
+   "noChats": "아직 저장된 채팅이 없습니다",
+   "expand": "전체 화면",
+   "collapse": "접기",
+   "ayahWord": "절",
+   "aiNote": "AI는 틀릴 수 있습니다. 타프시르를 확인하고 학자에게 문의하세요."
+  },
+  "ai_history": {
+   "history": "기록",
+   "bills": "영수증",
+   "deleteAll": "모두 삭제",
+   "deleteAllText": "질문 기록을 모두 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
+   "emptyHistory": "아직 AI 질문이 없습니다",
+   "emptyBills": "아직 결제 내역이 없습니다",
+   "paid": "결제됨",
+   "managePlay": "Google Play에서 관리"
+  },
+  "mp3": {
+   "reciters": "낭송자",
+   "all": "전체",
+   "listen": "수라 듣기",
+   "pickSurah": "아래에서 수라를 선택하세요",
+   "notAvailable": "이 낭송자에게는 없습니다",
+   "loading": "낭송자 불러오는 중…",
+   "playError": "오디오를 재생하지 못했습니다",
+   "retry": "다시 시도",
+   "searchReciter": "낭송자 검색",
+   "shuffle": "셔플",
+   "repeat": "수라 반복",
+   "download": "다운로드",
+   "downloadError": "수라를 다운로드하지 못했습니다",
+   "deleteDownload": "다운로드한 수라를 이 휴대전화에서 삭제할까요?",
+   "delete": "삭제",
+   "cancel": "취소",
+   "surahsShort": "수라",
+   "reciter": "낭송자",
+   "surahs": "수라",
+   "downloadAllQ": "이 낭송자의 모든 수라를 다운로드할까요? 저장 공간을 많이 차지합니다.",
+   "deleteAllQ": "이 낭송자의 다운로드한 수라를 삭제할까요?",
+   "size": "크기",
+   "allSurahsN": "모든 수라",
+   "left": "남은 다운로드",
+   "sizeUnknown": "크기를 확인하지 못했습니다",
+   "noNet": "인터넷에 연결되어 있지 않습니다",
+   "noNetHint": "오프라인에서는 다운로드한 수라만 사용할 수 있습니다",
+   "more": "더 보기"
+  },
+  "premium": {
+   "title": "AI 도우미가 포함된 프리미엄",
+   "perDay": "하루 질문 수",
+   "period": "기간",
+   "p_day": "1일",
+   "p_week": "1주",
+   "p_2weeks": "2주",
+   "p_month": "1개월",
+   "p_6months": "6개월",
+   "p_year": "1년",
+   "per_week": "주당",
+   "per_month": "월",
+   "per_6months": "6개월당",
+   "per_year": "연",
+   "total": "총 질문 {n}개 · 질문 100개당 {p}",
+   "buy": "{p}에 이용하기",
+   "renew": "자동으로 갱신됩니다. Google Play에서 언제든지 해지할 수 있습니다.",
+   "pending": "결제를 처리하고 있습니다. 프리미엄이 자동으로 켜집니다.",
+   "notDone": "구매가 완료되지 않았습니다",
+   "forAccount": "프리미엄이 다음 계정에 연결됩니다:",
+   "transferTitle": "구독이 다른 계정에 있습니다",
+   "transferText": "이 구독은 결제되었지만 앱의 다른 계정에 연결되어 있습니다. 프리미엄을 현재 계정으로 옮길까요? 다른 계정에서는 AI 도우미가 꺼집니다.",
+   "transferYes": "옮기기",
+   "transferNo": "취소",
+   "linkHere": "이 계정에 연결",
+   "subscribed": "구독 중",
+   "alreadyOwned": "이미 이 요금제를 사용 중입니다"
+  },
+  "profile": {
+   "signIn": "로그인",
+   "profile": "프로필",
+   "guestTitle": "로그인하지 않았습니다",
+   "aiTitle": "AI 도우미",
+   "aiSub": "절과 단어에 대한 설명과 답변",
+   "cancelSub": "구독 해지",
+   "deleteProfile": "프로필 삭제",
+   "deleteQ": "프로필을 삭제할까요?",
+   "cancelSubQ": "구독을 해지할까요?",
+   "keepSub": "유지",
+   "toCancel": "예, 해지합니다",
+   "cancel": "뒤로",
+   "delete": "삭제",
+   "signOut": "로그아웃",
+   "subBlockTitle": "먼저 구독을 해지하세요",
+   "subBlockText": "자동으로 갱신되는 프리미엄 구독이 있습니다. 계정을 삭제해도 구독은 해지되지 않으며 Google Play에서 계속 요금이 청구됩니다. Google Play에서 구독을 해지한 뒤 계정을 삭제할 수 있습니다.",
+   "delWillTitle": "영구적으로 삭제되는 항목:",
+   "delBookmarks": "북마크",
+   "delProgress": "읽기 진행 상황",
+   "delAiHistory": "AI 기록",
+   "delSubNote": "Google Play 구독은 이것으로 해지되지 않습니다.",
+   "subNextTitle": "다음에 일어나는 일:",
+   "subOpensPlay": "Google Play가 열립니다",
+   "subWorksUntil": "프리미엄은 기간이 끝날 때까지 작동합니다",
+   "subNoCharges": "새로운 청구는 없습니다"
+  },
+  "onboarding": {
+   "lang": "언어",
+   "terms": "계속하면 이용약관과 개인정보처리방침에 동의하게 됩니다",
+   "soon": "Google 로그인은 곧 제공됩니다",
+   "netError": "인터넷 없음. 언어를 다운로드하지 못했습니다. 연결한 뒤 다시 시도하세요",
+   "retry": "다시 시도",
+   "loading": "언어 불러오는 중…",
+   "failed": "로그인하지 못했습니다. 다시 시도하세요",
+   "offTitle": "오프라인에서 읽을 수 있도록 모두 다운로드할까요?",
+   "offText": "선택한 언어의 텍스트가 휴대폰에 저장됩니다. 나중에 설정의 언어 선택에서도 할 수 있습니다.",
+   "offNow": "다운로드 중…"
+  },
+  "legal": {
+   "terms": "이용약관",
+   "privacy": "개인정보",
+   "offline": "불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요."
+  },
+  "recite": {
+   "mode_voice": "암송",
+   "voiceTap": "누르고 낭송하세요",
+   "voiceListening": "듣는 중",
+   "voiceLoading": "모델 불러오는 중…",
+   "voiceNoStt": "음성 인식을 사용할 수 없습니다. 아래에서 모델을 다운로드하세요.",
+   "voiceNoArabic": "아랍어 음성 입력이 설치되어 있지 않습니다. 아래에서 모델을 다운로드하세요.",
+   "voiceMic": "마이크 권한이 없습니다. 휴대전화 설정에서 허용하세요.",
+   "voiceLoad": "인식을 시작하지 못했습니다. 다시 시도하세요.",
+   "voiceUseSystem": "시스템 인식 사용",
+   "voiceErr": "실수",
+   "voiceDone": "완료",
+   "tileErr": "실수",
+   "tileTime": "시간",
+   "tileHints": "힌트",
+   "repeat": "복습",
+   "asrLog": "인식 기록",
+   "asrCopy": "복사",
+   "modelTitle": "정확한 낭송 인식",
+   "modelSub": "꾸란 모델, 60 MB. 오프라인에서 작동합니다",
+   "modelDownload": "다운로드",
+   "modelCancel": "취소",
+   "modelDelete": "삭제",
+   "modelReady": "모델이 설치되었습니다",
+   "modelError": "다운로드하지 못했습니다. 연결을 확인하세요",
+   "surahOf": "수라 {n} / {t}",
+   "pageOf": "페이지 {p} / {n}",
+   "voiceNoNet": "인터넷 없음. 설정에서 꾸란 모델을 다운로드하세요. 오프라인에서 작동합니다.",
+   "reciteClose": "닫기",
+   "hint_read": "소리 내어 낭송하세요",
+   "hint_readSub": "본문이 숨겨져 있습니다. 낭송하면 단어가 나타납니다.",
+   "hint_hint": "절 번호를 누르세요",
+   "hint_hintSub": "힌트: 다음 단어가 잠깐 표시됩니다.",
+   "hint_err": "실수: 그 절을 다시",
+   "hint_errSub": "절이 다시 숨겨집니다. 처음부터 낭송하세요.",
+   "hint_start": "시작"
+  },
+  "rate": {
+   "title": "Qurb 앱을 평가해 주세요",
+   "cancel": "취소"
+  },
+  "deen": {
+   "addError": "이 파일은 사용할 수 없습니다. 30MB 이하 MP3, M4A, WAV를 선택하세요",
+   "appNews": "앱 소식",
+   "azanLow": "아잔",
+   "azanVoice": "아잔 음성",
+   "azkarAfter": "예배 후 아즈카르",
+   "azkarBig": "전체 화면",
+   "azkarClose": "닫기",
+   "azkarOfDay": "오늘의 지크르",
+   "azkarSmall": "접기",
+   "azkarVoice": "아즈카르 음성",
+   "before": "미리 알림",
+   "categories": "분류",
+   "chooseCityHint": "시간표를 보려면 도시를 선택하세요",
+   "city": "도시",
+   "cityAuto": "자동 감지",
+   "cityAutoSub": "휴대폰 위치 기준",
+   "cityFind": "자동 감지",
+   "cityLocating": "감지 중…",
+   "cityNone": "도시가 선택되지 않음",
+   "clear": "지우기",
+   "copied": "복사됨",
+   "date": "날짜",
+   "dayFew": "일",
+   "dayMany": "일",
+   "dayOne": "일",
+   "day_memo": "기념",
+   "day_must": "의무",
+   "day_want": "권장",
+   "days": "중요한 날",
+   "daysHint": "날짜는 계산된 것입니다. 발표되는 날은 하루 이틀 다를 수 있습니다",
+   "days_fast": "금식",
+   "days_holiday": "명절",
+   "days_special": "특별한 날",
+   "done": "읽음",
+   "duaOfDay": "오늘의 두아",
+   "duaVoice": "두아 음성",
+   "favs": "북마크",
+   "find_all": "전체",
+   "find_azkar": "아즈카르",
+   "find_dua": "두아",
+   "find_name": "알라의 99가지 이름",
+   "find_surah": "수라",
+   "fixMin": "조정(분)",
+   "fixReset": "처음부터",
+   "fullMeaning": "전체 의미",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "번역 숨기기",
+   "high": "고위도 규칙",
+   "high_auto": "자동",
+   "high_auto_s": "",
+   "high_middle": "한밤중",
+   "high_middle_s": "",
+   "high_seventh": "밤의 7분의 1",
+   "high_seventh_s": "",
+   "hijri": "무하람|사파르|라비 1|라비 2|주마다 1|주마다 2|라자브|샤반|라마단|샤왈|둘카다|둘히자",
+   "holyDo": "할 일",
+   "holyText": "이날 할 일을 확인하세요. 나중에 소식에서 볼 수 있습니다",
+   "holyToday": "오늘",
+   "hourShort": "시간",
+   "iqMin": "아잔 후 이까마(분)",
+   "iqVoice": "이까마 음성",
+   "iqamahLow": "이까마",
+   "iqamahName": "이까마",
+   "jumaIn": "주마:",
+   "jumaToday": "주마: 오늘",
+   "jumaTomorrow": "주마: 내일",
+   "kind_azkar": "아즈카르",
+   "kind_dua": "두아",
+   "kind_name": "알라의 99가지 이름",
+   "kind_surah": "수라",
+   "listen": "듣기",
+   "madhab": "학파 (아스르 시간)",
+   "madhabHanafi": "하나피",
+   "madhabOther": "기타",
+   "md": "{m} {d}일",
+   "method": "계산 방법",
+   "minShort": "분",
+   "minus": "−",
+   "modeOff": "끔",
+   "modeSound": "소리",
+   "modeVibrate": "진동",
+   "months": "1월|2월|3월|4월|5월|6월|7월|8월|9월|10월|11월|12월",
+   "monthsOf": "1월|2월|3월|4월|5월|6월|7월|8월|9월|10월|11월|12월",
+   "monthsShort": "1월|2월|3월|4월|5월|6월|7월|8월|9월|10월|11월|12월",
+   "n_azkar": "아즈카르",
+   "n_azkar_s": "화면 가운데에 목록 표시",
+   "n_dua": "아잔 후 두아",
+   "n_dua_s": "아잔 5초 후",
+   "n_wake": "파즈르에 깨우기",
+   "n_wake_s": "알람처럼 무음 모드에서도 울립니다",
+   "nameOfDay": "오늘의 이름",
+   "names": "알라의 99가지 이름",
+   "navNames": "99 이름",
+   "needCity": "도시가 없어 아잔이 울리지 않습니다. 눌러서 감지하세요",
+   "news": "소식",
+   "noCity": "이 도시는 아직 없습니다. 가까운 대도시를 선택하세요",
+   "noFavAzkar": "아직 아무것도 없습니다",
+   "noFavs": "아직 아무것도 없습니다",
+   "noSignIn": "Google 로그인은 아직 사용할 수 없습니다",
+   "nothing": "결과 없음",
+   "now": "지금",
+   "ntfAzkarBody": "눌러서 목록 열기",
+   "ntfDuaBody": "아잔 후 두아를 읽으세요",
+   "ntfDuaTitle": "아잔 후 두아",
+   "ntfIqBody": "예배에 설 시간입니다",
+   "ntfPrayBody": "예배 시간입니다",
+   "ntfWakeBody": "파즈르 시간입니다. 예배가 잠보다 낫습니다",
+   "off": "끔",
+   "pdfError": "PDF를 만들 수 없습니다",
+   "pdf_print": "인쇄",
+   "pdf_save": "다운로드",
+   "pdf_share": "공유",
+   "permExact": "아잔이 제때 울리도록 정확한 알람을 허용하세요",
+   "permNotify": "알림이 차단되었습니다. 눌러서 허용하세요",
+   "placeTitle": "위치",
+   "place_denied": "위치 권한이 없습니다. 휴대폰 설정에서 허용하세요",
+   "place_none": "위치를 찾지 못했습니다. 나중에 시도하세요",
+   "place_off": "위치가 꺼져 있습니다. 켜고 다시 시도하세요",
+   "play": "듣기",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "예배 시간",
+   "prayTimesMenu": "예배 시간",
+   "prayers": "파즈르,주흐르,아스르,마그립,이샤",
+   "qibla": "키블라 나침반",
+   "refresh": "새로고침",
+   "remTitle": "알림",
+   "reset": "처음부터",
+   "savedAzkar": "북마크",
+   "savedDua": "북마크",
+   "savedPdf": "PDF를 다운로드에 저장했습니다",
+   "scheduleView": "시간표 모양",
+   "search": "검색",
+   "searchCity": "도시 검색",
+   "searchDua": "검색",
+   "searchHint": "검색",
+   "searchName": "이름 검색",
+   "set_pray": "예배",
+   "set_sound": "소리",
+   "set_view": "보기",
+   "showTr": "번역 보기",
+   "soundOwn": "내 파일",
+   "startApp": "시작하기",
+   "stop": "정지",
+   "sunrise": "일출",
+   "surahOfDay": "오늘의 수라",
+   "tab_month": "1개월",
+   "tab_week": "1주",
+   "tab_year": "1년",
+   "thisWeek": "이번 주",
+   "timeFormat": "시간 형식",
+   "today": "오늘",
+   "trLoading": "번역 불러오는 중…",
+   "trOffline": "인터넷 없음: 번역을 불러오지 못했습니다",
+   "trRetry": "번역을 불러오지 못했습니다. 눌러서 다시 시도",
+   "tzHint": "",
+   "untilIqamah": "이까마:",
+   "untilNext": "예배 시간",
+   "vAdd": "내 파일 추가",
+   "vBuiltIn": "앱에 포함",
+   "vDownload": "다운로드",
+   "vError": "다운로드하지 못했습니다. 연결을 확인하세요",
+   "vNet": "다운로드 안 됨",
+   "vRemove": "삭제",
+   "vSaved": "다운로드됨",
+   "viewCards": "카드",
+   "viewList": "목록",
+   "volAzan": "아잔",
+   "volDua": "두아",
+   "volHint": "100%는 휴대폰 알림 음량입니다",
+   "volRem": "알림",
+   "volTitle": "음량",
+   "weekdays": "월|화|수|목|금|토|일",
+   "whatToDo": "할 일",
+   "wall": "배경화면",
+   "wall_none": "없음",
+   "wall_lights": "불빛",
+   "wall_clouds": "구름",
+   "wall_stars": "별",
+   "wall_rain": "비",
+   "wall_snow": "눈",
+   "wall_net": "네트워크",
+   "wall_auto": "자동 변경",
+   "wall_auto_s": "앱을 열 때마다 다음 배경으로 바뀝니다",
+   "n_screen": "아잔 표시 방식",
+   "n_screen_s": "휴대폰이 잠겨 있을 때 열립니다. 음량은 측면 버튼으로 조절",
+   "permFull": "잠긴 휴대폰에 아잔 화면을 표시하려면 전체 화면 알림을 허용하세요. 여기를 누르세요",
+   "azanOff": "끄기",
+   "n_show_n": "알림",
+   "n_show_a": "알람처럼",
+   "m_mwl": "세계무슬림연맹",
+   "m_karachi": "카라치",
+   "m_egypt": "이집트",
+   "m_makkah": "움무 알쿠라, 메카",
+   "m_isna": "북아메리카 (ISNA)",
+   "m_russia": "러시아 (16° / 15°)"
+  },
+  "holy": {
+   "fitr": "이드 알피트르",
+   "fitr.todo": "이드 예배 전에 자카트 알피트르를 내세요.\n구슬을 하고 가장 좋은 깨끗한 옷을 입으세요.\n예배 전에 대추야자를 홀수 개 또는 단것을 드세요.\n이드 예배에 가는 길에 타크비르를 하세요.\n가족을 축하하고, 친척을 방문하고, 다툰 사람과 화해하세요.\n이 날은 단식할 수 없습니다.",
+   "adha": "이드 알아드하",
+   "adha.todo": "구슬을 하고 가장 좋은 깨끗한 옷을 입으세요.\n이드 예배 전에는 먹지 않는 것이 좋습니다.\n이드 예배에 가며 소리 내어 타크비르를 하세요.\n예배 후 가능하면 꾸르반을 바치세요.\n고기를 나누세요: 자신, 친척, 도움이 필요한 사람에게.\n이 날은 단식할 수 없습니다.",
+   "tashriq": "타슈리크의 날",
+   "tashriq.todo": "먹고 마시며 알라를 기억하는 날 — 단식은 허용되지 않습니다.\n의무 예배 후마다 타크비르 타슈리크를 하세요.\n꾸르반은 이드 셋째 날 해 질 때까지 바칠 수 있습니다.",
+   "lastten": "라마단 마지막 10일 밤",
+   "lastten.todo": "권능의 밤을 찾으세요. 특히 홀수 날 밤에.\n밤 예배에 서고 꾸란을 읽으세요.\n두아를 읽으세요: «알라훔마 인나카 아푸운 투힙불 아프와 파푸 안니».\n가능하면 모스크에서 이티카프를 하세요.\n사다카를 더 많이 하세요.",
+   "dhulhijja": "둘히자 첫 10일",
+   "dhulhijja.todo": "한 해의 가장 좋은 날: 선행, 디크르, 사다카를 더 많이.\n이 날들에 단식하세요. 특히 아라파의 날에.\n타크비르, 타흘릴, 타흐미드를 자주 하세요.\n꾸르반을 바칠 사람은 꾸르반 전까지 머리카락과 손톱을 자르지 않습니다.",
+   "shaban": "샤반월의 시작",
+   "shaban.todo": "예언자ﷺ는 샤반 달에 다른 달보다 더 많이 단식하셨습니다.\n라마단에 놓친 단식을 보충하세요.\n라마단을 준비하세요: 꾸란을 더 읽고 두아를 하세요.",
+   "ramadan": "라마단의 시작",
+   "ramadan.todo": "매일 새벽부터 해 질 때까지 단식하세요.\n밤에 단식을 결심(니야)하고 새벽 전에 수후르를 드세요.\n해가 지면 바로 단식을 푸세요. 대추야자나 물이 좋습니다.\n타라위흐 예배를 드리고 꾸란을 읽으세요.\n말과 행동을 삼가고, 사다카를 더 많이 하세요.",
+   "white": "흰 날",
+   "white.todo": "음력 13, 14, 15일의 권장 단식.\n매달 3일 단식은 일 년 내내 단식한 것과 같습니다.",
+   "shawwal": "샤왈 6일 단식",
+   "shawwal.todo": "이드 후 샤우왈 달에 6일 단식하세요.\n연속으로 또는 나누어서, 샤우왈 말까지.\n라마단과 샤우왈 6일은 일 년 내내 단식한 것과 같습니다.",
+   "arafah": "아라파의 날",
+   "arafah.todo": "하지 중이 아닌 사람은 단식하세요: 지난해와 다음 해의 죄가 속죄됩니다.\n두아를 더 많이 하세요 — 가장 좋은 두아는 아라파의 날의 두아입니다.\n파즈르 예배부터 타크비르 타슈리크를 시작하세요.",
+   "ashura": "아슈라의 날",
+   "ashura.todo": "이 날 단식하세요: 지난해의 죄가 속죄됩니다.\n무하람 9일 또는 11일 단식도 함께 하는 것이 권장됩니다.\n가족에게 더 너그러워지세요.",
+   "monday": "월요일 단식",
+   "monday.todo": "단식을 지키세요\n꾸란을 읽으세요\n지크르를 하세요\n가능할 때 두아와 사다카를 잊지 마세요",
+   "thursday": "목요일 단식",
+   "thursday.todo": "단식을 지키세요\n꾸란을 읽으세요\n지크르를 하세요\n가능할 때 두아와 사다카를 잊지 마세요"
+  },
+  "allah": {
+   "n1": "가장 자애로우신 분",
+   "x1": "그 자비가 만물을 아우르시는 분",
+   "n2": "가장 자비로우신 분",
+   "x2": "뜻하시는 자에게 자비를 베푸시는 분",
+   "n3": "왕",
+   "x3": "만물의 소유자이자 주권자",
+   "n4": "지극히 거룩하신 분",
+   "x4": "모든 결함에서 자유로우신 분",
+   "n5": "평화, 평화를 주시는 분",
+   "x5": "모든 결점에서 자유로우신 분",
+   "n6": "믿음과 안정을 주시는 분",
+   "x6": "당신의 진리와 신앙인들의 진실을 확증하시는 분",
+   "n7": "수호자",
+   "x7": "피조물이 행하는 모든 것을 아시고 그들을 지켜보시는 분",
+   "n8": "전능하신 분(무적)",
+   "x8": "아무도 이길 수 없는 강하고 승리하시는 분",
+   "n9": "강제하시는 분",
+   "x9": "그분의 뜻이 아니고서는 그분의 영역에서 아무 일도 일어나지 않는 분",
+   "n10": "지고하신 분",
+   "x10": "피조물의 어떤 속성도 훨씬 초월하시는 분",
+   "n11": "창조주",
+   "x11": "만물을 알맞게 지으시고 우주를 무(無)에서 존재케 하시는 분",
+   "n12": "살아 있는 것과 없는 모든 것의 창시자",
+   "x12": "알칼리끄와 같은 뜻으로, 존재하는 모든 것에 영향을 미치시는 분",
+   "n13": "형상을 빚으시는 분",
+   "x13": "만물에 형태와 모양을 주시고 다양한 모습으로 창조하시는 분",
+   "n14": "언제나 용서하시는 분",
+   "x14": "종들의 죄를 가려 주시는 분",
+   "n15": "제압하시는 분",
+   "x15": "모든 피조물을 굴복시키신 분",
+   "n16": "베푸시는 분",
+   "x16": "대가 없이 많은 선물을 후하게 주시는 분",
+   "n17": "양식을 주시는 분",
+   "x17": "모든 생명과 종들이 쓰는 모든 것에 양식을 내리시는 분",
+   "n18": "여시는 분",
+   "x18": "열어 밝히시며 종들 사이를 판결하시는 심판자",
+   "n19": "모든 것을 아시는 분",
+   "x19": "만물을 가장 완전하게 아시는 분",
+   "n20": "거두시는 분",
+   "x20": "그 지혜로 종들의 양식을 줄이시는 분",
+   "n21": "넓히시는 분",
+   "x21": "그 너그러움으로 종들의 양식을 늘리시는 분",
+   "n22": "낮추시는 분",
+   "x22": "뜻하시는 자를 벌로 낮추시는 분",
+   "n23": "높이시는 분",
+   "x23": "그 자비로 뜻하시는 자를 높이시는 분",
+   "n24": "영예를 주시는 분",
+   "x24": "현세와 내세에서 뜻하시는 자에게 권세를 주시는 분",
+   "n25": "비천하게 하시는 분",
+   "x25": "뜻하시는 자의 힘을 빼앗으시는 분",
+   "n26": "모든 것을 들으시는 분",
+   "x26": "모든 것을 들으시는 분",
+   "n27": "모든 것을 보시는 분",
+   "x27": "모든 것을 보시는 분",
+   "n28": "심판자",
+   "x28": "법을 정하시는 분으로, 누구도 그 판결을 돌이키거나 뒤집을 수 없다",
+   "n29": "공정하신 분",
+   "x29": "결코 누구에게도 불의를 행하지 않으시는 분",
+   "n30": "섬세하고 자상하신 분",
+   "x30": "종들에게 부드러우시며 가장 미세한 일까지 아시는 분",
+   "n31": "모든 것을 통찰하시는 분",
+   "x31": "만물의 실상을 가장 미세한 부분까지 아시는 분",
+   "n32": "너그러이 참으시는 분",
+   "x32": "마땅히 벌받을 자의 벌을 미루셨다가 용서하시는 분",
+   "n33": "위대하신 분",
+   "x33": "그 완전함이 수도 한도 없으신 분",
+   "n34": "한없이 용서하시는 분",
+   "x34": "종들의 죄를 가리고 용서하시는 분",
+   "n35": "감사히 갚으시는 분",
+   "x35": "작은 선행조차 후하게 보상하시는 분",
+   "n36": "지고하신 분",
+   "x36": "모든 면에서 높으시어 인간의 지성으로 헤아릴 수 없이 완전하신 분",
+   "n37": "가장 크신 분",
+   "x37": "그 앞에서는 모든 것이 하찮으며, 그 완전함을 지성이 헤아릴 수 없는 분",
+   "n38": "지키시는 분",
+   "x38": "만물을 보호하시는 분",
+   "n39": "먹이시는 분",
+   "x39": "모든 피조물에게 존재에 필요한 모든 것을 공급하고 부양하시는 분",
+   "n40": "헤아리시는 분",
+   "x40": "모든 것을 계산에 넣으시는 충족하신 분",
+   "n41": "존엄하신 분",
+   "x41": "위대하시며 위엄을 지니신 분",
+   "n42": "가장 관대하신 분",
+   "x42": "청하지 않아도 주시는 분",
+   "n43": "지켜보시는 분",
+   "x43": "그 무엇도 숨길 수 없는 분",
+   "n44": "응답하시는 분",
+   "x44": "간구하는 자의 기도에 응답하시는 분",
+   "n45": "모든 것을 포괄하시는 분",
+   "x45": "그 지식과 자비가 만물을 감싸시는 분",
+   "n46": "지혜로우신 분",
+   "x46": "그 모든 행위가 그 지식과 뜻에 따라 완벽하신 분",
+   "n47": "사랑하시는 분",
+   "x47": "믿는 종들을 사랑하시고, 그들도 그분을 사랑하는 분",
+   "n48": "영광스러우신 분",
+   "x48": "드높은 영예를 지니신 분",
+   "n49": "부활시키시는 분",
+   "x49": "심판과 응보를 위해 죽은 자를 일으키시는 분",
+   "n50": "증인이 되시는 분",
+   "x50": "모든 것을 목격하시는 분",
+   "n51": "진리",
+   "x51": "영원히 존재하시는, 참으로 실재하시는 분",
+   "n52": "의탁받으시는 수호자",
+   "x52": "맡겨진 것의 결말을 정하시는 충족하신 분",
+   "n53": "강하신 분",
+   "x53": "전능하시고 만능하신 분",
+   "n54": "굳건하신 분",
+   "x54": "흔들림 없으시며 그 힘이 크고 끝없는 분",
+   "n55": "보호하는 벗",
+   "x55": "모든 존재가 그 다스림과 주관 아래 있는 분",
+   "n56": "찬미받으시는 분",
+   "x56": "모든 찬미를 받으실 만한 분",
+   "n57": "낱낱이 헤아리시는 분",
+   "x57": "모든 것을 세고 아우르신 분",
+   "n58": "창시하시는 분",
+   "x58": "모든 창조를 처음 시작하신 분",
+   "n59": "되돌리시는 분",
+   "x59": "피조물을 되돌리시는 분: 모두를 죽게 하셨다가 다시 살리시는 분",
+   "n60": "생명을 주시는 분",
+   "x60": "생명을 불어넣으시는 분",
+   "n61": "죽음을 주시는 분",
+   "x61": "산 자를 죽게 하시고 강한 자의 힘을 거두시는 분",
+   "n62": "영원히 살아 계시는 분",
+   "x62": "존재하고 살아 계시기를 그친 적 없으신 분",
+   "n63": "스스로 존재하시는 분",
+   "x63": "아무도 필요치 않으시나 만물이 그분께 의지하는 분",
+   "n64": "부족함이 없으신 분",
+   "x64": "뜻하시는 무엇이든 지니시고 아무것도 필요치 않으신 분",
+   "n65": "고귀하신 분",
+   "x65": "알마지드와 같은 뜻",
+   "n66": "하나이신 분",
+   "x66": "어떤 동반자도 없으신 분",
+   "n67": "유일하신 분",
+   "x67": "견줄 데 없고 대등한 자가 없으신 분",
+   "n68": "자족하신 분",
+   "x68": "아무것도 필요치 않으시나 만물이 그분을 필요로 하는 분",
+   "n69": "권능을 지니신 분",
+   "x69": "강하시며 만물을 아우르는 능력을 지니신 분",
+   "n70": "전능하신 분",
+   "x70": "끝없는 능력으로 모든 것을 가장 좋은 방식으로 이루시는 분",
+   "n71": "앞세우시는 분",
+   "x71": "피조물을 나아가게 하고 앞세우시는 분",
+   "n72": "뒤로 물리시는 분",
+   "x72": "피조물을 뒤로 물러나게 하시는 분",
+   "n73": "처음이신 분",
+   "x73": "그 이전에는 아무것도 존재하지 않은 분",
+   "n74": "마지막이신 분",
+   "x74": "그 이후에는 아무것도 남지 않을 분",
+   "n75": "드러나신 분",
+   "x75": "모든 것 위에 계시는 분",
+   "n76": "숨어 계시는 분",
+   "x76": "가장 깊이 계시어 그 형상을 헤아릴 수 없는, 보이지 않는 것을 아시는 분",
+   "n77": "다스리시는 분",
+   "x77": "만물의 주인으로서 그것들을 주관하시는 분",
+   "n78": "지극히 높으신 분",
+   "x78": "피조물의 어떤 속성도 훨씬 초월하시는 분",
+   "n79": "선의 근원",
+   "x79": "모든 피조물에게 선을 베푸시는 분",
+   "n80": "회개를 받으시는 분",
+   "x80": "뜻하시는 자를 용서하시고 종들의 회개를 받으시는 분",
+   "n81": "응징하시는 분",
+   "x81": "죄인에게서 응보를 거두시는 분",
+   "n82": "용서하시는 분",
+   "x82": "죄를 사하여 주시는 분",
+   "n83": "자애로우신 분",
+   "x83": "자비로우시며, 아르라힘과 같은 뜻",
+   "n84": "왕권의 소유자",
+   "x84": "모든 주권을 소유하시는 분",
+   "n85": "위엄과 관대함의 주인",
+   "x85": "찬양과 영예를 받으실 만한 분",
+   "n86": "공평하신 분",
+   "x86": "그 모든 판결과 행위가 공정하신 분",
+   "n87": "모으시는 분",
+   "x87": "심판의 날에 모든 피조물을 모으실 분",
+   "n88": "자족하신 분",
+   "x88": "아무것도 필요치 않으신 분",
+   "n89": "풍족케 하시는 분",
+   "x89": "부를 내리시고 피조물의 필요를 채우시는 분",
+   "n90": "막으시는 분",
+   "x90": "신앙인을 도우시고 보호하시는 분",
+   "n91": "해를 내리실 수 있는 분",
+   "x91": "뜻하시는 자에게 해를 보내실 수 있는 분",
+   "n92": "이로움을 주시는 분",
+   "x92": "뜻하시는 자에게 이익을 가져다주시는 분",
+   "n93": "빛",
+   "x93": "길을 밝히고 인도하시는, 하늘과 땅의 빛",
+   "n94": "인도하시는 분",
+   "x94": "그 인도로 신앙인들이 진리를 찾는 분",
+   "n95": "창시하시는 분",
+   "x95": "전례 없이 만물을 아름다운 모습으로 창조하시는 분",
+   "n96": "영원하신 분",
+   "x96": "모든 피조물이 스러진 뒤에도 남으시는 분",
+   "n97": "상속하시는 분",
+   "x97": "그 소유자들이 스러질 때 모든 것이 되돌아가는 분",
+   "n98": "바른길로 인도하시는 분",
+   "x98": "종들을 지혜로이 최선의 결말로 이끄시는 분",
+   "n99": "지극히 인내하시는 분",
+   "x99": "죄인을 벌하심에 서두르지 않으시는 분"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

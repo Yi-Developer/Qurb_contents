@@ -1,0 +1,9 @@
+{
+ "azan": [
+  {"id": "sudais", "ru": "Абдуррахман ас-Судайс", "en": "Abdul Rahman Al-Sudais", "file": "sudais.mp3"},
+  {"id": "shureim", "ru": "Сауд аш-Шурейм", "en": "Saud Al-Shuraim", "file": "shureim.mp3"},
+  {"id": "abdul_basit", "ru": "Абдул-Басит", "en": "Abdul Basit", "file": "abdul_basit.mp3"},
+  {"id": "qassas", "ru": "Мухаммад Марван Кассас", "en": "Muhammad Marwan Qassas", "file": "qassas.mp3"}
+ ],
+ "iqamah": []
+}

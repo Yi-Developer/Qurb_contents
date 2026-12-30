@@ -1,0 +1,1164 @@
+{
+ "groups": {
+  "app": {
+   "search": "Surə axtar…",
+   "prev": "‹  Əvvəlki",
+   "next": "Növbəti  ›",
+   "surah": "SURƏ",
+   "ayah": "Ayə",
+   "settings": "Ayarlar",
+   "showTranslation": "Tərcüməni göstər",
+   "showTranslit": "Transkripsiyanı göstər",
+   "arFontSize": "Ərəb şriftinin ölçüsü",
+   "trFontSize": "Tərcümə şriftinin ölçüsü",
+   "translitSize": "Transkripsiyanın ölçüsü",
+   "white": "Ağ",
+   "appLang": "Tətbiqin dili",
+   "done": "Hazırdır",
+   "notes": "Qeydlər",
+   "noNotes": "Hələ qeyd yoxdur",
+   "offlineReady": "Endirilib · internetsiz əlçatandır",
+   "offlineDelete": "Sil",
+   "offlineError": "Endirmək alınmadı. İnternet bağlantınızı yoxlayın.",
+   "ayahOne": "ayə",
+   "ayahFew": "ayə",
+   "ayahMany": "ayə",
+   "pluralRule": "none",
+   "contactDev": "Tərtibatçı ilə əlaqə",
+   "contactMail": "E-poçt",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Sonra",
+   "jumuahRead": "Oxu",
+   "emailCopied": "E-poçt ünvanı kopyalandı",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Quran",
+   "hUnit": "saat",
+   "minUnit": "dəq",
+   "jumuahPopText": "Kəhf surəsini oxumaq vaxtıdır",
+   "rateApp": "Tətbiqi qiymətləndirin",
+   "aiCardOpen": "Aç",
+   "guestTitle": "Hesabınıza daxil olun",
+   "guestSub": "İtirməmək üçün:",
+   "guestBm": "Bütün cihazlarda əlfəcinlər",
+   "guestMp3": "Sevimli qarilər və surələr",
+   "guestProgress": "Oxuma irəliləyişi",
+   "guestAi": "Sİ köməkçisinə abunə imkanı",
+   "jumuahPopTitle": "Cümə!",
+   "favAdded": "Əlfəcinlərə əlavə edildi",
+   "favRemoved": "Əlfəcinlərdən silindi",
+   "dlDone": "Endirildi: {name}",
+   "dlStarted": "Endirmə başladı: {n}",
+   "deletedN": "Silindi: {n}"
+  },
+  "place": {
+   "Мекканская": "Məkkə",
+   "Мединская": "Mədinə"
+  },
+  "reader": {
+   "note": "Qeyd",
+   "copy": "Kopyala",
+   "audio": "Audio",
+   "noteAdded": "Qeyd əlavə olundu",
+   "noteRemoved": "Qeyd silindi",
+   "copied": "Ayə kopyalandı",
+   "notReady": "Bu surə hazırlanır",
+   "ayahBg": "Ayənin fonu",
+   "bg_white": "Ağ",
+   "bg_sepia": "Sepiya",
+   "bg_grey": "Boz",
+   "bg_night": "Gecə",
+   "bg_black": "Qara",
+   "allSurahs": "Bütün surələr",
+   "bookmarks": "Əlfəcinlər",
+   "empty": "Burada hələ heç nə yoxdur",
+   "auto": "Avto",
+   "close": "Bağla",
+   "whole": "Bütöv",
+   "byPages": "Səhifələrlə",
+   "quranFull": "Quran tam",
+   "translationMode": "Tərcümə",
+   "mode": "Rejim",
+   "pages": "Səhifələr",
+   "font": "Şrift",
+   "reciter": "Qari",
+   "all": "Hamısı",
+   "ready": "Hazır",
+   "continue": "Oxumağa davam et",
+   "startReading": "Oxumağa başla",
+   "bookmarksLow": "Əlfəcinlər",
+   "preparing": "Hazırlanır",
+   "home": "Əsas",
+   "audioError": "Audio yüklənmədi",
+   "aaDownloadQ": "Bu qarinin bütün ayələrinin audiosu endirilsin? Bu, çox yer tutur.",
+   "aaDeleteQ": "Bu qarinin endirilmiş ayə audiosu silinsin?",
+   "aaError": "Audionu endirmək alınmadı. Bağlantınızı yoxlayın.",
+   "aaOffline": "oflayn",
+   "copiedShort": "Kopyalandı",
+   "hintAyah": "Ayənin nömrəsinə toxunun",
+   "hintAyahSub": "Əlfəcin, kopyalama, audio"
+  },
+  "ai_chat": {
+   "left": "Bu gün {n} sual qalıb",
+   "hint": "Soruş",
+   "choose": "Bu ayədə nəyi izah edim?",
+   "c_tafsir": "Təfsir",
+   "c_tajwid": "Təcvid",
+   "q_tajwid": "Bu ayəni təcvid qaydalarına görə təhlil et: hansı qaydalar var, hansı sözlərdə və onları necə düzgün oxumaq lazımdır.",
+   "q_explain": "Bu ayənin mənasını etibarlı təfsirlər əsasında izah et və istinad etdiyin mənbələri göstər.",
+   "c_explain": "Ayəni izah et",
+   "c_context": "Kontekst",
+   "c_surah": "Bu surə haqqında",
+   "c_themes": "Əsas mövzular",
+   "needPremium": "Sİ köməkçisi Premiuma daxildir",
+   "subscribe": "Abunə ol",
+   "copy": "Kopyala",
+   "copied": "Kopyalandı",
+   "error": "Cavab almaq mümkün olmadı. Yenidən cəhd edin.",
+   "leftShort": "Qalıb: {n}",
+   "history": "Tarixçə",
+   "backToChat": "Çat",
+   "newChat": "Yeni çat",
+   "noChats": "Hələ saxlanmış çat yoxdur",
+   "expand": "Tam ekran",
+   "collapse": "Yığ",
+   "ayahWord": "ayə",
+   "aiNote": "Sİ səhv edə bilər. Təfsirə baxın və alimə müraciət edin."
+  },
+  "ai_history": {
+   "history": "Tarixçə",
+   "bills": "Qəbzlər",
+   "deleteAll": "Hamısını sil",
+   "deleteAllText": "Bütün sorğu tarixçəsi silinsin? Bunu geri qaytarmaq olmaz.",
+   "emptyHistory": "Hələ Sİ sorğusu yoxdur",
+   "emptyBills": "Hələ ödəniş yoxdur",
+   "paid": "Ödənilib",
+   "managePlay": "Google Play-də idarə et"
+  },
+  "mp3": {
+   "reciters": "Qarilər",
+   "all": "Hamısı",
+   "listen": "Surələri dinlə",
+   "pickSurah": "Aşağıdan surə seçin",
+   "notAvailable": "Bu qaridə yoxdur",
+   "loading": "Qarilər yüklənir…",
+   "playError": "Audionu səsləndirmək alınmadı",
+   "retry": "Təkrar et",
+   "searchReciter": "Qari axtar",
+   "shuffle": "Qarışıq",
+   "repeat": "Surəni təkrarla",
+   "download": "Endir",
+   "downloadError": "Surəni endirmək alınmadı",
+   "deleteDownload": "Endirilmiş surə bu telefondan silinsin?",
+   "delete": "Sil",
+   "cancel": "Ləğv et",
+   "surahsShort": "surə",
+   "reciter": "Qari",
+   "surahs": "Surələr",
+   "downloadAllQ": "Bu qarinin bütün surələri endirilsin? Bu, çox yer tutur.",
+   "deleteAllQ": "Bu qarinin endirilmiş surələri silinsin?",
+   "size": "Ölçü",
+   "allSurahsN": "Bütün surələr",
+   "left": "Endirmək qalıb",
+   "sizeUnknown": "Ölçünü öyrənmək mümkün olmadı",
+   "noNet": "İnternet bağlantısı yoxdur",
+   "noNetHint": "İnternetsiz yalnız endirilmiş surələr əlçatandır",
+   "more": "Daha çox"
+  },
+  "premium": {
+   "title": "Sİ köməkçisi ilə Premium",
+   "perDay": "Gündə sual sayı",
+   "period": "MÜDDƏT",
+   "p_day": "Gün",
+   "p_week": "Həftə",
+   "p_2weeks": "2 həftə",
+   "p_month": "Ay",
+   "p_6months": "6 ay",
+   "p_year": "İl",
+   "per_week": "həftədə",
+   "per_month": "ayda",
+   "per_6months": "6 aya",
+   "per_year": "ildə",
+   "total": "Cəmi {n} sual · 100 sual üçün {p}",
+   "buy": "{p} qiymətinə al",
+   "renew": "Avtomatik yenilənir. İstənilən vaxt Google Play-də ləğv edə bilərsiniz.",
+   "pending": "Ödəniş emal olunur. Premium avtomatik aktivləşəcək.",
+   "notDone": "Alış tamamlanmadı",
+   "forAccount": "Premium bu hesaba bağlanacaq:",
+   "transferTitle": "Abunəlik başqa hesabdadır",
+   "transferText": "Bu abunəlik ödənilib, lakin tətbiqin başqa hesabına bağlıdır. Premium cari hesaba köçürülsün? Digər hesabda Sİ köməkçisi söndürüləcək.",
+   "transferYes": "Köçür",
+   "transferNo": "Ləğv et",
+   "linkHere": "Bu hesaba bağla",
+   "subscribed": "Abunə olunub",
+   "alreadyOwned": "Bu tarif sizdə artıq var"
+  },
+  "profile": {
+   "signIn": "Daxil ol",
+   "profile": "Profil",
+   "guestTitle": "Siz daxil olmamısınız",
+   "aiTitle": "Sİ köməkçisi",
+   "aiSub": "Ayələr və sözlər haqqında izahlar və cavablar",
+   "cancelSub": "Abunəliyi ləğv et",
+   "deleteProfile": "Profili sil",
+   "deleteQ": "Profil silinsin?",
+   "cancelSubQ": "Abunəlik ləğv edilsin?",
+   "keepSub": "Saxla",
+   "toCancel": "Bəli, ləğv et",
+   "cancel": "İmtina",
+   "delete": "Sil",
+   "signOut": "Çıxış",
+   "subBlockTitle": "Əvvəlcə abunəliyi ləğv edin",
+   "subBlockText": "Sizin avtomatik yenilənən Premium abunəliyiniz var. Hesabın silinməsi onu ləğv etmir: Google Play pul tutmağa davam edəcək. Abunəliyi Google Play-də ləğv edin, sonra hesabınızı silə bilərsiniz.",
+   "delWillTitle": "Həmişəlik silinəcək:",
+   "delBookmarks": "Əlfəcinlər",
+   "delProgress": "Oxu irəliləyişi",
+   "delAiHistory": "Sİ tarixçəsi",
+   "delSubNote": "Google Play abunəliyiniz bununla ləğv olunmur.",
+   "subNextTitle": "Sonra nə olacaq:",
+   "subOpensPlay": "Google Play açılacaq",
+   "subWorksUntil": "Premium müddətin sonuna qədər işləyir",
+   "subNoCharges": "Yeni ödəniş tutulmayacaq"
+  },
+  "onboarding": {
+   "lang": "DİL",
+   "terms": "Davam etməklə Şərtləri və Məxfilik siyasətini qəbul edirsiniz",
+   "soon": "Google ilə giriş tezliklə əlçatan olacaq",
+   "netError": "İnternet yoxdur. Dil yüklənmədi. Qoşulun və yenidən cəhd edin",
+   "retry": "Təkrar et",
+   "loading": "Dil yüklənir…",
+   "failed": "Daxil olmaq alınmadı. Yenidən cəhd edin",
+   "offTitle": "İnternetsiz oxumaq üçün hər şey yüklənsin?",
+   "offText": "Dilinizdəki mətnlər telefonda qalacaq. Bunu sonra da parametrlərdə, dil seçimində edə bilərsiniz.",
+   "offNow": "Yüklənir…"
+  },
+  "legal": {
+   "terms": "Şərtlər",
+   "privacy": "Məxfilik",
+   "offline": "Yükləmək alınmadı. İnternet bağlantınızı yoxlayın və yenidən cəhd edin."
+  },
+  "recite": {
+   "mode_voice": "Əzbərdən",
+   "voiceTap": "Toxunun və oxuyun",
+   "voiceListening": "Dinləyirəm",
+   "voiceLoading": "Model yüklənir…",
+   "voiceNoStt": "Nitqin tanınması əlçatan deyil. Aşağıdakı modeli endirin.",
+   "voiceNoArabic": "Ərəbcə səsli daxiletmə quraşdırılmayıb. Aşağıdakı modeli endirin.",
+   "voiceMic": "Mikrofona icazə yoxdur. Telefonun ayarlarında icazə verin.",
+   "voiceLoad": "Tanımanı başlatmaq alınmadı. Yenidən cəhd edin.",
+   "voiceUseSystem": "Sistem tanımasından istifadə et",
+   "voiceErr": "Səhv",
+   "voiceDone": "Oxundu",
+   "tileErr": "səhv",
+   "tileTime": "vaxt",
+   "tileHints": "ipucu",
+   "repeat": "Təkrarla",
+   "asrLog": "Tanıma jurnalı",
+   "asrCopy": "Kopyala",
+   "modelTitle": "Qiraətin dəqiq tanınması",
+   "modelSub": "Quran modeli, 60 MB. İnternetsiz işləyir",
+   "modelDownload": "Endir",
+   "modelCancel": "Ləğv et",
+   "modelDelete": "Sil",
+   "modelReady": "Model quraşdırılıb",
+   "modelError": "Endirmək alınmadı. Bağlantınızı yoxlayın",
+   "surahOf": "Surə {n} / {t}",
+   "pageOf": "Səhifə {p} / {n}",
+   "voiceNoNet": "İnternet yoxdur. Quran modelini Ayarlarda endirin: o, internetsiz işləyir.",
+   "reciteClose": "Bağla",
+   "hint_read": "Ucadan oxuyun",
+   "hint_readSub": "Mətn gizlədilib. Sözlər siz oxuduqca görünür.",
+   "hint_hint": "Ayənin nömrəsinə toxunun",
+   "hint_hintSub": "İpucu: növbəti söz bir anlıq göstərilir.",
+   "hint_err": "Səhv: ayə əvvəldən",
+   "hint_errSub": "Ayə yenidən gizlənir. Onu əvvəldən oxuyun.",
+   "hint_start": "Başla"
+  },
+  "rate": {
+   "title": "Qurb tətbiqini qiymətləndirin",
+   "cancel": "Ləğv et"
+  },
+  "deen": {
+   "addError": "Bu fayl uyğun deyil. 30 MB-a qədər MP3, M4A və ya WAV seçin",
+   "appNews": "Tətbiq xəbərləri",
+   "azanLow": "Azan",
+   "azanVoice": "Azan səsi",
+   "azkarAfter": "Namazdan sonrakı zikrlər",
+   "azkarBig": "Tam ekran",
+   "azkarClose": "Bağla",
+   "azkarOfDay": "Günün zikri",
+   "azkarSmall": "Yığ",
+   "azkarVoice": "Zikr səsi",
+   "before": "Əvvəlcədən xatırlat",
+   "categories": "Kateqoriyalar",
+   "chooseCityHint": "Cədvəli görmək üçün şəhəri seçin",
+   "city": "Şəhər",
+   "cityAuto": "Avtomatik təyin et",
+   "cityAutoSub": "Telefonun məkanına görə",
+   "cityFind": "Avtomatik təyin et",
+   "cityLocating": "Təyin edilir…",
+   "cityNone": "Şəhər seçilməyib",
+   "clear": "Təmizlə",
+   "copied": "Kopyalandı",
+   "date": "Tarix",
+   "dayFew": "gün",
+   "dayMany": "gün",
+   "dayOne": "gün",
+   "day_memo": "Xatirə",
+   "day_must": "Vacib",
+   "day_want": "Müstəhəb",
+   "days": "Mühüm günlər",
+   "daysHint": "Tarixlər hesablanıb. Elan edilən gün bir-iki gün fərqlənə bilər",
+   "days_fast": "Oruclar",
+   "days_holiday": "Bayramlar",
+   "days_special": "Xüsusi",
+   "done": "Oxundu",
+   "duaOfDay": "Günün duası",
+   "duaVoice": "Dua səsi",
+   "favs": "Əlfəcinlər",
+   "find_all": "Hamısı",
+   "find_azkar": "Zikrlər",
+   "find_dua": "Dua",
+   "find_name": "Allahın 99 adı",
+   "find_surah": "Surələr",
+   "fixMin": "Düzəliş, dəqiqə",
+   "fixReset": "Yenidən başla",
+   "fullMeaning": "Tam mənası",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Tərcüməni gizlət",
+   "high": "Yüksək enlik qaydası",
+   "high_auto": "Avto",
+   "high_auto_s": "",
+   "high_middle": "Gecənin yarısı",
+   "high_middle_s": "",
+   "high_seventh": "Gecənin yeddidə biri",
+   "high_seventh_s": "",
+   "hijri": "Məh|Səfər|R.əvv|R.axır|C.əvv|C.axır|Rəcəb|Şaban|Ramazan|Şəvval|Zilq|Zilh",
+   "holyDo": "Nə etməli",
+   "holyText": "Bu gündə nə edəcəyinizə baxın. Sonra onu Xəbərlərdə tapacaqsınız",
+   "holyToday": "Bu gün",
+   "hourShort": "saat",
+   "iqMin": "Azandan sonra iqamə, dəqiqə",
+   "iqVoice": "İqamə səsi",
+   "iqamahLow": "İqamə",
+   "iqamahName": "İqamə",
+   "jumaIn": "Cümə:",
+   "jumaToday": "Cümə: bu gün",
+   "jumaTomorrow": "Cümə: sabah",
+   "kind_azkar": "Zikrlər",
+   "kind_dua": "Dua",
+   "kind_name": "Allahın 99 adı",
+   "kind_surah": "Surələr",
+   "listen": "Dinlə",
+   "madhab": "Məzhəb (Əsr vaxtı)",
+   "madhabHanafi": "Hənəfi",
+   "madhabOther": "Digərləri",
+   "md": "{d} {m}",
+   "method": "Hesablama üsulu",
+   "minShort": "dəq",
+   "minus": "−",
+   "modeOff": "Söndürülüb",
+   "modeSound": "Səs",
+   "modeVibrate": "Vibrasiya",
+   "months": "Yanvar|Fevral|Mart|Aprel|May|Iyun|Iyul|Avqust|Sentyabr|Oktyabr|Noyabr|Dekabr",
+   "monthsOf": "yanvar|fevral|mart|aprel|may|iyun|iyul|avqust|sentyabr|oktyabr|noyabr|dekabr",
+   "monthsShort": "yan|fev|mar|apr|may|iyn|iyl|avq|sen|okt|noy|dek",
+   "n_azkar": "Zikrlər",
+   "n_azkar_s": "Ekranın ortasında siyahı",
+   "n_dua": "Azandan sonrakı dua",
+   "n_dua_s": "Azandan 5 saniyə sonra",
+   "n_wake": "Sübh namazına oyat",
+   "n_wake_s": "Zəngli saat kimi, səssiz rejimdə də eşidilir",
+   "nameOfDay": "Günün adı",
+   "names": "Allahın 99 adı",
+   "navNames": "99 Adlar",
+   "needCity": "Şəhər təyin edilməyib, azan səslənməyəcək. Təyin etmək üçün toxunun",
+   "news": "Xəbərlər",
+   "noCity": "Bu şəhər hələ yoxdur. Ən yaxın böyük şəhəri seçin",
+   "noFavAzkar": "Burada hələ heç nə yoxdur",
+   "noFavs": "Burada hələ heç nə yoxdur",
+   "noSignIn": "Google ilə giriş hələ yoxdur",
+   "nothing": "Heç nə tapılmadı",
+   "now": "indi",
+   "ntfAzkarBody": "Siyahını açmaq üçün toxunun",
+   "ntfDuaBody": "Azandan sonra oxunan duanı oxuyun",
+   "ntfDuaTitle": "Azandan sonrakı dua",
+   "ntfIqBody": "Namaza durma vaxtı",
+   "ntfPrayBody": "Namaz vaxtı girdi",
+   "ntfWakeBody": "Sübh vaxtı. Namaz yuxudan xeyirlidir",
+   "off": "Söndürülüb",
+   "pdfError": "PDF yaradılmadı",
+   "pdf_print": "Çap et",
+   "pdf_save": "Endir",
+   "pdf_share": "Paylaş",
+   "permExact": "Azanın vaxtında səslənməsi üçün zəngli saatlara icazə verin",
+   "permNotify": "Bildirişlər bloklanıb. İcazə vermək üçün toxunun",
+   "placeTitle": "Məkan",
+   "place_denied": "Məkana icazə yoxdur. Telefon ayarlarında icazə verin",
+   "place_none": "Məkan tapılmadı. Sonra cəhd edin",
+   "place_off": "Məkan söndürülüb. Yandırıb yenidən cəhd edin",
+   "play": "Dinlə",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Namaz vaxtları",
+   "prayTimesMenu": "Namaz vaxtları",
+   "prayers": "Sübh,Zöhr,Əsr,Məğrib,İşa",
+   "qibla": "Qiblə kompası",
+   "refresh": "Yenilə",
+   "remTitle": "Xatırlatmalar",
+   "reset": "Yenidən başla",
+   "savedAzkar": "Əlfəcinlər",
+   "savedDua": "Əlfəcinlər",
+   "savedPdf": "PDF Endirmələrə saxlandı",
+   "scheduleView": "Cədvəlin görünüşü",
+   "search": "Axtarış",
+   "searchCity": "Şəhər axtar",
+   "searchDua": "Axtarış",
+   "searchHint": "Axtarış",
+   "searchName": "Ad axtar",
+   "set_pray": "Namaz",
+   "set_sound": "Səs",
+   "set_view": "Görünüş",
+   "showTr": "Tərcüməni göstər",
+   "soundOwn": "Öz faylınız",
+   "startApp": "Başla",
+   "stop": "Dayandır",
+   "sunrise": "Gün çıxması",
+   "surahOfDay": "Günün surəsi",
+   "tab_month": "Ay",
+   "tab_week": "Həftə",
+   "tab_year": "İl",
+   "thisWeek": "Bu həftə",
+   "timeFormat": "Saat formatı",
+   "today": "bu gün",
+   "trLoading": "Tərcümə yüklənir…",
+   "trOffline": "İnternet yoxdur: tərcümə yüklənmədi",
+   "trRetry": "Tərcümə yüklənmədi. Təkrar üçün toxunun",
+   "tzHint": "",
+   "untilIqamah": "İqamə:",
+   "untilNext": "Namaz vaxtları",
+   "vAdd": "Özünüzünkünü əlavə edin",
+   "vBuiltIn": "Tətbiqdə",
+   "vDownload": "Endir",
+   "vError": "Endirmək alınmadı. Bağlantınızı yoxlayın",
+   "vNet": "Endirilməyib",
+   "vRemove": "Sil",
+   "vSaved": "Endirilib",
+   "viewCards": "Kartlar",
+   "viewList": "Siyahı",
+   "volAzan": "Azan",
+   "volDua": "Dua",
+   "volHint": "100 % telefonun bildiriş səsidir",
+   "volRem": "Xatırlatma",
+   "volTitle": "Səs səviyyəsi",
+   "weekdays": "B.E|Ç.A|Ç|C.A|C|Ş|B",
+   "whatToDo": "Nə etməli",
+   "wall": "Divar kağızı",
+   "wall_none": "Yoxdur",
+   "wall_lights": "İşıqlar",
+   "wall_clouds": "Buludlar",
+   "wall_stars": "Ulduzlar",
+   "wall_rain": "Yağış",
+   "wall_snow": "Qar",
+   "wall_net": "Şəbəkə",
+   "wall_auto": "Dinamik",
+   "wall_auto_s": "Tətbiqə hər girişdə növbəti divar kağızı",
+   "n_screen": "Azan necə göstərilsin",
+   "n_screen_s": "Telefon kilidli olanda açılır. Səs yan düymələrlə tənzimlənir",
+   "permFull": "Azan ekranının kilidli telefonda açılması üçün tam ekran bildirişlərinə icazə verin. Bura toxunun",
+   "azanOff": "Söndür",
+   "n_show_n": "Bildiriş",
+   "n_show_a": "Zəngli saat kimi",
+   "m_mwl": "Dünya İslam Liqası",
+   "m_karachi": "Karaçi",
+   "m_egypt": "Misir",
+   "m_makkah": "Ümmül-Qura, Məkkə",
+   "m_isna": "Şimali Amerika (ISNA)",
+   "m_russia": "Rusiya (16° / 15°)"
+  },
+  "holy": {
+   "fitr": "Ramazan bayramı",
+   "fitr.todo": "Bayram namazından əvvəl fitrə zəkatını ver.\nQüsl al, ən yaxşı təmiz paltarını gey.\nNamazdan əvvəl tək sayda xurma və ya şirin bir şey ye.\nBayram namazına gedərkən yolda təkbir de.\nQohumları təbrik et, yaxınlara baş çək, küsülü olduqlarınla barış.\nBu gün oruc tutmaq olmaz.",
+   "adha": "Qurban bayramı",
+   "adha.todo": "Qüsl al, ən yaxşı təmiz paltarını gey.\nBayram namazından əvvəl yeməmək daha yaxşıdır.\nBayram namazına gedərkən ucadan təkbir de.\nNamazdan sonra imkanın varsa qurban kəs.\nƏti böl: özünə, qohumlara və ehtiyacı olanlara.\nBu gün oruc tutmaq olmaz.",
+   "tashriq": "Təşriq günləri",
+   "tashriq.todo": "Yemək, içmək və Allahı zikr etmək günləri — oruc tutmaq olmaz.\nHər fərz namazdan sonra təşriq təkbirini de.\nQurbanı bayramın üçüncü günü gün batana qədər kəsmək olar.",
+   "lastten": "Ramazanın son 10 gecəsi",
+   "lastten.todo": "Qədr gecəsini axtar, xüsusən tək gecələrdə.\nGecə namazlarında dur, Quran oxu.\nDua oxu: «Allahummə innəkə 'afuvvun tuhibbul-'afvə fə'fu 'anni».\nİmkanın varsa məsciddə etikafa gir.\nDaha çox sədəqə ver.",
+   "dhulhijja": "Zilhiccənin ilk 10 günü",
+   "dhulhijja.todo": "İlin ən yaxşı günləri: daha çox xeyirli əməl, zikr və sədəqə.\nBu günlərdə oruc tut, xüsusən Ərəfə günü.\nTəkbir, təhlil və təhmidi tez-tez de.\nQurban kəsmək istəyən qurbana qədər saç və dırnaq almasın.",
+   "shaban": "Şaban ayının başlanğıcı",
+   "shaban.todo": "Peyğəmbər ﷺ şaban ayında digər aylardan daha çox oruc tutardı.\nRamazanın buraxılmış oruclarını tut.\nRamazana hazırlaş: daha çox Quran oxu və dua et.",
+   "ramadan": "Ramazanın başlanğıcı",
+   "ramadan.todo": "Hər gün dan yerindən gün batana qədər oruc tut.\nGecə oruca niyyət et, dan yerindən əvvəl sahur ye.\nGün batan kimi iftar et, yaxşısı xurma və ya su ilə.\nTəravih qıl, Quran oxu.\nDilini və əməllərini qoru, daha çox sədəqə ver.",
+   "white": "Ağ günlər",
+   "white.todo": "Qəməri ayın 13, 14 və 15-i — müstəhəb oruc.\nHər ay üç gün oruc — bütün il oruc tutmaq kimidir.",
+   "shawwal": "Şəvvalın 6 günü orucu",
+   "shawwal.todo": "Bayramdan sonra şəvval ayında altı gün oruc tut.\nArdıcıl və ya ayrı-ayrı, şəvval ayının sonuna qədər.\nRamazan və şəvvalın altı günü — bütün il oruc tutmaq kimidir.",
+   "arafah": "Ərəfə günü",
+   "arafah.todo": "Həcdə olmayanlar oruc tutsun: oruc keçən və gələn ilin günahlarını silir.\nDaha çox dua et — ən yaxşı dua Ərəfə günü edilən duadır.\nSübh namazından təşriq təkbirinə başla.",
+   "ashura": "Aşura günü",
+   "ashura.todo": "Bu gün oruc tut: oruc keçən ilin günahlarını silir.\nMəhərrəmin 9-u və ya 11-i orucunu da əlavə etmək müstəhəbdir.\nAilənə qarşı daha səxavətli ol.",
+   "monday": "Bazar ertəsi orucu",
+   "monday.todo": "Oruc tut\nQuran oxu\nZikr et\nİmkan varsa, dua və sədəqəni unutma",
+   "thursday": "Cümə axşamı orucu",
+   "thursday.todo": "Oruc tut\nQuran oxu\nZikr et\nİmkan varsa, dua və sədəqəni unutma"
+  },
+  "allah": {
+   "n1": "Mərhəmətli",
+   "x1": "Mərhəməti hər şeyi əhatə edən",
+   "n2": "Rəhmli",
+   "x2": "Axirətdə möminlərə xüsusi mərhəmət göstərən",
+   "n3": "Hökmdar",
+   "x3": "Bütün kainatın sahibi və mütləq hökmdarı",
+   "n4": "Müqəddəs",
+   "x4": "Hər cür nöqsandan uzaq olan",
+   "n5": "Sülh mənbəyi",
+   "x5": "Hər eyib və afətdən salamat olan",
+   "n6": "Əmin-amanlıq verən",
+   "x6": "Bəndələrinə təhlükəsizlik bəxş edən",
+   "n7": "Qoruyan",
+   "x7": "Hər şeyi gözətləyib qoruyan",
+   "n8": "Qüdrətli",
+   "x8": "Məğlubedilməz, hər şeyə qalib",
+   "n9": "Məcbur edən",
+   "x9": "Iradəsi bütün yaradılışa hakim olan",
+   "n10": "Böyüklük sahibi",
+   "x10": "Böyüklük və əzəmət yalnız Ona məxsus olan",
+   "n11": "Yaradan",
+   "x11": "Hər şeyi yoxdan yaradan",
+   "n12": "Xəlq edən",
+   "x12": "Yaratdıqlarını ahəng içində var edən",
+   "n13": "Surət verən",
+   "x13": "Hər varlığa ayrı bir şəkil verən",
+   "n14": "Çox bağışlayan",
+   "x14": "Günahları təkrar-təkrar bağışlayan",
+   "n15": "Qəhr edən",
+   "x15": "Bütün yaradılışı ram edən",
+   "n16": "Bəxş edən",
+   "x16": "Qarşılıqsız bol-bol verən",
+   "n17": "Ruzi verən",
+   "x17": "Bütün yaradılışın ruzisini verən",
+   "n18": "Açan",
+   "x18": "Xeyir qapılarını açan",
+   "n19": "Hər şeyi bilən",
+   "x19": "Gizli-aşkar hər şeydən xəbərdar",
+   "n20": "Sıxan",
+   "x20": "Hikmətilə ruzini tutub daraldan",
+   "n21": "Genişləndirən",
+   "x21": "Istədiyinə ruzini bol verən",
+   "n22": "Alçaldan",
+   "x22": "Istədiyinin dərəcəsini endirən",
+   "n23": "Yüksəldən",
+   "x23": "Istədiyinin dərəcəsini qaldıran",
+   "n24": "İzzət verən",
+   "x24": "Istədiyinə şərəf bəxş edən",
+   "n25": "Zəlil edən",
+   "x25": "Istədiyini zillətə salan",
+   "n26": "Hər şeyi eşidən",
+   "n27": "Hər şeyi görən",
+   "n28": "Hökm verən",
+   "x28": "Bəndələri arasında hökm verən",
+   "n29": "Ədalətli",
+   "x29": "Heç kəsə zülm etməyən",
+   "n30": "Lütfkar",
+   "x30": "Bəndələrinə qarşı mehriban, ən incə işləri bilən",
+   "n31": "Hər şeydən xəbərdar",
+   "x31": "Hər şeyin iç üzünü bilən",
+   "n32": "Həlim",
+   "x32": "Cəzada tələsməyən",
+   "n33": "Əzəmətli",
+   "x33": "Böyüklük və əzəmət sahibi",
+   "n34": "Bağışlayan",
+   "x34": "Bütün günahları bağışlayan",
+   "n35": "Şükrün qədrini bilən",
+   "x35": "Az əmələ çox mükafat verən",
+   "n36": "Uca",
+   "x36": "Hər şeydən üstün",
+   "n37": "Ən böyük",
+   "x37": "Böyüklükdə misli olmayan",
+   "n38": "Hifz edən",
+   "x38": "Hər şeyi qoruyub saxlayan",
+   "n39": "Yedirdən",
+   "x39": "Bütün canlıları qidalandıran",
+   "n40": "Hesab çəkən",
+   "x40": "Bəndələrini hesaba çəkən və hər kəsə kifayət edən",
+   "n41": "Cəlallı",
+   "x41": "Cəlal və əzəmət sahibi",
+   "n42": "Kərəmli",
+   "x42": "Istənilmədən verən, comərd",
+   "n43": "Nəzarətçi",
+   "x43": "Bütün əməlləri gözətləyən",
+   "n44": "Cavab verən",
+   "x44": "Dualara cavab verən",
+   "n45": "Əhatə edən",
+   "x45": "Elmi və mərhəməti hər şeyi əhatə edən",
+   "n46": "Hikmət sahibi",
+   "x46": "Hər işi yerli-yerində görən",
+   "n47": "Çox sevən",
+   "x47": "Mömin bəndələrini sevən",
+   "n48": "Şanlı",
+   "x48": "Şərəf və izzət sahibi",
+   "n49": "Dirildən",
+   "x49": "Qiyamətdə ölüləri dirildən",
+   "n50": "Şahid",
+   "x50": "Hər şeyə şahid olan",
+   "n51": "Haqq",
+   "x51": "Varlığı dəyişməyən, mütləq gerçək",
+   "n52": "Vəkil",
+   "x52": "Bütün işlər Ona həvalə edilən",
+   "n53": "Güclü",
+   "x53": "Sonsuz qüvvət sahibi",
+   "n54": "Möhkəm",
+   "x54": "Qüvvəti sarsılmaz olan",
+   "n55": "Himayədar",
+   "x55": "Möminlərin işlərini öz öhdəsinə götürən",
+   "n56": "Tərifə layiq",
+   "x56": "Hər cür tərifə layiq olan",
+   "n57": "Sayan",
+   "x57": "Hər şeyin sayını bilən",
+   "n58": "İlk yaradan",
+   "x58": "Yaratmağa nümunəsiz başlayan",
+   "n59": "Bərpa edən",
+   "x59": "Yox etdikdən sonra yenidən dirildən",
+   "n60": "Həyat verən",
+   "x60": "Ölülərə can verən",
+   "n61": "Öldürən",
+   "x61": "Canlıların ölümünü təyin edən",
+   "n62": "Diri",
+   "x62": "Heç vaxt ölməyən, əbədi diri",
+   "n63": "Qəyyum",
+   "x63": "Özü-özünə var olan, hər şeyi ayaqda tutan",
+   "n64": "Tapan",
+   "x64": "Heç nəyə möhtac olmayan, istədiyini tapan",
+   "n65": "Şərəfli",
+   "x65": "Qədri və kərəmi böyük olan",
+   "n66": "Tək",
+   "x66": "Şəriki olmayan",
+   "n67": "Vahid",
+   "x67": "Zatında tək və bənzərsiz",
+   "n68": "Səməd",
+   "x68": "Heç nəyə möhtac olmayıb hər şeyin Ona möhtac olduğu",
+   "n69": "Qadir",
+   "x69": "Hər şeyə gücü çatan",
+   "n70": "Müqtədir",
+   "x70": "Qüdrəti mütləq olan",
+   "n71": "Önə çəkən",
+   "x71": "Istədiyini irəli keçirən",
+   "n72": "Sona salan",
+   "x72": "Istədiyini geriyə qoyan",
+   "n73": "Əvvəl",
+   "x73": "Başlanğıcı olmayan, hər şeydən öncə var olan",
+   "n74": "Axır",
+   "x74": "Sonu olmayan, hər şeydən sonra qalan",
+   "n75": "Aşkar olan",
+   "x75": "Varlığı açıq-aşkar, hər şeydən üstün",
+   "n76": "Gizli olan",
+   "x76": "Ağılların dərk edə bilmədiyi, hər şeyə ən yaxın",
+   "n77": "İdarə edən",
+   "x77": "Bütün kainatı idarə edən",
+   "n78": "Ən uca",
+   "x78": "Hər cür nöqsandan münəzzəh",
+   "n79": "Yaxşılıq edən",
+   "x79": "Bəndələrinə çox yaxşılıq və ehsan edən",
+   "n80": "Tövbələri qəbul edən",
+   "x80": "Bəndələrin tövbəsini qəbul edən",
+   "n81": "İntiqam alan",
+   "x81": "Günahkarları layiq olduqları cəzaya çatdıran",
+   "n82": "Əfv edən",
+   "x82": "Günahları silən",
+   "n83": "Şəfqətli",
+   "x83": "Çox şəfqətli, çox mərhəmətli",
+   "n84": "Mülkün sahibi",
+   "x84": "Bütün hökmranlığın əsl sahibi",
+   "n85": "Cəlal və kərəm sahibi",
+   "n86": "Ədalətli",
+   "x86": "Hökmündə ədalətli",
+   "n87": "Toplayan",
+   "x87": "Qiyamətdə bütün varlıqları bir yerə toplayan",
+   "n88": "Zəngin",
+   "x88": "Heç nəyə möhtac olmayan",
+   "n89": "Zəngin edən",
+   "x89": "Istədiyini varlandıran",
+   "n90": "Mane olan",
+   "x90": "Istədiyini verməyən",
+   "n91": "Zərər verən",
+   "x91": "Hikmətilə istədiyini sınayan",
+   "n92": "Fayda verən",
+   "x92": "Istədiyinə fayda verən",
+   "n93": "Nur",
+   "x93": "Göylərin və yerin nuru",
+   "n94": "Doğru yola yönəldən",
+   "x94": "Bəndələrini hidayətə çatdıran",
+   "n95": "Nümunəsiz yaradan",
+   "x95": "Bənzərsiz və nümunəsiz yaradan",
+   "n96": "Baqi",
+   "x96": "Varlığının sonu olmayan, əbədi qalan",
+   "n97": "Varis",
+   "x97": "Hər şeyin əsl sahibi olaraq qalan",
+   "n98": "Doğru yola çatdıran",
+   "x98": "Bütün işləri ən doğru nəticəyə yönəldən",
+   "n99": "Səbirli",
+   "x99": "Cəzada tələsməyən"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

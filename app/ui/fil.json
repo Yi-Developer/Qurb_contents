@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "Maghanap ng surah…",
+   "prev": "‹  Nakaraan",
+   "next": "Susunod  ›",
+   "surah": "SURAH",
+   "ayah": "Talata",
+   "settings": "Mga setting",
+   "showTranslation": "Ipakita ang salin",
+   "showTranslit": "Ipakita ang transkripsyon",
+   "arFontSize": "Laki ng titik na Arabe",
+   "trFontSize": "Laki ng titik ng salin",
+   "translitSize": "Laki ng transkripsyon",
+   "white": "Puti",
+   "appLang": "Wika ng app",
+   "done": "Tapos na",
+   "notes": "Mga tala",
+   "noNotes": "Wala pang tala",
+   "offlineReady": "Na-download · magagamit offline",
+   "offlineDelete": "Burahin",
+   "offlineError": "Hindi na-download. Suriin ang iyong koneksyon sa internet.",
+   "ayahOne": "talata",
+   "ayahFew": "talata",
+   "ayahMany": "talata",
+   "pluralRule": "none",
+   "contactDev": "Makipag-ugnayan sa developer",
+   "contactMail": "Email",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Mamaya",
+   "jumuahRead": "Basahin",
+   "emailCopied": "Nakopya ang email address",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Qur’an",
+   "hUnit": "o",
+   "minUnit": "min",
+   "jumuahPopText": "Oras na para basahin ang Surah Al-Kahf",
+   "rateApp": "I-rate ang app",
+   "aiCardOpen": "Buksan",
+   "guestTitle": "Mag-sign in sa iyong account",
+   "guestSub": "Para hindi mawala ang:",
+   "guestBm": "Mga bookmark sa lahat ng device",
+   "guestMp3": "Mga paboritong qari at surah",
+   "guestProgress": "Progreso ng pagbasa",
+   "guestAi": "Access sa subscription ng AI assistant",
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Idinagdag sa mga bookmark",
+   "favRemoved": "Inalis sa mga bookmark",
+   "dlDone": "Na-download: {name}",
+   "dlStarted": "Nagsimula ang pag-download: {n}",
+   "deletedN": "Na-delete: {n}"
+  },
+  "place": {
+   "Мекканская": "Makkah",
+   "Мединская": "Madinah"
+  },
+  "reader": {
+   "note": "Tala",
+   "copy": "Kopyahin",
+   "audio": "Audio",
+   "noteAdded": "Naidagdag ang tala",
+   "noteRemoved": "Naalis ang tala",
+   "copied": "Nakopya ang talata",
+   "notReady": "Inihahanda pa ang surah na ito",
+   "ayahBg": "Background ng talata",
+   "bg_white": "Puti",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Abo",
+   "bg_night": "Gabi",
+   "bg_black": "Itim",
+   "allSurahs": "Lahat ng surah",
+   "bookmarks": "Mga bookmark",
+   "empty": "Wala pang laman dito",
+   "auto": "Awtomatiko",
+   "close": "Isara",
+   "whole": "Tuloy-tuloy",
+   "byPages": "Bawat pahina",
+   "quranFull": "Buong Quran",
+   "translationMode": "Salin",
+   "mode": "Mode",
+   "pages": "Mga pahina",
+   "font": "Font",
+   "reciter": "Tagabigkas",
+   "all": "Lahat",
+   "ready": "Handa na",
+   "continue": "Ituloy ang pagbasa",
+   "startReading": "Simulan ang pagbasa",
+   "bookmarksLow": "Mga bookmark",
+   "preparing": "Inihahanda",
+   "home": "Home",
+   "audioError": "Hindi ma-load ang audio",
+   "aaDownloadQ": "I-download ang audio ng lahat ng talata ng tagabigkas na ito? Malaki ang kukuning espasyo.",
+   "aaDeleteQ": "Burahin ang na-download na audio ng mga talata ng tagabigkas na ito?",
+   "aaError": "Hindi ma-download ang audio. Suriin ang iyong koneksyon.",
+   "aaOffline": "offline",
+   "copiedShort": "Nakopya",
+   "hintAyah": "I-tap ang numero ng talata",
+   "hintAyahSub": "Bookmark, kopya, audio"
+  },
+  "ai_chat": {
+   "left": "{n} tanong na lang ngayong araw",
+   "hint": "Magtanong",
+   "choose": "Ano ang ipapaliwanag ko sa talatang ito?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Suriin ang talatang ito ayon sa mga tuntunin ng tajwid: aling mga tuntunin ang lumilitaw, sa aling mga salita, at paano basahin nang tama ang mga ito.",
+   "q_explain": "Ipaliwanag ang kahulugan ng talatang ito batay sa mapagkakatiwalaang mga tafsir at banggitin ang mga sangguniang pinagbatayan mo.",
+   "c_explain": "Ipaliwanag ang talata",
+   "c_context": "Konteksto",
+   "c_surah": "Tungkol sa surah na ito",
+   "c_themes": "Mga pangunahing tema",
+   "needPremium": "Bahagi ng Premium ang AI assistant",
+   "subscribe": "Mag-subscribe",
+   "copy": "Kopyahin",
+   "copied": "Nakopya",
+   "error": "Walang nakuhang sagot. Pakisubukang muli.",
+   "leftShort": "Natitira: {n}",
+   "history": "Kasaysayan",
+   "backToChat": "Chat",
+   "newChat": "Bagong chat",
+   "noChats": "Wala pang naka-save na chat",
+   "expand": "Buong screen",
+   "collapse": "Paliitin",
+   "ayahWord": "talata",
+   "aiNote": "Maaaring magkamali ang AI. Sumangguni sa tafsir at magtanong sa iskolar."
+  },
+  "ai_history": {
+   "history": "Kasaysayan",
+   "bills": "Mga resibo",
+   "deleteAll": "Burahin lahat",
+   "deleteAllText": "Burahin ang buong kasaysayan ng mga kahilingan? Hindi na ito maibabalik.",
+   "emptyHistory": "Wala pang kahilingan sa AI",
+   "emptyBills": "Wala pang bayad",
+   "paid": "Bayad na",
+   "managePlay": "Pamahalaan sa Google Play"
+  },
+  "mp3": {
+   "reciters": "Mga tagabigkas",
+   "all": "Lahat",
+   "listen": "Makinig sa mga surah",
+   "pickSurah": "Pumili ng surah sa ibaba",
+   "notAvailable": "Wala sa tagabigkas na ito",
+   "loading": "Nilo-load ang mga tagabigkas…",
+   "playError": "Hindi mapatugtog ang audio",
+   "retry": "Subukang muli",
+   "searchReciter": "Maghanap ng tagabigkas",
+   "shuffle": "Halo-halo",
+   "repeat": "Ulitin ang surah",
+   "download": "I-download",
+   "downloadError": "Hindi ma-download ang surah",
+   "deleteDownload": "Alisin sa teleponong ito ang na-download na surah?",
+   "delete": "Alisin",
+   "cancel": "Kanselahin",
+   "surahsShort": "mga surah",
+   "reciter": "Tagabigkas",
+   "surahs": "Mga surah",
+   "downloadAllQ": "I-download ang lahat ng surah ng tagabigkas na ito? Malaki ang kukuning espasyo.",
+   "deleteAllQ": "Burahin ang mga na-download na surah ng tagabigkas na ito?",
+   "size": "Laki",
+   "allSurahsN": "Lahat ng surah",
+   "left": "Natitirang ida-download",
+   "sizeUnknown": "Hindi makuha ang laki",
+   "noNet": "Walang koneksyon sa internet",
+   "noNetHint": "Offline, ang mga na-download na surah lang ang magagamit",
+   "more": "Higit pa"
+  },
+  "premium": {
+   "title": "Premium na may AI assistant",
+   "perDay": "Mga tanong bawat araw",
+   "period": "PANAHON",
+   "p_day": "Araw",
+   "p_week": "Linggo",
+   "p_2weeks": "2 linggo",
+   "p_month": "Buwan",
+   "p_6months": "6 na buwan",
+   "p_year": "Taon",
+   "per_week": "bawat linggo",
+   "per_month": "bawat buwan",
+   "per_6months": "bawat 6 na buwan",
+   "per_year": "bawat taon",
+   "total": "{n} tanong lahat-lahat · {p} bawat 100 tanong",
+   "buy": "Kunin sa halagang {p}",
+   "renew": "Awtomatikong nagre-renew. Kanselahin anumang oras sa Google Play.",
+   "pending": "Pinoproseso ang bayad. Awtomatikong mag-o-on ang Premium.",
+   "notDone": "Hindi natapos ang pagbili",
+   "forAccount": "Ikakabit ang Premium sa account:",
+   "transferTitle": "Nasa ibang account ang subscription",
+   "transferText": "Bayad na ang subscription na ito pero nakakabit sa ibang account ng app. Ilipat ang Premium sa kasalukuyang account? Mao-off ang AI assistant sa kabilang account.",
+   "transferYes": "Ilipat",
+   "transferNo": "Kanselahin",
+   "linkHere": "Ikabit sa account na ito",
+   "subscribed": "Naka-subscribe",
+   "alreadyOwned": "Mayroon ka na ng planong ito"
+  },
+  "profile": {
+   "signIn": "Mag-sign in",
+   "profile": "Profile",
+   "guestTitle": "Hindi ka naka-sign in",
+   "aiTitle": "AI assistant",
+   "aiSub": "Mga paliwanag at sagot tungkol sa mga talata at salita",
+   "cancelSub": "Kanselahin ang subscription",
+   "deleteProfile": "Burahin ang profile",
+   "deleteQ": "Burahin ang profile?",
+   "cancelSubQ": "Kanselahin ang subscription?",
+   "keepSub": "Panatilihin",
+   "toCancel": "Oo, kanselahin",
+   "cancel": "Bumalik",
+   "delete": "Burahin",
+   "signOut": "Mag-sign out",
+   "subBlockTitle": "Kanselahin muna ang iyong subscription",
+   "subBlockText": "Mayroon kang Premium subscription na awtomatikong nagre-renew. Hindi ito nakakansela kapag binura ang account: patuloy kang sisingilin ng Google Play. Kanselahin ang subscription sa Google Play, saka mo mabubura ang iyong account.",
+   "delWillTitle": "Mabubura nang tuluyan:",
+   "delBookmarks": "Mga bookmark",
+   "delProgress": "Progreso sa pagbasa",
+   "delAiHistory": "Kasaysayan ng AI",
+   "delSubNote": "Hindi nito kinakansela ang iyong subscription sa Google Play.",
+   "subNextTitle": "Ang susunod na mangyayari:",
+   "subOpensPlay": "Magbubukas ang Google Play",
+   "subWorksUntil": "Gagana ang Premium hanggang matapos ang panahon",
+   "subNoCharges": "Walang bagong singil"
+  },
+  "onboarding": {
+   "lang": "WIKA",
+   "terms": "Sa pagpapatuloy, tinatanggap mo ang Mga Tuntunin at ang Patakaran sa Privacy",
+   "soon": "Malapit nang dumating ang pag-sign in gamit ang Google",
+   "netError": "Walang internet. Hindi na-download ang wika. Kumonekta at subukang muli",
+   "retry": "Subukang muli",
+   "loading": "Nilo-load ang wika…",
+   "failed": "Hindi nakapag-sign in. Pakisubukang muli",
+   "offTitle": "I-download ang lahat para mabasa nang walang internet?",
+   "offText": "Mananatili sa telepono ang mga teksto sa iyong wika. Magagawa mo rin ito mamaya sa settings, sa pagpili ng wika.",
+   "offNow": "Dina-download…"
+  },
+  "legal": {
+   "terms": "Mga Tuntunin",
+   "privacy": "Privacy",
+   "offline": "Hindi ma-load. Suriin ang iyong koneksyon sa internet at subukang muli."
+  },
+  "recite": {
+   "mode_voice": "Bigkasin",
+   "voiceTap": "I-tap at bigkasin",
+   "voiceListening": "Nakikinig",
+   "voiceLoading": "Nilo-load ang modelo…",
+   "voiceNoStt": "Hindi magagamit ang pagkilala ng pananalita. I-download ang modelo sa ibaba.",
+   "voiceNoArabic": "Hindi naka-install ang voice input na Arabe. I-download ang modelo sa ibaba.",
+   "voiceMic": "Walang access sa mikropono. Payagan ito sa mga setting ng telepono.",
+   "voiceLoad": "Hindi masimulan ang pagkilala. Pakisubukang muli.",
+   "voiceUseSystem": "Gamitin ang pagkilala ng system",
+   "voiceErr": "Mali",
+   "voiceDone": "Tapos na",
+   "tileErr": "mga mali",
+   "tileTime": "oras",
+   "tileHints": "mga pahiwatig",
+   "repeat": "Balik-aral",
+   "asrLog": "Log ng pagkilala",
+   "asrCopy": "Kopyahin",
+   "modelTitle": "Tumpak na pagkilala ng pagbigkas",
+   "modelSub": "Modelo ng Quran, 60 MB. Gumagana offline",
+   "modelDownload": "I-download",
+   "modelCancel": "Kanselahin",
+   "modelDelete": "Burahin",
+   "modelReady": "Naka-install ang modelo",
+   "modelError": "Hindi na-download. Suriin ang iyong koneksyon",
+   "surahOf": "Surah {n} sa {t}",
+   "pageOf": "Pahina {p} sa {n}",
+   "voiceNoNet": "Walang internet. I-download ang modelo ng Quran sa Mga setting: gumagana ito offline.",
+   "reciteClose": "Isara",
+   "hint_read": "Bigkasin nang malakas",
+   "hint_readSub": "Nakatago ang teksto. Lumilitaw ang mga salita habang binibigkas mo ang mga ito.",
+   "hint_hint": "I-tap ang numero ng isang talata",
+   "hint_hintSub": "Pahiwatig: saglit na ipapakita ang susunod na salita.",
+   "hint_err": "Mali: ulitin ang talata",
+   "hint_errSub": "Muling itatago ang talata. Bigkasin ito mula sa simula.",
+   "hint_start": "Simulan"
+  },
+  "rate": {
+   "title": "I-rate ang Qurb app",
+   "cancel": "Kanselahin"
+  },
+  "deen": {
+   "addError": "Hindi angkop ang file. Pumili ng MP3, M4A o WAV hanggang 30 MB",
+   "appNews": "Balita ng app",
+   "azanLow": "Adhan",
+   "azanVoice": "Boses ng adhan",
+   "azkarAfter": "Adhkar pagkatapos ng dasal",
+   "azkarBig": "Buong screen",
+   "azkarClose": "Isara",
+   "azkarOfDay": "Dhikr ng araw",
+   "azkarSmall": "Paliitin",
+   "azkarVoice": "Boses ng adhkar",
+   "before": "Paalalahanan ako bago",
+   "categories": "Mga kategorya",
+   "chooseCityHint": "Piliin ang lungsod para makita ang oras",
+   "city": "Lungsod",
+   "cityAuto": "Awtomatikong tukuyin",
+   "cityAutoSub": "Mula sa lokasyon ng telepono",
+   "cityFind": "Awtomatikong tukuyin",
+   "cityLocating": "Tinutukoy…",
+   "cityNone": "Walang napiling lungsod",
+   "clear": "I-clear",
+   "copied": "Nakopya",
+   "date": "Petsa",
+   "dayFew": "araw",
+   "dayMany": "araw",
+   "dayOne": "araw",
+   "day_memo": "Paggunita",
+   "day_must": "Obligado",
+   "day_want": "Inirerekomenda",
+   "days": "Mahahalagang araw",
+   "daysHint": "Kinalkula ang mga petsa. Maaaring mag-iba nang isa o dalawang araw ang inanunsyong araw",
+   "days_fast": "Pag-aayuno",
+   "days_holiday": "Mga pista",
+   "days_special": "Espesyal",
+   "done": "Nabasa na",
+   "duaOfDay": "Dua ng araw",
+   "duaVoice": "Boses ng dua",
+   "favs": "Mga bookmark",
+   "find_all": "Lahat",
+   "find_azkar": "Adhkar",
+   "find_dua": "Dua",
+   "find_name": "99 Pangalan ni Allah",
+   "find_surah": "Mga surah",
+   "fixMin": "Pagsasaayos, minuto",
+   "fixReset": "Magsimula muli",
+   "fullMeaning": "Buong kahulugan",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Itago ang salin",
+   "high": "Patakaran sa matataas na latitud",
+   "high_auto": "Awtomatiko",
+   "high_auto_s": "",
+   "high_middle": "Hatinggabi",
+   "high_middle_s": "",
+   "high_seventh": "Ikapitong bahagi ng gabi",
+   "high_seventh_s": "",
+   "hijri": "Muh|Safar|Rabi I|Rabi II|Jum I|Jum II|Rajab|Shaban|Ramadan|Shawwal|Dhul-Q|Dhul-H",
+   "holyDo": "Ano ang gagawin",
+   "holyText": "Tingnan kung ano ang gagawin sa araw na ito. Makikita mo ito mamaya sa Balita",
+   "holyToday": "Ngayong araw",
+   "hourShort": "o",
+   "iqMin": "Iqamah pagkatapos ng adhan, minuto",
+   "iqVoice": "Boses ng iqamah",
+   "iqamahLow": "Iqamah",
+   "iqamahName": "Iqamah",
+   "jumaIn": "Jumu'ah:",
+   "jumaToday": "Jumu'ah: ngayong araw",
+   "jumaTomorrow": "Jumu'ah: bukas",
+   "kind_azkar": "Adhkar",
+   "kind_dua": "Dua",
+   "kind_name": "99 Pangalan ni Allah",
+   "kind_surah": "Mga surah",
+   "listen": "Makinig",
+   "madhab": "Madhhab (oras ng Asr)",
+   "madhabHanafi": "Hanafi",
+   "madhabOther": "Iba pa",
+   "md": "{m} {d}",
+   "method": "Paraan ng pagkalkula",
+   "minShort": "min",
+   "minus": "−",
+   "modeOff": "Naka-off",
+   "modeSound": "Tunog",
+   "modeVibrate": "Pag-vibrate",
+   "months": "Enero|Pebrero|Marso|Abril|Mayo|Hunyo|Hulyo|Agosto|Setyembre|Oktubre|Nobyembre|Disyembre",
+   "monthsOf": "Enero|Pebrero|Marso|Abril|Mayo|Hunyo|Hulyo|Agosto|Setyembre|Oktubre|Nobyembre|Disyembre",
+   "monthsShort": "Ene|Peb|Mar|Abr|May|Hun|Hul|Ago|Set|Okt|Nob|Dis",
+   "n_azkar": "Adhkar",
+   "n_azkar_s": "Listahan sa gitna ng screen",
+   "n_dua": "Dua pagkatapos ng adhan",
+   "n_dua_s": "5 segundo pagkatapos ng adhan",
+   "n_wake": "Gisingin ako sa Fajr",
+   "n_wake_s": "Parang alarm, kahit naka-silent",
+   "nameOfDay": "Pangalan ng araw",
+   "names": "99 Pangalan ni Allah",
+   "navNames": "99 Pangalan",
+   "needCity": "Walang lungsod, hindi tutunog ang adhan. I-tap para tukuyin",
+   "news": "Balita",
+   "noCity": "Wala pa ang lungsod na ito. Piliin ang pinakamalapit na malaking lungsod",
+   "noFavAzkar": "Wala pang laman dito",
+   "noFavs": "Wala pang laman dito",
+   "noSignIn": "Hindi pa available ang pag-sign in sa Google",
+   "nothing": "Walang nakita",
+   "now": "ngayon",
+   "ntfAzkarBody": "I-tap para buksan ang listahan",
+   "ntfDuaBody": "Basahin ang dua pagkatapos ng adhan",
+   "ntfDuaTitle": "Dua pagkatapos ng adhan",
+   "ntfIqBody": "Oras nang tumayo para magdasal",
+   "ntfPrayBody": "Oras na ng pagdarasal",
+   "ntfWakeBody": "Oras ng Fajr. Mas mabuti ang dasal kaysa tulog",
+   "off": "Naka-off",
+   "pdfError": "Hindi magawa ang PDF",
+   "pdf_print": "I-print",
+   "pdf_save": "I-download",
+   "pdf_share": "Ibahagi",
+   "permExact": "Payagan ang eksaktong alarm para nasa oras ang adhan",
+   "permNotify": "Naka-block ang mga notification. I-tap para payagan",
+   "placeTitle": "Lokasyon",
+   "place_denied": "Walang access sa lokasyon. Payagan ito sa settings",
+   "place_none": "Hindi makita ang lokasyon. Subukan mamaya",
+   "place_off": "Naka-off ang lokasyon. I-on ito at subukan muli",
+   "play": "Makinig",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Oras ng pagdarasal",
+   "prayTimesMenu": "Oras ng pagdarasal",
+   "prayers": "Fajr,Dhuhr,Asr,Maghrib,Isha",
+   "qibla": "Kompas ng qibla",
+   "refresh": "I-refresh",
+   "remTitle": "Mga paalala",
+   "reset": "Magsimula muli",
+   "savedAzkar": "Mga bookmark",
+   "savedDua": "Mga bookmark",
+   "savedPdf": "Na-save ang PDF sa Downloads",
+   "scheduleView": "Estilo ng iskedyul",
+   "search": "Maghanap",
+   "searchCity": "Maghanap ng lungsod",
+   "searchDua": "Maghanap",
+   "searchHint": "Maghanap",
+   "searchName": "Maghanap ng pangalan",
+   "set_pray": "Dasal",
+   "set_sound": "Tunog",
+   "set_view": "Hitsura",
+   "showTr": "Ipakita ang salin",
+   "soundOwn": "Iyong file",
+   "startApp": "Magsimula",
+   "stop": "Itigil",
+   "sunrise": "Pagsikat ng araw",
+   "surahOfDay": "Surah ng araw",
+   "tab_month": "Buwan",
+   "tab_week": "Linggo",
+   "tab_year": "Taon",
+   "thisWeek": "Ngayong linggo",
+   "timeFormat": "Format ng oras",
+   "today": "ngayong araw",
+   "trLoading": "Nilo-load ang salin…",
+   "trOffline": "Walang internet: hindi na-load ang salin",
+   "trRetry": "Hindi na-load ang salin. I-tap para ulitin",
+   "tzHint": "",
+   "untilIqamah": "Iqamah:",
+   "untilNext": "Oras ng pagdarasal",
+   "vAdd": "Idagdag ang iyo",
+   "vBuiltIn": "Kasama sa app",
+   "vDownload": "I-download",
+   "vError": "Hindi na-download. Suriin ang iyong koneksyon",
+   "vNet": "Hindi na-download",
+   "vRemove": "Burahin",
+   "vSaved": "Na-download",
+   "viewCards": "Mga card",
+   "viewList": "Listahan",
+   "volAzan": "Adhan",
+   "volDua": "Dua",
+   "volHint": "100% ang lakas ng notification ng telepono",
+   "volRem": "Paalala",
+   "volTitle": "Lakas ng tunog",
+   "weekdays": "Lun|Mar|Miy|Huw|Biy|Sab|Lin",
+   "whatToDo": "Ano ang gagawin",
+   "wall": "Wallpaper",
+   "wall_none": "Wala",
+   "wall_lights": "Mga ilaw",
+   "wall_clouds": "Mga ulap",
+   "wall_stars": "Mga bituin",
+   "wall_rain": "Ulan",
+   "wall_snow": "Niyebe",
+   "wall_net": "Network",
+   "wall_auto": "Nagbabago",
+   "wall_auto_s": "Bagong wallpaper sa tuwing bubuksan ang app",
+   "n_screen": "Paano ipapakita ang adhan",
+   "n_screen_s": "Bumubukas kapag naka-lock ang telepono. Volume sa mga button sa gilid",
+   "permFull": "Para lumabas ang screen ng adhan sa naka-lock na telepono, payagan ang full-screen na notification. I-tap dito",
+   "azanOff": "Patayin",
+   "n_show_n": "Notification",
+   "n_show_a": "Parang alarm",
+   "m_mwl": "Muslim World League",
+   "m_karachi": "Karachi",
+   "m_egypt": "Ehipto",
+   "m_makkah": "Umm al-Qura, Makkah",
+   "m_isna": "Hilagang Amerika (ISNA)",
+   "m_russia": "Russia (16° / 15°)"
+  },
+  "holy": {
+   "fitr.todo": "Pay zakat al-fitr before the Eid prayer.\nDo ghusl and put on your best clean clothes.\nBefore the prayer eat an odd number of dates or something sweet.\nGo to the Eid prayer saying takbir on the way.\nGreet your family, visit relatives, make peace with those you have quarrelled with.\nFasting on this day is not allowed.",
+   "adha.todo": "Do ghusl and put on your best clean clothes.\nIt is better not to eat before the Eid prayer.\nGo to the Eid prayer saying takbir aloud.\nAfter the prayer offer the qurban if you are able.\nShare the meat: for yourself, your relatives and those in need.\nFasting on this day is not allowed.",
+   "tashriq.todo": "Days of eating, drinking and remembering Allah — fasting is not allowed.\nAfter every obligatory prayer say the takbir at-tashriq.\nThe qurban can be offered until sunset on the third day of Eid.",
+   "lastten.todo": "Seek the Night of Decree, especially in the odd nights.\nStand in night prayers and read the Quran.\nSay the dua: “Allahumma innaka ‘afuwwun tuhibbul-‘afwa fa‘fu ‘anni”.\nPerform i‘tikaf in the mosque if you are able.\nGive more sadaqah.",
+   "dhulhijja.todo": "The best days of the year: more good deeds, dhikr and sadaqah.\nFast on these days, especially on the Day of Arafah.\nSay takbir, tahlil and tahmid often.\nWhoever intends to offer qurban should not cut hair or nails until the qurban.",
+   "shaban.todo": "The Prophet ﷺ fasted in Sha‘ban more than in other months.\nMake up missed fasts of Ramadan.\nPrepare for Ramadan: read more Quran and make dua.",
+   "ramadan.todo": "Fast every day from dawn to sunset.\nMake the intention to fast at night, eat suhur before dawn.\nBreak the fast right after sunset, preferably with dates or water.\nPray tarawih, read the Quran.\nGuard your tongue and deeds, give more sadaqah.",
+   "white.todo": "Recommended fast on the 13th, 14th and 15th of the lunar month.\nThree days of fasting every month are like fasting the whole year.",
+   "shawwal.todo": "Fast six days in the month of Shawwal after Eid.\nIn a row or separately, until the end of Shawwal.\nRamadan and six days of Shawwal are like fasting the whole year.",
+   "arafah.todo": "Fast if you are not on Hajj: the fast expiates the sins of the past and the coming year.\nMake more dua — the best dua is the dua on the Day of Arafah.\nStart the takbir at-tashriq from the Fajr prayer.",
+   "ashura.todo": "Fast on this day: the fast expiates the sins of the past year.\nIt is recommended to add a fast on the 9th or 11th of Muharram.\nBe more generous to your family.",
+   "monday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "thursday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "fitr": "Eid al-Fitr",
+   "adha": "Eid al-Adha",
+   "tashriq": "Mga araw ng Tashriq",
+   "lastten": "Huling 10 gabi",
+   "dhulhijja": "10 araw ng Dhul-Hijjah",
+   "shaban": "Simula ng Shaban",
+   "ramadan": "Simula ng Ramadan",
+   "white": "Mga puting araw",
+   "shawwal": "6 araw ng Shawwal",
+   "arafah": "Araw ng Arafah",
+   "ashura": "Araw ng Ashura",
+   "monday": "Ayuno tuwing Lunes",
+   "thursday": "Ayuno tuwing Huwebes"
+  },
+  "allah": {
+   "n1": "The Most Gracious",
+   "n2": "The Most Merciful",
+   "n3": "The King",
+   "n4": "The Most Holy",
+   "n5": "The Source of Peace",
+   "n6": "The Giver of Security",
+   "n7": "The Guardian",
+   "n8": "The Almighty",
+   "n9": "The Compeller",
+   "n10": "The Supreme in Greatness",
+   "n11": "The Creator",
+   "n12": "The Maker",
+   "n13": "The Fashioner",
+   "n14": "The Ever-Forgiving",
+   "n15": "The All-Subduer",
+   "n16": "The Bestower",
+   "n17": "The Provider",
+   "n18": "The Opener, the Judge",
+   "n19": "The All-Knowing",
+   "n20": "The Withholder",
+   "n21": "The Extender",
+   "n22": "The Abaser",
+   "n23": "The Exalter",
+   "n24": "The Giver of Honour",
+   "n25": "The Giver of Dishonour",
+   "n26": "The All-Hearing",
+   "n27": "The All-Seeing",
+   "n28": "The Judge",
+   "n29": "The Just",
+   "n30": "The Subtle, the Kind",
+   "n31": "The All-Aware",
+   "n32": "The Forbearing",
+   "n33": "The Magnificent",
+   "n34": "The All-Forgiving",
+   "n35": "The Appreciative",
+   "n36": "The Most High",
+   "n37": "The Most Great",
+   "n38": "The Preserver",
+   "n39": "The Sustainer",
+   "n40": "The Reckoner",
+   "n41": "The Majestic",
+   "n42": "The Generous",
+   "n43": "The Watchful",
+   "n44": "The Responsive",
+   "n45": "The All-Encompassing",
+   "n46": "The All-Wise",
+   "n47": "The Loving",
+   "n48": "The Glorious",
+   "n49": "The Resurrector",
+   "n50": "The Witness",
+   "n51": "The Truth",
+   "n52": "The Trustee",
+   "n53": "The Most Strong",
+   "n54": "The Firm",
+   "n55": "The Protecting Friend",
+   "n56": "The Praiseworthy",
+   "n57": "The Accounter",
+   "n58": "The Originator",
+   "n59": "The Restorer",
+   "n60": "The Giver of Life",
+   "n61": "The Bringer of Death",
+   "n62": "The Ever-Living",
+   "n63": "The Self-Subsisting Sustainer",
+   "n64": "The Self-Sufficient Finder",
+   "n65": "The Noble",
+   "n66": "The One",
+   "n67": "The Unique",
+   "n68": "The Eternal Refuge",
+   "n69": "The Able",
+   "n70": "The All-Powerful",
+   "n71": "The Expediter",
+   "n72": "The Delayer",
+   "n73": "The First",
+   "n74": "The Last",
+   "n75": "The Manifest",
+   "n76": "The Hidden",
+   "n77": "The Governor",
+   "n78": "The Most Exalted",
+   "n79": "The Source of Goodness",
+   "n80": "The Accepter of Repentance",
+   "n81": "The Avenger",
+   "n82": "The Pardoner",
+   "n83": "The Most Kind",
+   "n84": "Owner of All Sovereignty",
+   "n85": "Owner of Majesty and Honour",
+   "n86": "The Equitable",
+   "n87": "The Gatherer",
+   "n88": "The Self-Sufficient",
+   "n89": "The Enricher",
+   "n90": "The Preventer",
+   "n91": "The Creator of Harm",
+   "n92": "The Creator of Good",
+   "n93": "The Light",
+   "n94": "The Guide",
+   "n95": "The Incomparable Originator",
+   "n96": "The Everlasting",
+   "n97": "The Inheritor",
+   "n98": "The Guide to the Right Path",
+   "n99": "The Most Patient",
+   "x1": "Tinutukoy ng pangalang ito ang lawak ng awa ni Allah na sumasaklaw sa Kanyang mga nilikha.",
+   "x2": "Tinutukoy ng pangalang ito ang awa ni Allah sa Kanyang mga alipin. Sa awa Niya, ginagabayan Niya sila at tinutulungang sumunod sa Kanya.",
+   "x3": "Kay Allah ang paghahari sa lahat. Ang buong sangnilikha ay nasa ilalim ng Kanyang pamamahala.",
+   "x4": "Malaya si Allah sa anumang kakulangan at karapat-dapat na dakilain.",
+   "x5": "Malaya si Allah sa anumang kapintasan sa Kanyang sarili, mga katangian, at mga gawa.",
+   "x6": "Isa sa mga kahulugan nito ay ligtas ang mga nilikha sa kawalang-katarungan mula sa Kanya. Walang inaapi si Allah.",
+   "x7": "Binabantayan ni Allah ang Kanyang mga nilikha at saksi Siya sa kanilang mga gawa.",
+   "x8": "Taglay ni Allah ang ganap na kapangyarihan. Walang makadadaig sa Kanya.",
+   "x9": "Ang lahat ng nilikha ay sakop ng kapangyarihan ni Allah, at inaalalayan Niya ang mga nanghihina.",
+   "x10": "Kay Allah ang kadakilaan at karangalan. Malaya Siya sa kakulangan at kawalang-katarungan.",
+   "src1": "Pinagmulan: Ibn Baz, paliwanag sa Kitab at-Tawhid",
+   "src2": "Pinagmulan: Ibn Kathir at as-Saadi, tafsir ng 59:23"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

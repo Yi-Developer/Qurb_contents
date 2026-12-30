@@ -1,0 +1,1161 @@
+{
+ "groups": {
+  "app": {
+   "search": "スーラを検索…",
+   "prev": "‹  前へ",
+   "next": "次へ  ›",
+   "surah": "スーラ",
+   "ayah": "節",
+   "settings": "設定",
+   "showTranslation": "翻訳を表示",
+   "showTranslit": "発音表記を表示",
+   "arFontSize": "アラビア語の文字サイズ",
+   "trFontSize": "翻訳の文字サイズ",
+   "translitSize": "発音表記のサイズ",
+   "white": "白",
+   "appLang": "アプリの言語",
+   "done": "完了",
+   "notes": "メモ",
+   "noNotes": "メモはまだありません",
+   "offlineReady": "ダウンロード済み · オフラインで利用可能",
+   "offlineDelete": "削除",
+   "offlineError": "ダウンロードに失敗しました。インターネット接続を確認してください。",
+   "ayahOne": "節",
+   "ayahFew": "節",
+   "ayahMany": "節",
+   "pluralRule": "none",
+   "contactDev": "開発者に連絡",
+   "contactMail": "メール",
+   "contactTelegram": "テレグラム",
+   "jumuahLater": "あとで",
+   "jumuahRead": "読む",
+   "emailCopied": "メールアドレスをコピーしました",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "クルアーン",
+   "hUnit": "時間",
+   "minUnit": "分",
+   "jumuahPopText": "カハフ章を読む時間です",
+   "rateApp": "アプリを評価",
+   "aiCardOpen": "開く",
+   "guestTitle": "アカウントにログイン",
+   "guestSub": "失わないために：",
+   "guestBm": "すべての端末でブックマーク",
+   "guestMp3": "お気に入りの朗誦者と章",
+   "guestProgress": "読書の進み具合",
+   "guestAi": "AIアシスタントの登録が可能に",
+   "jumuahPopTitle": "ジュムア！",
+   "favAdded": "ブックマークに追加しました",
+   "favRemoved": "ブックマークから削除しました",
+   "dlDone": "ダウンロード完了：{name}",
+   "dlStarted": "ダウンロード開始：{n}",
+   "deletedN": "削除しました：{n}"
+  },
+  "place": {
+   "Мекканская": "マッカ",
+   "Мединская": "マディーナ"
+  },
+  "reader": {
+   "note": "メモ",
+   "copy": "コピー",
+   "audio": "音声",
+   "noteAdded": "メモを追加しました",
+   "noteRemoved": "メモを削除しました",
+   "copied": "節をコピーしました",
+   "notReady": "このスーラは準備中です",
+   "ayahBg": "節の背景",
+   "bg_white": "白",
+   "bg_sepia": "セピア",
+   "bg_grey": "グレー",
+   "bg_night": "夜",
+   "bg_black": "黒",
+   "allSurahs": "すべてのスーラ",
+   "bookmarks": "ブックマーク",
+   "empty": "まだ何もありません",
+   "auto": "自動",
+   "close": "閉じる",
+   "whole": "連続",
+   "byPages": "ページごと",
+   "quranFull": "クルアーン全文",
+   "translationMode": "翻訳",
+   "mode": "モード",
+   "pages": "ページ",
+   "font": "フォント",
+   "reciter": "朗誦者",
+   "all": "すべて",
+   "ready": "準備完了",
+   "continue": "続きを読む",
+   "startReading": "読み始める",
+   "bookmarksLow": "ブックマーク",
+   "preparing": "準備中",
+   "home": "ホーム",
+   "audioError": "音声を読み込めませんでした",
+   "aaDownloadQ": "この朗誦者の全節の音声をダウンロードしますか？多くの容量を使います。",
+   "aaDeleteQ": "この朗誦者のダウンロード済みの節の音声を削除しますか？",
+   "aaError": "音声をダウンロードできませんでした。接続を確認してください。",
+   "aaOffline": "オフライン",
+   "copiedShort": "コピーしました",
+   "hintAyah": "節番号をタップ",
+   "hintAyahSub": "ブックマーク、コピー、音声"
+  },
+  "ai_chat": {
+   "left": "今日の残りの質問：{n}",
+   "hint": "質問する",
+   "choose": "この節の何を説明しますか？",
+   "c_tafsir": "タフスィール",
+   "c_tajwid": "タジュウィード",
+   "q_tajwid": "この節をタジュウィードの規則に従って分析してください。どの規則が、どの単語に現れ、どのように正しく読むかを示してください。",
+   "q_explain": "信頼できるタフスィールに基づいてこの節の意味を説明し、根拠とした出典を挙げてください。",
+   "c_explain": "節を説明",
+   "c_context": "文脈",
+   "c_surah": "このスーラについて",
+   "c_themes": "主なテーマ",
+   "needPremium": "AIアシスタントはプレミアムの機能です",
+   "subscribe": "登録する",
+   "copy": "コピー",
+   "copied": "コピーしました",
+   "error": "回答を取得できませんでした。もう一度お試しください。",
+   "leftShort": "残り：{n}",
+   "history": "履歴",
+   "backToChat": "チャット",
+   "newChat": "新しいチャット",
+   "noChats": "保存したチャットはまだありません",
+   "expand": "全画面",
+   "collapse": "折りたたむ",
+   "ayahWord": "節",
+   "aiNote": "AIは誤ることがあります。タフスィールを確かめ、学者に相談してください。"
+  },
+  "ai_history": {
+   "history": "履歴",
+   "bills": "領収書",
+   "deleteAll": "すべて削除",
+   "deleteAllText": "質問の履歴をすべて削除しますか？この操作は取り消せません。",
+   "emptyHistory": "AIへの質問はまだありません",
+   "emptyBills": "支払いはまだありません",
+   "paid": "支払い済み",
+   "managePlay": "Google Play で管理"
+  },
+  "mp3": {
+   "reciters": "朗誦者",
+   "all": "すべて",
+   "listen": "スーラを聴く",
+   "pickSurah": "下からスーラを選んでください",
+   "notAvailable": "この朗誦者にはありません",
+   "loading": "朗誦者を読み込み中…",
+   "playError": "音声を再生できませんでした",
+   "retry": "再試行",
+   "searchReciter": "朗誦者を検索",
+   "shuffle": "シャッフル",
+   "repeat": "スーラをリピート",
+   "download": "ダウンロード",
+   "downloadError": "スーラをダウンロードできませんでした",
+   "deleteDownload": "ダウンロードしたスーラをこの端末から削除しますか？",
+   "delete": "削除",
+   "cancel": "キャンセル",
+   "surahsShort": "スーラ",
+   "reciter": "朗誦者",
+   "surahs": "スーラ",
+   "downloadAllQ": "この朗誦者のすべてのスーラをダウンロードしますか？多くの容量を使います。",
+   "deleteAllQ": "この朗誦者のダウンロード済みスーラを削除しますか？",
+   "size": "サイズ",
+   "allSurahsN": "すべてのスーラ",
+   "left": "残りのダウンロード",
+   "sizeUnknown": "サイズを取得できませんでした",
+   "noNet": "インターネットに接続されていません",
+   "noNetHint": "オフラインではダウンロード済みのスーラのみ利用できます",
+   "more": "その他"
+  },
+  "premium": {
+   "title": "AIアシスタント付きプレミアム",
+   "perDay": "1日の質問数",
+   "period": "期間",
+   "p_day": "1日",
+   "p_week": "1週間",
+   "p_2weeks": "2週間",
+   "p_month": "1か月",
+   "p_6months": "6か月",
+   "p_year": "1年",
+   "per_week": "週あたり",
+   "per_month": "月あたり",
+   "per_6months": "6か月あたり",
+   "per_year": "年あたり",
+   "total": "合計 {n} 問 · 100問あたり {p}",
+   "buy": "{p} で入手",
+   "renew": "自動的に更新されます。Google Play でいつでも解約できます。",
+   "pending": "支払いを処理中です。プレミアムは自動的に有効になります。",
+   "notDone": "購入が完了していません",
+   "forAccount": "プレミアムは次のアカウントに紐づけられます：",
+   "transferTitle": "定期購入は別のアカウントにあります",
+   "transferText": "この定期購入は支払い済みですが、アプリの別のアカウントに紐づけられています。プレミアムを現在のアカウントに移しますか？もう一方のアカウントではAIアシスタントが無効になります。",
+   "transferYes": "移す",
+   "transferNo": "キャンセル",
+   "linkHere": "このアカウントに紐づける",
+   "subscribed": "登録済み",
+   "alreadyOwned": "このプランはすでにお持ちです"
+  },
+  "profile": {
+   "signIn": "ログイン",
+   "profile": "プロフィール",
+   "guestTitle": "ログインしていません",
+   "aiTitle": "AIアシスタント",
+   "aiSub": "節と単語についての解説と回答",
+   "cancelSub": "定期購入を解約",
+   "deleteProfile": "プロフィールを削除",
+   "deleteQ": "プロフィールを削除しますか？",
+   "cancelSubQ": "定期購入を解約しますか？",
+   "keepSub": "続ける",
+   "toCancel": "はい、解約します",
+   "cancel": "戻る",
+   "delete": "削除",
+   "signOut": "ログアウト",
+   "subBlockTitle": "先に定期購入を解約してください",
+   "subBlockText": "自動更新されるプレミアムの定期購入があります。アカウントを削除しても解約にはならず、Google Play の請求は続きます。Google Play で定期購入を解約してから、アカウントを削除してください。",
+   "delWillTitle": "完全に削除されるもの：",
+   "delBookmarks": "ブックマーク",
+   "delProgress": "読書の進み具合",
+   "delAiHistory": "AIの履歴",
+   "delSubNote": "Google Play の定期購入はこれでは解約されません。",
+   "subNextTitle": "この後の流れ：",
+   "subOpensPlay": "Google Play が開きます",
+   "subWorksUntil": "プレミアムは期間の終わりまで使えます",
+   "subNoCharges": "新たな請求はありません"
+  },
+  "onboarding": {
+   "lang": "言語",
+   "terms": "続行すると、利用規約とプライバシーポリシーに同意したことになります",
+   "soon": "Google でのログインは近日対応予定です",
+   "netError": "インターネットに接続されていません。言語をダウンロードできませんでした。接続してもう一度お試しください",
+   "retry": "再試行",
+   "loading": "言語を読み込み中…",
+   "failed": "ログインに失敗しました。もう一度お試しください",
+   "offTitle": "オフライン用にすべてダウンロードしますか？",
+   "offText": "選んだ言語のテキストが端末に保存されます。あとで設定の言語選択からダウンロードすることもできます。",
+   "offNow": "ダウンロード中…"
+  },
+  "legal": {
+   "terms": "利用規約",
+   "privacy": "プライバシー",
+   "offline": "読み込めませんでした。インターネット接続を確認して、もう一度お試しください。"
+  },
+  "recite": {
+   "mode_voice": "暗誦",
+   "voiceTap": "タップして朗誦",
+   "voiceListening": "聞いています",
+   "voiceLoading": "モデルを読み込み中…",
+   "voiceNoStt": "音声認識を利用できません。下のモデルをダウンロードしてください。",
+   "voiceNoArabic": "アラビア語の音声入力がインストールされていません。下のモデルをダウンロードしてください。",
+   "voiceMic": "マイクへのアクセスがありません。端末の設定で許可してください。",
+   "voiceLoad": "認識を開始できませんでした。もう一度お試しください。",
+   "voiceUseSystem": "システムの認識を使う",
+   "voiceErr": "間違い",
+   "voiceDone": "完了",
+   "tileErr": "間違い",
+   "tileTime": "時間",
+   "tileHints": "ヒント",
+   "repeat": "復習",
+   "asrLog": "認識ログ",
+   "asrCopy": "コピー",
+   "modelTitle": "朗誦の正確な認識",
+   "modelSub": "クルアーン用モデル、60 MB。オフラインで動作します",
+   "modelDownload": "ダウンロード",
+   "modelCancel": "キャンセル",
+   "modelDelete": "削除",
+   "modelReady": "モデルをインストールしました",
+   "modelError": "ダウンロードに失敗しました。接続を確認してください",
+   "surahOf": "スーラ {n} / {t}",
+   "pageOf": "ページ {p} / {n}",
+   "voiceNoNet": "インターネットに接続されていません。設定でクルアーン用モデルをダウンロードしてください。オフラインで動作します。",
+   "reciteClose": "閉じる",
+   "hint_read": "声に出して朗誦",
+   "hint_readSub": "本文は隠れています。朗誦すると単語が現れます。",
+   "hint_hint": "節番号をタップ",
+   "hint_hintSub": "ヒント：次の単語が一瞬表示されます。",
+   "hint_err": "間違い：その節をもう一度",
+   "hint_errSub": "節がもう一度隠れます。最初から朗誦してください。",
+   "hint_start": "開始"
+  },
+  "rate": {
+   "title": "アプリ「Qurb」を評価",
+   "cancel": "キャンセル"
+  },
+  "deen": {
+   "addError": "このファイルは使えません。30MBまでのMP3、M4A、WAVを選んでください",
+   "appNews": "アプリのお知らせ",
+   "azanLow": "アザーン",
+   "azanVoice": "アザーンの声",
+   "azkarAfter": "礼拝後のズィクル",
+   "azkarBig": "全画面",
+   "azkarClose": "閉じる",
+   "azkarOfDay": "今日のズィクル",
+   "azkarSmall": "折りたたむ",
+   "azkarVoice": "ズィクルの声",
+   "before": "事前に知らせる",
+   "categories": "カテゴリ",
+   "chooseCityHint": "時刻を見るには都市を選択してください",
+   "city": "都市",
+   "cityAuto": "自動で検出",
+   "cityAutoSub": "端末の位置情報から",
+   "cityFind": "自動で検出",
+   "cityLocating": "検出中…",
+   "cityNone": "都市が未選択です",
+   "clear": "消去",
+   "copied": "コピーしました",
+   "date": "日付",
+   "dayFew": "日",
+   "dayMany": "日",
+   "dayOne": "日",
+   "day_memo": "記念",
+   "day_must": "義務",
+   "day_want": "推奨",
+   "days": "大切な日",
+   "daysHint": "日付は計算によるものです。発表される日は1〜2日異なる場合があります",
+   "days_fast": "断食",
+   "days_holiday": "祭日",
+   "days_special": "特別な日",
+   "done": "読了",
+   "duaOfDay": "今日のドゥアー",
+   "duaVoice": "ドゥアーの声",
+   "favs": "ブックマーク",
+   "find_all": "すべて",
+   "find_azkar": "ズィクル",
+   "find_dua": "ドゥアー",
+   "find_name": "アッラーの99の御名",
+   "find_surah": "スーラ",
+   "fixMin": "調整(分)",
+   "fixReset": "最初から",
+   "fullMeaning": "詳しい意味",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "翻訳を隠す",
+   "high": "高緯度の規則",
+   "high_auto": "自動",
+   "high_auto_s": "",
+   "high_middle": "夜の中間",
+   "high_middle_s": "",
+   "high_seventh": "夜の7分の1",
+   "high_seventh_s": "",
+   "hijri": "ムハッラム|サファル|ラビー1|ラビー2|ジュマーダー1|ジュマーダー2|ラジャブ|シャアバーン|ラマダーン|シャウワール|ズルカアダ|ズルヒッジャ",
+   "holyDo": "すること",
+   "holyText": "この日にすることをご覧ください。後でニュースでも見られます",
+   "holyToday": "今日",
+   "hourShort": "時間",
+   "iqMin": "アザーン後のイカーマ(分)",
+   "iqVoice": "イカーマの声",
+   "iqamahLow": "イカーマ",
+   "iqamahName": "イカーマ",
+   "jumaIn": "ジュムア:",
+   "jumaToday": "ジュムア: 今日",
+   "jumaTomorrow": "ジュムア: 明日",
+   "kind_azkar": "ズィクル",
+   "kind_dua": "ドゥアー",
+   "kind_name": "アッラーの99の御名",
+   "kind_surah": "スーラ",
+   "listen": "聞く",
+   "madhab": "学派(アスルの時刻)",
+   "madhabHanafi": "ハナフィー",
+   "madhabOther": "その他",
+   "md": "{m}{d}日",
+   "method": "計算方法",
+   "minShort": "分",
+   "minus": "−",
+   "modeOff": "オフ",
+   "modeSound": "音",
+   "modeVibrate": "振動",
+   "months": "1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月",
+   "monthsOf": "1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月",
+   "monthsShort": "1月|2月|3月|4月|5月|6月|7月|8月|9月|10月|11月|12月",
+   "n_azkar": "ズィクル",
+   "n_azkar_s": "画面中央に一覧を表示",
+   "n_dua": "アザーン後のドゥアー",
+   "n_dua_s": "アザーンの5秒後",
+   "n_wake": "ファジュルに起こす",
+   "n_wake_s": "アラームのように、マナーモードでも鳴ります",
+   "nameOfDay": "今日の御名",
+   "names": "アッラーの99の御名",
+   "navNames": "99 御名",
+   "needCity": "都市が不明なためアザーンは鳴りません。タップして検出",
+   "news": "ニュース",
+   "noCity": "この都市はまだありません。最寄りの大都市を選んでください",
+   "noFavAzkar": "まだ何もありません",
+   "noFavs": "まだ何もありません",
+   "noSignIn": "Googleログインはまだ利用できません",
+   "nothing": "見つかりません",
+   "now": "現在",
+   "ntfAzkarBody": "タップして一覧を開く",
+   "ntfDuaBody": "アザーン後のドゥアーを唱えましょう",
+   "ntfDuaTitle": "アザーン後のドゥアー",
+   "ntfIqBody": "礼拝に立つ時間です",
+   "ntfPrayBody": "礼拝の時間です",
+   "ntfWakeBody": "ファジュルの時間。礼拝は眠りに勝る",
+   "off": "オフ",
+   "pdfError": "PDFを作成できませんでした",
+   "pdf_print": "印刷",
+   "pdf_save": "ダウンロード",
+   "pdf_share": "共有",
+   "permExact": "時間どおりに鳴らすため、正確なアラームを許可してください",
+   "permNotify": "通知がブロックされています。タップして許可",
+   "placeTitle": "位置",
+   "place_denied": "位置情報の許可がありません。端末の設定で許可してください",
+   "place_none": "位置を特定できません。後でお試しください",
+   "place_off": "位置情報がオフです。オンにして再試行してください",
+   "play": "聞く",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "礼拝時刻",
+   "prayTimesMenu": "礼拝時刻",
+   "prayers": "ファジュル,ズフル,アスル,マグリブ,イシャー",
+   "qibla": "キブラコンパス",
+   "refresh": "更新",
+   "remTitle": "リマインダー",
+   "reset": "最初から",
+   "savedAzkar": "ブックマーク",
+   "savedDua": "ブックマーク",
+   "savedPdf": "PDFをダウンロードに保存しました",
+   "scheduleView": "時刻表の表示",
+   "search": "検索",
+   "searchCity": "都市を検索",
+   "searchDua": "検索",
+   "searchHint": "検索",
+   "searchName": "御名を検索",
+   "set_pray": "礼拝",
+   "set_sound": "音",
+   "set_view": "表示",
+   "showTr": "翻訳を表示",
+   "soundOwn": "自分のファイル",
+   "startApp": "始める",
+   "stop": "停止",
+   "sunrise": "日の出",
+   "surahOfDay": "今日のスーラ",
+   "tab_month": "1か月",
+   "tab_week": "1週間",
+   "tab_year": "1年",
+   "thisWeek": "今週",
+   "timeFormat": "時刻の形式",
+   "today": "今日",
+   "trLoading": "翻訳を読み込み中…",
+   "trOffline": "インターネット未接続:翻訳を読み込めません",
+   "trRetry": "翻訳を読み込めません。タップして再試行",
+   "tzHint": "",
+   "untilIqamah": "イカーマ:",
+   "untilNext": "礼拝時刻",
+   "vAdd": "自分の音声を追加",
+   "vBuiltIn": "アプリ内蔵",
+   "vDownload": "ダウンロード",
+   "vError": "ダウンロードに失敗しました。接続を確認してください",
+   "vNet": "未ダウンロード",
+   "vRemove": "削除",
+   "vSaved": "ダウンロード済み",
+   "viewCards": "カード",
+   "viewList": "リスト",
+   "volAzan": "アザーン",
+   "volDua": "ドゥアー",
+   "volHint": "100%は端末の通知音量です",
+   "volRem": "リマインダー",
+   "volTitle": "音量",
+   "weekdays": "月|火|水|木|金|土|日",
+   "whatToDo": "すること",
+   "wall": "壁紙",
+   "wall_none": "なし",
+   "wall_lights": "光",
+   "wall_clouds": "雲",
+   "wall_stars": "星",
+   "wall_rain": "雨",
+   "wall_snow": "雪",
+   "wall_net": "ネットワーク",
+   "wall_auto": "おまかせ",
+   "wall_auto_s": "アプリを開くたびに次の壁紙に変わります",
+   "n_screen": "アザーンの表示方法",
+   "n_screen_s": "端末のロック中に開きます。音量は側面のボタンで調整",
+   "permFull": "ロック中にアザーン画面を表示するには、全画面通知を許可してください。ここをタップ",
+   "azanOff": "止める",
+   "n_show_n": "通知",
+   "n_show_a": "アラームのように",
+   "m_mwl": "世界ムスリム連盟",
+   "m_karachi": "カラチ",
+   "m_egypt": "エジプト",
+   "m_makkah": "ウンム・アル＝クラー（マッカ）",
+   "m_isna": "北アメリカ（ISNA）",
+   "m_russia": "ロシア（16° / 15°）"
+  },
+  "holy": {
+   "fitr": "イード・アル=フィトル",
+   "fitr.todo": "イードの礼拝前にザカート・アル＝フィトルを支払う。\nグスルをし、最良の清潔な服を着る。\n礼拝の前に奇数個のナツメヤシか甘いものを食べる。\nイードの礼拝へ向かう道中でタクビールを唱える。\n家族を祝い、親族を訪ね、仲たがいした人と和解する。\nこの日の断食は禁止されています。",
+   "adha": "イード・アル=アドハー",
+   "adha.todo": "グスルをし、最良の清潔な服を着る。\nイードの礼拝の前は食べない方がよい。\nイードの礼拝へ向かい、声に出してタクビールを唱える。\n礼拝の後、可能なら犠牲を捧げる。\n肉を分ける：自分、親族、困っている人へ。\nこの日の断食は禁止されています。",
+   "tashriq": "タシュリークの日",
+   "tashriq.todo": "飲食とアッラーを念じる日々 — 断食は禁止。\n義務の礼拝の後ごとにタクビール・タシュリークを唱える。\n犠牲はイード3日目の日没まで捧げられる。",
+   "lastten": "ラマダーン最後の10夜",
+   "lastten.todo": "御力の夜（ライラトゥル・カドル）を求める。特に奇数の夜に。\n夜の礼拝に立ち、クルアーンを読む。\nドゥアを唱える：「アッラーフンマ・インナカ・アフウゥン・トゥヒッブル・アフワ・ファアフ・アンニー」。\n可能ならモスクでイウティカーフをする。\nより多く施しをする。",
+   "dhulhijja": "ズー・アル=ヒッジャ最初の10日",
+   "dhulhijja.todo": "一年で最良の日々：善行、ズィクル、施しをより多く。\nこれらの日に断食する。特にアラファの日に。\nタクビール、タフリール、タフミードを多く唱える。\n犠牲を捧げる人は、犠牲までの間、髪や爪を切らない。",
+   "shaban": "シャアバーンの始まり",
+   "shaban.todo": "預言者ﷺはシャアバーン月に他の月より多く断食した。\nラマダンで欠かした断食を補う。\nラマダンに備える：クルアーンを多く読み、ドゥアをする。",
+   "ramadan": "ラマダーンの始まり",
+   "ramadan.todo": "毎日夜明けから日没まで断食する。\n夜のうちに断食の意図を立て、夜明け前にスフールを食べる。\n日没後すぐに断食を解く。ナツメヤシか水がよい。\nタラーウィーフの礼拝をし、クルアーンを読む。\n言葉と行いに気をつけ、より多く施しをする。",
+   "white": "白い日",
+   "white.todo": "太陰月の13・14・15日の推奨される断食。\n毎月3日間の断食は、一年中断食したのと同じ。",
+   "shawwal": "シャウワールの6日断食",
+   "shawwal.todo": "イードの後、シャウワール月に6日間断食する。\n連続でも分けてもよい。シャウワール月末まで。\nラマダンとシャウワールの6日間は、一年中断食したのと同じ。",
+   "arafah": "アラファの日",
+   "arafah.todo": "ハッジに参加していない人は断食を：前年と翌年の罪が贖われる。\nより多くドゥアをする — 最良のドゥアはアラファの日のドゥア。\nファジュルの礼拝からタクビール・タシュリークを始める。",
+   "ashura": "アーシューラー",
+   "ashura.todo": "この日に断食する：前年の罪が贖われる。\nムハッラム月9日または11日の断食も加えるのが望ましい。\n家族にいっそう寛大に。",
+   "monday": "月曜の断食",
+   "monday.todo": "断食する\nクルアーンを読む\nズィクルをする\nできればドゥアーとサダカを忘れずに",
+   "thursday": "木曜の断食",
+   "thursday.todo": "断食する\nクルアーンを読む\nズィクルをする\nできればドゥアーとサダカを忘れずに"
+  },
+  "allah": {
+   "n1": "慈悲あまねき御方",
+   "x1": "その慈悲は万物を包む",
+   "n2": "特に慈悲深き御方",
+   "x2": "来世で信者に特別な慈悲を授ける",
+   "n3": "王",
+   "x3": "万物の所有者にして主権者",
+   "n4": "至聖なる御方",
+   "x4": "あらゆる欠点から清浄な御方",
+   "n5": "平安の源",
+   "x5": "あらゆる欠陥から免れた御方",
+   "n6": "安寧を与える御方",
+   "x6": "しもべに安全を授ける",
+   "n7": "守護者",
+   "x7": "万物を見守り保つ御方",
+   "n8": "偉力ある御方",
+   "x8": "何ものにも打ち負かされない",
+   "n9": "強制者",
+   "x9": "その意志が万物に貫かれる御方",
+   "n10": "至高者",
+   "x10": "すべての偉大さを備える御方",
+   "n11": "創造者",
+   "x11": "無から万物を創り出す御方",
+   "n12": "形成者",
+   "x12": "創造物を調和のうちに生み出す御方",
+   "n13": "形を与える御方",
+   "x13": "各創造物に姿を授ける",
+   "n14": "度々赦す御方",
+   "x14": "罪を繰り返し赦す",
+   "n15": "制圧者",
+   "x15": "力で万物を従わせる御方",
+   "n16": "授与者",
+   "x16": "見返りなく惜しみなく与える",
+   "n17": "糧を与える御方",
+   "x17": "万物に糧を授ける",
+   "n18": "開く御方",
+   "x18": "善きものの門を開く",
+   "n19": "全知者",
+   "x19": "すべてを知る御方",
+   "n20": "引き締める御方",
+   "x20": "英知により糧を抑える",
+   "n21": "押し広げる御方",
+   "x21": "望む者に糧を広げる",
+   "n22": "引き下げる御方",
+   "x22": "望む者の地位を下げる",
+   "n23": "引き上げる御方",
+   "x23": "望む者の地位を高める",
+   "n24": "栄誉を与える御方",
+   "x24": "望む者に栄誉を授ける",
+   "n25": "辱める御方",
+   "x25": "望む者を屈辱に陥れる",
+   "n26": "すべてを聞く御方",
+   "n27": "すべてを見る御方",
+   "n28": "裁定者",
+   "x28": "しもべの間を裁く御方",
+   "n29": "公正なる御方",
+   "x29": "誰をも不当に扱わない",
+   "n30": "優しき御方",
+   "x30": "しもべに細やかに恵み深い",
+   "n31": "通暁する御方",
+   "x31": "万事の内奥を知る",
+   "n32": "寛容なる御方",
+   "x32": "罰を急がない",
+   "n33": "偉大なる御方",
+   "x33": "威厳と荘厳の主",
+   "n34": "赦す御方",
+   "x34": "すべての罪を赦す",
+   "n35": "感謝に報いる御方",
+   "x35": "僅かな善に多く報いる",
+   "n36": "至高者",
+   "x36": "すべての上にある御方",
+   "n37": "至大なる御方",
+   "x37": "比類なき偉大さの主",
+   "n38": "守る御方",
+   "x38": "万物を保ち守る",
+   "n39": "養う御方",
+   "x39": "すべての生き物を養う",
+   "n40": "清算する御方",
+   "x40": "しもべを清算に呼び、すべてに足りる",
+   "n41": "荘厳なる御方",
+   "x41": "威厳と偉大さの主",
+   "n42": "寛大なる御方",
+   "x42": "求められずとも与える",
+   "n43": "監視する御方",
+   "x43": "すべての行いを見守る",
+   "n44": "応える御方",
+   "x44": "祈りに応える",
+   "n45": "広大なる御方",
+   "x45": "知識と慈悲が万物に及ぶ",
+   "n46": "英明なる御方",
+   "x46": "万事を完全に定める",
+   "n47": "愛深き御方",
+   "x47": "信仰あるしもべを愛する",
+   "n48": "栄光ある御方",
+   "x48": "威厳と寛恕の主",
+   "n49": "復活させる御方",
+   "x49": "審判の日に死者を蘇らせる",
+   "n50": "証人",
+   "x50": "すべてに立ち会う御方",
+   "n51": "真実",
+   "x51": "変わらず実在する御方",
+   "n52": "受託者",
+   "x52": "すべての事が委ねられる御方",
+   "n53": "強き御方",
+   "x53": "完全な力の主",
+   "n54": "堅固なる御方",
+   "x54": "揺らがぬ力の主",
+   "n55": "庇護者",
+   "x55": "しもべの事を司る御方",
+   "n56": "称賛に値する御方",
+   "n57": "計数する御方",
+   "x57": "すべてを数え尽くす",
+   "n58": "創始する御方",
+   "x58": "前例なく創造を始める",
+   "n59": "再生する御方",
+   "x59": "滅した後に再び蘇らせる",
+   "n60": "生命を与える御方",
+   "x60": "死者を生かす",
+   "n61": "死を与える御方",
+   "x61": "生ある者に死を定める",
+   "n62": "永生なる御方",
+   "x62": "決して死なない",
+   "n63": "自立にして万有を保つ御方",
+   "n64": "見出す御方",
+   "x64": "何ものも逃さない",
+   "n65": "至高に栄えある御方",
+   "x65": "寛大さと栄光の主",
+   "n66": "唯一者",
+   "x66": "並ぶものなき御方",
+   "n67": "独一者",
+   "x67": "比類なき御方",
+   "n68": "自存者",
+   "x68": "万物が依り頼む御方",
+   "n69": "全能者",
+   "x69": "すべてをなし得る御方",
+   "n70": "力満ちる御方",
+   "x70": "完全な力の主",
+   "n71": "進める御方",
+   "x71": "望む者を先んじさせる",
+   "n72": "遅らせる御方",
+   "x72": "望む者を後にする",
+   "n73": "最初者",
+   "x73": "何ものより先に在る御方",
+   "n74": "最後者",
+   "x74": "何ものより後に残る御方",
+   "n75": "顕現者",
+   "x75": "すべての上に明らかな御方",
+   "n76": "内奥者",
+   "x76": "何よりも近き御方",
+   "n77": "統治者",
+   "x77": "万有を治める御方",
+   "n78": "至高超越者",
+   "x78": "あらゆる欠点を超える",
+   "n79": "慈愛の源",
+   "x79": "しもべに善を行き渡らせる",
+   "n80": "悔悟を受け入れる御方",
+   "n81": "報復する御方",
+   "x81": "罪人に報いる",
+   "n82": "寛恕する御方",
+   "x82": "罪を消し去る",
+   "n83": "慈愛深き御方",
+   "x83": "極めて憐れみ深い",
+   "n84": "王権の所有者",
+   "x84": "思いのままに統べる御方",
+   "n85": "威厳と恩寵の主",
+   "n86": "公平なる御方",
+   "x86": "その裁きに公正な御方",
+   "n87": "集める御方",
+   "x87": "審判の日に万物を集める",
+   "n88": "富める御方",
+   "x88": "何ものをも必要としない",
+   "n89": "富ませる御方",
+   "x89": "望む者を豊かにする",
+   "n90": "妨げる御方",
+   "x90": "望むものを留める",
+   "n91": "害を定める御方",
+   "x91": "英知により望む者に害を与える",
+   "n92": "益を与える御方",
+   "x92": "望む者に益を与える",
+   "n93": "光",
+   "x93": "天地を照らす御方",
+   "n94": "導く御方",
+   "x94": "しもべを正道に導く",
+   "n95": "比類なき創始者",
+   "x95": "前例なく創造する",
+   "n96": "永遠者",
+   "x96": "万物が滅びても残る御方",
+   "n97": "継承者",
+   "x97": "万物の真の所有者として残る",
+   "n98": "正導者",
+   "x98": "万事を最善の結末へ導く",
+   "n99": "忍耐強き御方",
+   "x99": "罰を急がない"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,1164 @@
+{
+ "groups": {
+  "app": {
+   "search": "Surani qidirish…",
+   "prev": "‹  Oldingi",
+   "next": "Keyingi  ›",
+   "surah": "SURA",
+   "ayah": "Oyat",
+   "settings": "Sozlamalar",
+   "showTranslation": "Tarjimani koʻrsatish",
+   "showTranslit": "Transkripsiyani koʻrsatish",
+   "arFontSize": "Arabcha shrift oʻlchami",
+   "trFontSize": "Tarjima shrifti oʻlchami",
+   "translitSize": "Transkripsiya oʻlchami",
+   "white": "Oq",
+   "appLang": "Ilova tili",
+   "done": "Tayyor",
+   "notes": "Qaydlar",
+   "noNotes": "Hozircha qaydlar yoʻq",
+   "offlineReady": "Yuklab olingan · internetsiz ishlaydi",
+   "offlineDelete": "Oʻchirish",
+   "offlineError": "Yuklab boʻlmadi. Internetni tekshiring.",
+   "ayahOne": "oyat",
+   "ayahFew": "oyat",
+   "ayahMany": "oyat",
+   "pluralRule": "none",
+   "contactDev": "Dasturchi bilan bogʻlanish",
+   "contactMail": "Pochta",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Keyinroq",
+   "jumuahRead": "O'qish",
+   "emailCopied": "Pochta nusxalandi",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Qurʼon",
+   "hUnit": "soat",
+   "minUnit": "daq",
+   "jumuahPopText": "Kahf surasini oʻqish vaqti",
+   "rateApp": "Ilovani baholash",
+   "aiCardOpen": "Ochish",
+   "guestTitle": "Akkauntga kiring",
+   "guestSub": "Yoʻqotmaslik uchun:",
+   "guestBm": "Barcha qurilmalarda xatchoʻplar",
+   "guestMp3": "Sevimli qorilar va suralar",
+   "guestProgress": "Oʻqish jarayoni",
+   "guestAi": "SI-yordamchiga obuna boʻlish imkoni",
+   "jumuahPopTitle": "Juma!",
+   "favAdded": "Xatchoʻplarga qoʻshildi",
+   "favRemoved": "Xatchoʻplardan olib tashlandi",
+   "dlDone": "Yuklab olindi: {name}",
+   "dlStarted": "Yuklab olish boshlandi: {n}",
+   "deletedN": "Oʻchirildi: {n}"
+  },
+  "place": {
+   "Мекканская": "Makka",
+   "Мединская": "Madina"
+  },
+  "reader": {
+   "note": "Qayd",
+   "copy": "Nusxalash",
+   "audio": "Audio",
+   "noteAdded": "Qayd qoʻshildi",
+   "noteRemoved": "Qayd oʻchirildi",
+   "copied": "Oyat nusxalandi",
+   "notReady": "Bu sura tahlili tayyorlanmoqda",
+   "ayahBg": "Oyatlar foni",
+   "bg_white": "Oq",
+   "bg_sepia": "Sepiya",
+   "bg_grey": "Kulrang",
+   "bg_night": "Tun",
+   "bg_black": "Qora",
+   "allSurahs": "Barcha suralar",
+   "bookmarks": "Xatchoʻplar",
+   "empty": "Hozircha boʻsh",
+   "auto": "Avto",
+   "close": "Yopish",
+   "whole": "Toʻliq",
+   "byPages": "Sahifalab",
+   "quranFull": "Toʻliq Qurʼon",
+   "translationMode": "Tarjima",
+   "mode": "Rejim",
+   "pages": "Sahifalar",
+   "font": "Shrift",
+   "reciter": "Qori",
+   "all": "Hammasi",
+   "ready": "Tayyorlari",
+   "continue": "Oʻqishni davom ettirish",
+   "startReading": "Oʻqishni boshlash",
+   "bookmarksLow": "Xatchoʻplar",
+   "preparing": "Tahlil tayyorlanmoqda",
+   "home": "Bosh sahifa",
+   "audioError": "Audioni yuklab boʻlmadi",
+   "aaDownloadQ": "Bu qorining barcha oyatlari audiosini yuklab olasizmi? Bu koʻp joy egallaydi.",
+   "aaDeleteQ": "Bu qorining yuklab olingan oyatlar audiosi oʻchirilsinmi?",
+   "aaError": "Audioni yuklab boʻlmadi. Internetni tekshiring.",
+   "aaOffline": "oflayn",
+   "copiedShort": "Nusxalandi",
+   "hintAyah": "Oyat raqamini bosing",
+   "hintAyahSub": "Xatchoʻp, nusxa, audio"
+  },
+  "ai_chat": {
+   "left": "Bugun {n} ta savol qoldi",
+   "hint": "Soʻrash",
+   "choose": "Bu oyatda nimani tushuntiray?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajvid",
+   "q_tajwid": "Bu oyatni tajvid qoidalari boʻyicha tahlil qil: bu yerda qaysi qoidalar uchraydi, qaysi soʻzlarda va qanday toʻgʻri oʻqiladi.",
+   "q_explain": "Bu oyatning maʼnosini ishonchli tafsirlar asosida tushuntir va qaysi manbalarga tayanayotganingni koʻrsat.",
+   "c_explain": "Oyatni tushuntir",
+   "c_context": "Kontekst",
+   "c_surah": "Sura haqida qisqacha",
+   "c_themes": "Asosiy mavzular",
+   "needPremium": "Sunʼiy intellekt yordamchisi Premiumda mavjud",
+   "subscribe": "Rasmiylashtirish",
+   "copy": "Nusxalash",
+   "copied": "Nusxalandi",
+   "error": "Javob olib boʻlmadi. Qayta urinib koʻring.",
+   "leftShort": "Qoldi: {n}",
+   "history": "Tarix",
+   "backToChat": "Chat",
+   "newChat": "Yangi chat",
+   "noChats": "Hozircha saqlangan chatlar yoʻq",
+   "expand": "Toʻliq ekran",
+   "collapse": "Yigʻish",
+   "ayahWord": "oyat",
+   "aiNote": "Sunʼiy intellekt xato qilishi mumkin. Javobni tafsirdan tekshiring va olimdan soʻrang."
+  },
+  "ai_history": {
+   "history": "Tarix",
+   "bills": "Toʻlovlar",
+   "deleteAll": "Hammasini oʻchirish",
+   "deleteAllText": "Soʻrovlar tarixini butunlay oʻchirasizmi? Bu amalni bekor qilib boʻlmaydi.",
+   "emptyHistory": "Hozircha sunʼiy intellektga soʻrovlar yoʻq",
+   "emptyBills": "Hozircha toʻlovlar yoʻq",
+   "paid": "Toʻlangan",
+   "managePlay": "Google Playda boshqarish"
+  },
+  "mp3": {
+   "reciters": "Qorilar",
+   "all": "Hammasi",
+   "listen": "Suralarni tinglash",
+   "pickSurah": "Quyidan surani tanlang",
+   "notAvailable": "Bu qorida yoʻq",
+   "loading": "Qorilar yuklanmoqda…",
+   "playError": "Audioni yoqib boʻlmadi",
+   "retry": "Qayta urinish",
+   "searchReciter": "Qorini qidirish",
+   "shuffle": "Tasodifiy tartib",
+   "repeat": "Surani takrorlash",
+   "download": "Yuklab olish",
+   "downloadError": "Surani yuklab boʻlmadi",
+   "deleteDownload": "Yuklab olingan sura telefondan oʻchirilsinmi?",
+   "delete": "Oʻchirish",
+   "cancel": "Bekor qilish",
+   "surahsShort": "ta sura",
+   "reciter": "Qori",
+   "surahs": "Suralar",
+   "downloadAllQ": "Bu qorining barcha suralarini yuklab olasizmi? Bu koʻp joy egallaydi.",
+   "deleteAllQ": "Bu qorining yuklab olingan suralari oʻchirilsinmi?",
+   "size": "Hajmi",
+   "allSurahsN": "Barcha suralar",
+   "left": "Yuklab olish qoldi",
+   "sizeUnknown": "Hajmini aniqlab boʻlmadi",
+   "noNet": "Tarmoq yoʻq",
+   "noNetHint": "Internetsiz faqat yuklab olingan suralar mavjud",
+   "more": "Yana"
+  },
+  "premium": {
+   "title": "Sunʼiy intellekt yordamchili Premium",
+   "perDay": "Kuniga savollar",
+   "period": "MUDDAT",
+   "p_day": "Kun",
+   "p_week": "Hafta",
+   "p_2weeks": "2 hafta",
+   "p_month": "Oy",
+   "p_6months": "6 oy",
+   "p_year": "Yil",
+   "per_week": "haftasiga",
+   "per_month": "oyiga",
+   "per_6months": "6 oy uchun",
+   "per_year": "yiliga",
+   "total": "Jami {n} ta savol · 100 ta savol uchun {p}",
+   "buy": "{p} evaziga rasmiylashtirish",
+   "renew": "Obuna avtomatik ravishda uzaytiriladi. Uni istalgan vaqtda Google Playda bekor qilish mumkin.",
+   "pending": "Toʻlov ishlanmoqda. Premium avtomatik ravishda yoqiladi.",
+   "notDone": "Xarid yakunlanmadi",
+   "forAccount": "Premium quyidagi hisobga rasmiylashtiriladi:",
+   "transferTitle": "Obuna boshqa hisobda",
+   "transferText": "Bu obuna toʻlangan, lekin ilovaning boshqa hisobiga bogʻlangan. Premiumni joriy hisobga oʻtkazasizmi? Boshqa hisobda sunʼiy intellekt yordamchisi oʻchadi.",
+   "transferYes": "Oʻtkazish",
+   "transferNo": "Bekor qilish",
+   "linkHere": "Shu hisobga ulash",
+   "subscribed": "Rasmiylashtirilgan",
+   "alreadyOwned": "Bu tarif allaqachon rasmiylashtirilgan"
+  },
+  "profile": {
+   "signIn": "Kirish",
+   "profile": "Profil",
+   "guestTitle": "Siz tizimga kirmagansiz",
+   "aiTitle": "Sunʼiy intellekt yordamchisi",
+   "aiSub": "Oyatlar va soʻzlar boʻyicha tushuntirishlar va javoblar",
+   "cancelSub": "Obunani bekor qilish",
+   "deleteProfile": "Profilni oʻchirish",
+   "deleteQ": "Profil oʻchirilsinmi?",
+   "cancelSubQ": "Obuna bekor qilinsinmi?",
+   "keepSub": "Qoldirish",
+   "toCancel": "Ha, bekor qilish",
+   "cancel": "Bekor qilish",
+   "delete": "Oʻchirish",
+   "signOut": "Hisobdan chiqish",
+   "subBlockTitle": "Avval obunani bekor qiling",
+   "subBlockText": "Sizda avtomatik uzaytiriladigan Premium obunasi bor. Hisobni oʻchirish uni bekor qilmaydi — Google Play toʻlovni yechishda davom etadi. Obunani Google Playda bekor qiling, shundan keyin hisobni oʻchirish mumkin boʻladi.",
+   "delWillTitle": "Butunlay o‘chiriladi:",
+   "delBookmarks": "Xatcho‘plar",
+   "delProgress": "O‘qish jarayoni",
+   "delAiHistory": "SI tarixi",
+   "delSubNote": "Google Play obunasi bu bilan bekor qilinmaydi.",
+   "subNextTitle": "Keyin nima bo‘ladi:",
+   "subOpensPlay": "Google Play ochiladi",
+   "subWorksUntil": "Premium davr oxirigacha ishlaydi",
+   "subNoCharges": "Yangi to‘lov olinmaydi"
+  },
+  "onboarding": {
+   "lang": "TIL",
+   "terms": "Davom etib, Shartlar va Maxfiylik siyosatini qabul qilasiz",
+   "soon": "Google orqali kirish tez orada qoʻshiladi",
+   "netError": "Internet yoʻq. Til yuklanmadi — ulanib, qayta urinib koʻring",
+   "retry": "Qayta urinish",
+   "loading": "Til yuklanmoqda…",
+   "failed": "Kirib boʻlmadi. Qayta urinib koʻring",
+   "offTitle": "Internetsiz oʻqish uchun hammasini yuklab olasizmi?",
+   "offText": "Tilingizdagi matnlar telefonda qoladi. Buni keyinroq ham sozlamalardagi til tanlashdan qilish mumkin.",
+   "offNow": "Yuklab olinmoqda…"
+  },
+  "legal": {
+   "terms": "Shartlar",
+   "privacy": "Maxfiylik",
+   "offline": "Yuklab boʻlmadi. Internetni tekshirib, qayta urinib koʻring."
+  },
+  "recite": {
+   "mode_voice": "Yoddan",
+   "voiceTap": "Bosing va oʻqing",
+   "voiceListening": "Tinglayapman",
+   "voiceLoading": "Model yuklanmoqda…",
+   "voiceNoStt": "Nutqni aniqlash mavjud emas. Quyidagi modelni yuklab oling.",
+   "voiceNoArabic": "Telefonda ovozli kiritish uchun arab tili yoʻq. Quyidagi modelni yuklab oling.",
+   "voiceMic": "Mikrofonga ruxsat yoʻq. Telefon sozlamalarida ruxsat bering.",
+   "voiceLoad": "Aniqlashni ishga tushirib boʻlmadi. Qayta urinib koʻring.",
+   "voiceUseSystem": "Tizim aniqlashidan foydalanish",
+   "voiceErr": "Xato",
+   "voiceDone": "Oʻqildi",
+   "tileErr": "xato",
+   "tileTime": "vaqt",
+   "tileHints": "yordam",
+   "repeat": "Takrorlash",
+   "asrLog": "Aniqlash jurnali",
+   "asrCopy": "Nusxalash",
+   "modelTitle": "Oʻqishni aniq tanish",
+   "modelSub": "Qurʼon uchun model, 60 MB. Internetsiz ishlaydi",
+   "modelDownload": "Yuklash",
+   "modelCancel": "Bekor qilish",
+   "modelDelete": "Oʻchirish",
+   "modelReady": "Model oʻrnatildi",
+   "modelError": "Yuklab boʻlmadi. Internetni tekshiring",
+   "surahOf": "Sura {n} / {t}",
+   "pageOf": "Sahifa {p} / {n}",
+   "voiceNoNet": "Internet yoʻq. Sozlamalarda Qurʼon modelini yuklang — u internetsiz ishlaydi.",
+   "reciteClose": "Yopish",
+   "hint_read": "Ovoz chiqarib oʻqing",
+   "hint_readSub": "Matn yashirilgan. Soʻzlar oʻqiganingiz sari chiqadi.",
+   "hint_hint": "Oyat raqamini bosing",
+   "hint_hintSub": "Yordam: keyingi soʻz bir lahzaga koʻrinadi.",
+   "hint_err": "Xato — oyat boshidan",
+   "hint_errSub": "Oyat soʻzlari yana yashiriladi — boshidan oʻqing.",
+   "hint_start": "Boshlash"
+  },
+  "rate": {
+   "title": "Qurb ilovasini baholang",
+   "cancel": "Bekor qilish"
+  },
+  "deen": {
+   "addError": "Bu fayl mos kelmadi. 30 MB gacha MP3, M4A yoki WAV tanlang",
+   "appNews": "Ilova yangiliklari",
+   "azanLow": "Azon",
+   "azanVoice": "Azon ovozi",
+   "azkarAfter": "Namozdan keyingi azkorlar",
+   "azkarBig": "Toʻliq ekran",
+   "azkarClose": "Yopish",
+   "azkarOfDay": "Kun zikri",
+   "azkarSmall": "Yigʻish",
+   "azkarVoice": "Azkor ovozi",
+   "before": "Oldindan eslatish",
+   "categories": "Toifalar",
+   "chooseCityHint": "Jadvalni koʻrish uchun shaharni tanlang",
+   "city": "Shahar",
+   "cityAuto": "Avtomatik aniqlash",
+   "cityAutoSub": "Telefon joylashuvi boʻyicha",
+   "cityFind": "Avtomatik aniqlash",
+   "cityLocating": "Aniqlanmoqda…",
+   "cityNone": "Shahar tanlanmagan",
+   "clear": "Tozalash",
+   "copied": "Nusxalandi",
+   "date": "Sana",
+   "dayFew": "kun",
+   "dayMany": "kun",
+   "dayOne": "kun",
+   "day_memo": "Xotirali",
+   "day_must": "Farz",
+   "day_want": "Mustahab",
+   "days": "Muhim kunlar",
+   "daysHint": "Sanalar hisoblangan. Eʼlon qilingan kun bir-ikki kunga farq qilishi mumkin",
+   "days_fast": "Roʻzalar",
+   "days_holiday": "Bayramlar",
+   "days_special": "Maxsus",
+   "done": "Oʻqildi",
+   "duaOfDay": "Kun duosi",
+   "duaVoice": "Duo ovozi",
+   "favs": "Xatchoʻplar",
+   "find_all": "Hammasi",
+   "find_azkar": "Azkorlar",
+   "find_dua": "Duo",
+   "find_name": "Allohning 99 ismi",
+   "find_surah": "Suralar",
+   "fixMin": "Tuzatish, daqiqa",
+   "fixReset": "Qaytadan boshlash",
+   "fullMeaning": "Toʻliq maʼnosi",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Tarjimani yashirish",
+   "high": "Yuqori kengliklar qoidasi",
+   "high_auto": "Avto",
+   "high_auto_s": "",
+   "high_middle": "Tun oʻrtasi",
+   "high_middle_s": "",
+   "high_seventh": "Tunning yettidan biri",
+   "high_seventh_s": "",
+   "hijri": "Muh|Safar|Rab I|Rab II|Jum I|Jum II|Rajab|Sha’bon|Ramazon|Shavvol|Zulq|Zulh",
+   "holyDo": "Nima qilish kerak",
+   "holyText": "Bu kunda nima qilish kerakligini koʻring. Keyin uni «Yangiliklar»da topasiz",
+   "holyToday": "Bugun",
+   "hourShort": "soat",
+   "iqMin": "Azondan keyin iqomat, daqiqa",
+   "iqVoice": "Iqomat ovozi",
+   "iqamahLow": "Iqomat",
+   "iqamahName": "Iqomat",
+   "jumaIn": "Juma:",
+   "jumaToday": "Juma: bugun",
+   "jumaTomorrow": "Juma: ertaga",
+   "kind_azkar": "Azkorlar",
+   "kind_dua": "Duo",
+   "kind_name": "Allohning 99 ismi",
+   "kind_surah": "Suralar",
+   "listen": "Tinglash",
+   "madhab": "Mazhab (Asr vaqti)",
+   "madhabHanafi": "Hanafiy",
+   "madhabOther": "Boshqalar",
+   "md": "{d}-{m}",
+   "method": "Hisoblash usuli",
+   "minShort": "daq",
+   "minus": "−",
+   "modeOff": "Oʻchiq",
+   "modeSound": "Ovoz",
+   "modeVibrate": "Tebranish",
+   "months": "Yanvar|Fevral|Mart|Aprel|May|Iyun|Iyul|Avgust|Sentabr|Oktabr|Noyabr|Dekabr",
+   "monthsOf": "yanvar|fevral|mart|aprel|may|iyun|iyul|avgust|sentabr|oktabr|noyabr|dekabr",
+   "monthsShort": "yan|fev|mar|apr|may|iyn|iyl|avg|sen|okt|noy|dek",
+   "n_azkar": "Azkorlar",
+   "n_azkar_s": "Ekran oʻrtasidagi roʻyxat",
+   "n_dua": "Azondan keyingi duo",
+   "n_dua_s": "Azondan 5 soniya keyin",
+   "n_wake": "Bomdodga uygʻotish",
+   "n_wake_s": "Budilnik kabi, ovozsiz rejimda ham eshitiladi",
+   "nameOfDay": "Kun ismi",
+   "names": "Allohning 99 ismi",
+   "navNames": "99 ism",
+   "needCity": "Shahar aniqlanmagan, azon chalinmaydi. Aniqlash uchun bosing",
+   "news": "Yangiliklar",
+   "noCity": "Bu shahar hali yoʻq. Eng yaqin katta shaharni tanlang",
+   "noFavAzkar": "Hozircha boʻsh",
+   "noFavs": "Hozircha boʻsh",
+   "noSignIn": "Google orqali kirish hali mavjud emas",
+   "nothing": "Hech narsa topilmadi",
+   "now": "hozir",
+   "ntfAzkarBody": "Roʻyxatni ochish uchun bosing",
+   "ntfDuaBody": "Azondan keyin oʻqiladigan duoni oʻqing",
+   "ntfDuaTitle": "Azondan keyingi duo",
+   "ntfIqBody": "Namozga turish vaqti",
+   "ntfPrayBody": "Namoz vaqti kirdi",
+   "ntfWakeBody": "Bomdod vaqti. Namoz uyqudan yaxshiroq",
+   "off": "Oʻchiq",
+   "pdfError": "PDF yaratilmadi",
+   "pdf_print": "Chop etish",
+   "pdf_save": "Yuklab olish",
+   "pdf_share": "Ulashish",
+   "permExact": "Azon oʻz vaqtida chalinishi uchun budilniklarga ruxsat bering",
+   "permNotify": "Bildirishnomalar bloklangan. Ruxsat berish uchun bosing",
+   "placeTitle": "Joylashuv",
+   "place_denied": "Joylashuvga ruxsat yoʻq. Telefon sozlamalarida ruxsat bering",
+   "place_none": "Joylashuv aniqlanmadi. Keyinroq urining",
+   "place_off": "Joylashuv oʻchirilgan. Yoqib, qayta urining",
+   "play": "Tinglash",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Namoz vaqtlari",
+   "prayTimesMenu": "Namoz vaqtlari",
+   "prayers": "Bomdod,Peshin,Asr,Shom,Xufton",
+   "qibla": "Qibla kompasi",
+   "refresh": "Yangilash",
+   "remTitle": "Eslatmalar",
+   "reset": "Qaytadan boshlash",
+   "savedAzkar": "Xatchoʻplar",
+   "savedDua": "Xatchoʻplar",
+   "savedPdf": "PDF yuklanmalarga saqlandi",
+   "scheduleView": "Jadval koʻrinishi",
+   "search": "Qidirish",
+   "searchCity": "Shahar qidirish",
+   "searchDua": "Qidirish",
+   "searchHint": "Qidirish",
+   "searchName": "Ism qidirish",
+   "set_pray": "Namoz",
+   "set_sound": "Ovoz",
+   "set_view": "Koʻrinish",
+   "showTr": "Tarjimani koʻrsatish",
+   "soundOwn": "Oʻz faylingiz",
+   "startApp": "Boshlash",
+   "stop": "Toʻxtatish",
+   "sunrise": "Quyosh chiqishi",
+   "surahOfDay": "Kun surasi",
+   "tab_month": "Oy",
+   "tab_week": "Hafta",
+   "tab_year": "Yil",
+   "thisWeek": "Bu hafta",
+   "timeFormat": "Vaqt formati",
+   "today": "bugun",
+   "trLoading": "Tarjima yuklanmoqda…",
+   "trOffline": "Internet yoʻq: tarjima yuklanmadi",
+   "trRetry": "Tarjima yuklanmadi. Qayta urinish uchun bosing",
+   "tzHint": "",
+   "untilIqamah": "Iqomat:",
+   "untilNext": "Namoz vaqtlari",
+   "vAdd": "Oʻzingiznikini qoʻshish",
+   "vBuiltIn": "Ilovada",
+   "vDownload": "Yuklab olish",
+   "vError": "Yuklab boʻlmadi. Internetni tekshiring",
+   "vNet": "Yuklab olinmagan",
+   "vRemove": "Oʻchirish",
+   "vSaved": "Yuklab olingan",
+   "viewCards": "Kartochkalar",
+   "viewList": "Roʻyxat",
+   "volAzan": "Azon",
+   "volDua": "Duo",
+   "volHint": "100 % – telefon bildirishnomalari ovozi",
+   "volRem": "Eslatma",
+   "volTitle": "Ovoz balandligi",
+   "weekdays": "Dush|Sesh|Chor|Pay|Jum|Shan|Yak",
+   "whatToDo": "Nima qilish kerak",
+   "wall": "Fon rasmi",
+   "wall_none": "Yoʻq",
+   "wall_lights": "Chiroqlar",
+   "wall_clouds": "Bulutlar",
+   "wall_stars": "Yulduzlar",
+   "wall_rain": "Yomgʻir",
+   "wall_snow": "Qor",
+   "wall_net": "Toʻr",
+   "wall_auto": "Dinamik",
+   "wall_auto_s": "Ilovaga har kirganda keyingi fon",
+   "n_screen": "Azonni qanday koʻrsatish",
+   "n_screen_s": "Telefon qulflanganda ochiladi. Ovoz – yon tugmalar bilan",
+   "permFull": "Azon ekrani qulflangan telefonda ochilishi uchun toʻliq ekranli bildirishnomalarga ruxsat bering. Shu yerni bosing",
+   "azanOff": "Oʻchirish",
+   "n_show_n": "Bildirishnoma",
+   "n_show_a": "Budilnikdek",
+   "m_mwl": "Jahon islom ligasi",
+   "m_karachi": "Karachi",
+   "m_egypt": "Misr",
+   "m_makkah": "Umm al-Quro, Makka",
+   "m_isna": "Shimoliy Amerika (ISNA)",
+   "m_russia": "Rossiya (16° / 15°)"
+  },
+  "holy": {
+   "fitr": "Ramazon hayiti",
+   "fitr.todo": "Hayit namozidan oldin fitr sadaqasini berish.\nG‘usl qilib, eng yaxshi toza kiyimni kiyish.\nNamozdan oldin toq sonli xurmo yoki shirin narsa yeyish.\nHayit namoziga borib, yo‘lda takbir aytish.\nQarindoshlarni tabriklash, yaqinlarni ziyorat qilish, arazlashganlar bilan yarashish.\nBu kuni ro‘za tutish mumkin emas.",
+   "adha": "Qurbon hayiti",
+   "adha.todo": "G‘usl qilib, eng yaxshi toza kiyimni kiyish.\nHayit namozidan oldin hech narsa yemagan ma’qul.\nHayit namoziga borib, ovoz chiqarib takbir aytish.\nNamozdan keyin imkon bo‘lsa, qurbonlik qilish.\nGo‘shtni taqsimlash: o‘zingizga, qarindoshlarga va muhtojlarga.\nBu kuni ro‘za tutish mumkin emas.",
+   "tashriq": "Tashriq kunlari",
+   "tashriq.todo": "Yeb-ichish va Allohni zikr qilish kunlari — ro‘za tutish mumkin emas.\nHar bir farz namozdan keyin tashriq takbirini aytish.\nQurbonlikni hayitning uchinchi kuni quyosh botguncha qilish mumkin.",
+   "lastten": "Ramazonning oxirgi 10 kechasi",
+   "lastten.todo": "Qadr kechasini izlash, ayniqsa toq kechalarda.\nTungi namozlarda turish, Qur’on o‘qish.\nDuo o‘qish: «Allohumma innaka ‘afuvvun tuhibbul-‘afva fa‘fu ‘anniy».\nImkon bo‘lsa, masjidda e’tikof qilish.\nKo‘proq sadaqa berish.",
+   "dhulhijja": "Zulhijjaning dastlabki 10 kuni",
+   "dhulhijja.todo": "Yilning eng yaxshi kunlari: ko‘proq solih amal, zikr va sadaqa.\nBu kunlarda ro‘za tutish, ayniqsa Arafa kuni.\nTakbir, tahlil va tahmidni ko‘p aytish.\nQurbonlik qiladigan kishi qurbonlikkacha soch va tirnoq olmasin.",
+   "shaban": "Shabon oyining boshlanishi",
+   "shaban.todo": "Payg‘ambar ﷺ sha’bon oyida boshqa oylardan ko‘ra ko‘proq ro‘za tutganlar.\nRamazonning qazo ro‘zalarini tutish.\nRamazonga tayyorlanish: ko‘proq Qur’on o‘qish va duo qilish.",
+   "ramadan": "Ramazonning boshlanishi",
+   "ramadan.todo": "Har kuni tong otgandan quyosh botguncha ro‘za tutish.\nKechasi ro‘zaga niyat qilish, tong otguncha saharlik qilish.\nQuyosh botishi bilan darhol iftor qilish, yaxshisi xurmo yoki suv bilan.\nTarovih o‘qish, Qur’on o‘qish.\nTil va amallarni asrash, ko‘proq sadaqa berish.",
+   "white": "Oq kunlar",
+   "white.todo": "Qamariy oyning 13, 14 va 15-kunlari — mustahab ro‘za.\nHar oy uch kun ro‘za — butun yil ro‘za tutgandek.",
+   "shawwal": "Shavvolning 6 kunlik roʻzasi",
+   "shawwal.todo": "Hayitdan keyin shavvol oyida olti kun ro‘za tutish.\nKetma-ket yoki alohida, shavvol oyining oxirigacha.\nRamazon va shavvolning olti kuni — butun yil ro‘za tutgandek.",
+   "arafah": "Arafa kuni",
+   "arafah.todo": "Hajda bo‘lmaganlar ro‘za tutsin: ro‘za o‘tgan va keyingi yil gunohlariga kafforat bo‘ladi.\nKo‘proq duo qilish — eng yaxshi duo Arafa kunidagi duodir.\nBomdod namozidan tashriq takbirini boshlash.",
+   "ashura": "Ashuro kuni",
+   "ashura.todo": "Bu kuni ro‘za tutish: ro‘za o‘tgan yil gunohlariga kafforat bo‘ladi.\nMuharramning 9- yoki 11-kunidagi ro‘zani qo‘shish mustahab.\nOilaga saxovatliroq bo‘lish.",
+   "monday": "Dushanba roʻzasi",
+   "monday.todo": "Roʻza tut\nQuron oʻqi\nZikr ayt\nImkon boʻlsa, duo va sadaqani unutma",
+   "thursday": "Payshanba roʻzasi",
+   "thursday.todo": "Roʻza tut\nQuron oʻqi\nZikr ayt\nImkon boʻlsa, duo va sadaqani unutma"
+  },
+  "allah": {
+   "n1": "Mehribon",
+   "x1": "Rahmati hamma narsani qamrab olgan",
+   "n2": "Rahmli",
+   "x2": "Oxiratda moʻminlarga alohida rahm koʻrsatuvchi",
+   "n3": "Podshoh",
+   "x3": "Butun borliqning egasi va hukmdori",
+   "n4": "Pok",
+   "x4": "Har qanday nuqsondan xoli",
+   "n5": "Tinchlik manbai",
+   "x5": "Har bir ayb va ofatdan salomat",
+   "n6": "Omonlik beruvchi",
+   "x6": "Bandalariga xavfsizlik ato etuvchi",
+   "n7": "Qoʻriqlovchi",
+   "x7": "Hamma narsani nazorat qilib asrovchi",
+   "n8": "Qudratli",
+   "x8": "Magʻlub etilmas, hamma narsadan ustun",
+   "n9": "Majbur qiluvchi",
+   "x9": "Irodasi butun borliqqa hokim",
+   "n10": "Ulugʻvor",
+   "x10": "Buyuklik va ulugʻlik faqat Oʻziga xos",
+   "n11": "Yaratuvchi",
+   "x11": "Hamma narsani yoʻqdan bor qiluvchi",
+   "n12": "Vujudga keltiruvchi",
+   "x12": "Yaratganlarini uygʻunlikda bor qiluvchi",
+   "n13": "Suvrat beruvchi",
+   "x13": "Har bir mavjudotga shakl beruvchi",
+   "n14": "Koʻp kechiruvchi",
+   "x14": "Gunohlarni qayta-qayta kechiruvchi",
+   "n15": "Qahr qiluvchi",
+   "x15": "Butun borliqni boʻysundiruvchi",
+   "n16": "Inʼom etuvchi",
+   "x16": "Evazsiz koʻp beruvchi",
+   "n17": "Rizq beruvchi",
+   "x17": "Butun borliqning rizqini beruvchi",
+   "n18": "Ochuvchi",
+   "x18": "Yaxshilik eshiklarini ochuvchi",
+   "n19": "Hamma narsani biluvchi",
+   "x19": "Oshkor-yashirin barchani biluvchi",
+   "n20": "Siquvchi",
+   "x20": "Hikmati ila rizqni ushlab turuvchi",
+   "n21": "Kengaytiruvchi",
+   "x21": "Xohlaganiga rizqni keng beruvchi",
+   "n22": "Pasaytiruvchi",
+   "x22": "Xohlaganining darajasini tushuruvchi",
+   "n23": "Koʻtaruvchi",
+   "x23": "Xohlaganining darajasini koʻtaruvchi",
+   "n24": "Izzat beruvchi",
+   "x24": "Xohlaganiga sharaf ato etuvchi",
+   "n25": "Xor qiluvchi",
+   "x25": "Xohlaganini zillatga soluvchi",
+   "n26": "Hamma narsani eshituvchi",
+   "n27": "Hamma narsani koʻruvchi",
+   "n28": "Hukm qiluvchi",
+   "x28": "Bandalari orasida hukm chiqaruvchi",
+   "n29": "Adolatli",
+   "x29": "Hech kimga zulm qilmaydigan",
+   "n30": "Latif",
+   "x30": "Bandalariga mehribon, eng nozik ishlarni biluvchi",
+   "n31": "Hamma narsadan ogoh",
+   "x31": "Har narsaning ich-ichini biluvchi",
+   "n32": "Halim",
+   "x32": "Jazoda shoshilmaydigan",
+   "n33": "Buyuk",
+   "x33": "Buyuklik va ulugʻlik egasi",
+   "n34": "Kechiruvchi",
+   "x34": "Barcha gunohlarni kechiruvchi",
+   "n35": "Shukrni qadrlovchi",
+   "x35": "Oz amalga koʻp mukofot beruvchi",
+   "n36": "Eng oliy",
+   "x36": "Hamma narsadan yuksak",
+   "n37": "Eng buyuk",
+   "x37": "Buyuklikda tengi yoʻq",
+   "n38": "Saqlovchi",
+   "x38": "Hamma narsani asrab-avaylovchi",
+   "n39": "Oziqlantiruvchi",
+   "x39": "Barcha jonzotni quvvatlantiruvchi",
+   "n40": "Hisob oluvchi",
+   "x40": "Bandalarini hisobga tortuvchi va hammaga yetarli",
+   "n41": "Jaloli ulugʻ",
+   "x41": "Ulugʻlik va buyuklik egasi",
+   "n42": "Karami keng",
+   "x42": "Soʻralmasdan beruvchi, saxiy",
+   "n43": "Nazoratchi",
+   "x43": "Barcha amallarni kuzatuvchi",
+   "n44": "Javob beruvchi",
+   "x44": "Duolarga javob beruvchi",
+   "n45": "Qamrab oluvchi",
+   "x45": "Ilmi va rahmati hamma narsani qamrab olgan",
+   "n46": "Hikmatli",
+   "x46": "Har ishni oʻrni bilan qiluvchi",
+   "n47": "Sevuvchi",
+   "x47": "Moʻmin bandalarini sevuvchi",
+   "n48": "Shonli",
+   "x48": "Sharaf va izzat egasi",
+   "n49": "Tiriltiruvchi",
+   "x49": "Qiyomatda oʻliklarni tiriltiruvchi",
+   "n50": "Guvoh",
+   "x50": "Hamma narsaga guvoh",
+   "n51": "Haq",
+   "x51": "Borligʻi oʻzgarmas, mutlaq haqiqiy",
+   "n52": "Vakil",
+   "x52": "Barcha ishlar Unga topshirilgan",
+   "n53": "Kuchli",
+   "x53": "Cheksiz quvvat egasi",
+   "n54": "Mustahkam",
+   "x54": "Quvvati mustahkam, sarsilmas",
+   "n55": "Homiy",
+   "x55": "Moʻminlarning ishlarini oʻz zimmasiga oluvchi",
+   "n56": "Maqtovga loyiq",
+   "x56": "Har qanday hamdu sanoga loyiq",
+   "n57": "Sanovchi",
+   "x57": "Hamma narsaning sonini biluvchi",
+   "n58": "Boshlovchi",
+   "x58": "Yaratishni namunasiz boshlagan",
+   "n59": "Qaytaruvchi",
+   "x59": "Yoʻq qilgandan soʻng qayta tiriltiruvchi",
+   "n60": "Hayot beruvchi",
+   "x60": "Oʻliklarni tiriltiruvchi",
+   "n61": "Oʻldiruvchi",
+   "x61": "Tiriklarning oʻlimini belgilovchi",
+   "n62": "Tirik",
+   "x62": "Hech qachon oʻlmaydigan, abadiy tirik",
+   "n63": "Qayyum",
+   "x63": "Oʻz-oʻzidan bor, hamma narsani tutib turuvchi",
+   "n64": "Topuvchi",
+   "x64": "Hech narsaga muhtoj boʻlmagan, xohlaganini topuvchi",
+   "n65": "Shavkatli",
+   "x65": "Qadri va karami ulugʻ",
+   "n66": "Yagona",
+   "x66": "Sherigi yoʻq",
+   "n67": "Yakka",
+   "x67": "Zotida yagona va bemisl",
+   "n68": "Samad",
+   "x68": "Hech narsaga muhtoj emas, hamma narsa Unga muhtoj",
+   "n69": "Qodir",
+   "x69": "Hamma narsaga kuchi yetuvchi",
+   "n70": "Muqtadir",
+   "x70": "Qudrati mutlaq",
+   "n71": "Oldinga oluvchi",
+   "x71": "Xohlaganini ilgari suruvchi",
+   "n72": "Keyinga qoldiruvchi",
+   "x72": "Xohlaganini orqada qoldiruvchi",
+   "n73": "Avval",
+   "x73": "Boshlanishi yoʻq, hamma narsadan oldin bor",
+   "n74": "Oxir",
+   "x74": "Oxiri yoʻq, hamma narsadan keyin qoluvchi",
+   "n75": "Zohir",
+   "x75": "Borligʻi oshkor, hamma narsadan ustun",
+   "n76": "Botin",
+   "x76": "Aql yeta olmaydigan, hamma narsaga eng yaqin",
+   "n77": "Idora qiluvchi",
+   "x77": "Butun borliqni boshqaruvchi",
+   "n78": "Eng yuksak",
+   "x78": "Har qanday nuqsondan xoli",
+   "n79": "Yaxshilik qiluvchi",
+   "x79": "Bandalariga koʻp yaxshilik va ehson qiluvchi",
+   "n80": "Tavbalarni qabul qiluvchi",
+   "x80": "Bandalarning tavbasini qabul qiluvchi",
+   "n81": "Intiqom oluvchi",
+   "x81": "Gunohkorlarni loyiq jazoga tortuvchi",
+   "n82": "Afv etuvchi",
+   "x82": "Gunohlarni oʻchiruvchi",
+   "n83": "Shafqatli",
+   "x83": "Juda mehribon, juda rahmli",
+   "n84": "Mulk egasi",
+   "x84": "Butun hukmronlikning haqiqiy egasi",
+   "n85": "Ulugʻlik va karam egasi",
+   "n86": "Insofli",
+   "x86": "Hukmida odil",
+   "n87": "Toʻplovchi",
+   "x87": "Qiyomatda barcha mavjudotni bir joyga jamlovchi",
+   "n88": "Boy",
+   "x88": "Hech narsaga muhtoj emas",
+   "n89": "Boyituvchi",
+   "x89": "Xohlaganini boyituvchi",
+   "n90": "Toʻsuvchi",
+   "x90": "Xohlaganini bermaydigan",
+   "n91": "Zarar yetkazuvchi",
+   "x91": "Hikmati ila xohlaganini sinovchi",
+   "n92": "Foyda yetkazuvchi",
+   "x92": "Xohlaganiga foyda beruvchi",
+   "n93": "Nur",
+   "x93": "Osmonlar va yerning nuri",
+   "n94": "Hidoyatga boshlovchi",
+   "x94": "Bandalarini toʻgʻri yoʻlga soluvchi",
+   "n95": "Namunasiz yaratuvchi",
+   "x95": "Bemisl va namunasiz yaratuvchi",
+   "n96": "Boqiy",
+   "x96": "Borligʻining oxiri yoʻq, abadiy qoluvchi",
+   "n97": "Voris",
+   "x97": "Hamma narsaning haqiqiy egasi boʻlib qoluvchi",
+   "n98": "Toʻgʻri yoʻlga yoʻnaltiruvchi",
+   "x98": "Barcha ishlarni eng toʻgʻri natijaga eltuvchi",
+   "n99": "Sabrli",
+   "x99": "Jazoda shoshilmaydigan"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Fotiha",
+   "Ochuvchi"
+  ],
+  "2": [
+   "Baqara",
+   "Sigir"
+  ],
+  "3": [
+   "Oli Imron",
+   "Imron oilasi"
+  ],
+  "4": [
+   "Niso",
+   "Ayollar"
+  ],
+  "5": [
+   "Moida",
+   "Dasturxon"
+  ],
+  "6": [
+   "Anʼom",
+   "Chorva hayvonlari"
+  ],
+  "7": [
+   "Aʼrof",
+   "Aʼrof"
+  ],
+  "8": [
+   "Anfol",
+   "Oʻljalar"
+  ],
+  "9": [
+   "Tavba",
+   "Tavba"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Yusuf"
+  ],
+  "13": [
+   "Raʼd",
+   "Momaqaldiroq"
+  ],
+  "14": [
+   "Ibrohim",
+   "Ibrohim"
+  ],
+  "15": [
+   "Hijr",
+   "Hijr"
+  ],
+  "16": [
+   "Nahl",
+   "Asalari"
+  ],
+  "17": [
+   "Isro",
+   "Tungi sayr"
+  ],
+  "18": [
+   "Kahf",
+   "Gʻor"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Toha",
+   "Toha"
+  ],
+  "21": [
+   "Anbiyo",
+   "Paygʻambarlar"
+  ],
+  "22": [
+   "Haj",
+   "Haj"
+  ],
+  "23": [
+   "Moʻminun",
+   "Moʻminlar"
+  ],
+  "24": [
+   "Nur",
+   "Nur"
+  ],
+  "25": [
+   "Furqon",
+   "Ajratuvchi"
+  ],
+  "26": [
+   "Shuaro",
+   "Shoirlar"
+  ],
+  "27": [
+   "Naml",
+   "Chumolilar"
+  ],
+  "28": [
+   "Qasas",
+   "Qissalar"
+  ],
+  "29": [
+   "Ankabut",
+   "Oʻrgimchak"
+  ],
+  "30": [
+   "Rum",
+   "Rumliklar"
+  ],
+  "31": [
+   "Luqmon",
+   "Luqmon"
+  ],
+  "32": [
+   "Sajda",
+   "Sajda"
+  ],
+  "33": [
+   "Ahzob",
+   "Guruhlar"
+  ],
+  "34": [
+   "Saba",
+   "Saba"
+  ],
+  "35": [
+   "Fotir",
+   "Yaratuvchi"
+  ],
+  "36": [
+   "Yosin",
+   "Yosin"
+  ],
+  "37": [
+   "Soffot",
+   "Saf tortganlar"
+  ],
+  "38": [
+   "Sod",
+   "Sod"
+  ],
+  "39": [
+   "Zumar",
+   "Toʻdalar"
+  ],
+  "40": [
+   "Gʻofir",
+   "Kechiruvchi"
+  ],
+  "41": [
+   "Fussilat",
+   "Batafsil bayon qilingan"
+  ],
+  "42": [
+   "Shuro",
+   "Maslahat"
+  ],
+  "43": [
+   "Zuxruf",
+   "Zeb-ziynat"
+  ],
+  "44": [
+   "Duxon",
+   "Tutun"
+  ],
+  "45": [
+   "Josiya",
+   "Tiz choʻkkanlar"
+  ],
+  "46": [
+   "Ahqof",
+   "Qum tepaliklari"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Fath",
+   "Gʻalaba"
+  ],
+  "49": [
+   "Hujurot",
+   "Xonalar"
+  ],
+  "50": [
+   "Qof",
+   "Qof"
+  ],
+  "51": [
+   "Zoriyot",
+   "Toʻzituvchilar"
+  ],
+  "52": [
+   "Tur",
+   "Tur togʻi"
+  ],
+  "53": [
+   "Najm",
+   "Yulduz"
+  ],
+  "54": [
+   "Qamar",
+   "Oy"
+  ],
+  "55": [
+   "Rahmon",
+   "Mehribon"
+  ],
+  "56": [
+   "Voqea",
+   "Voqea"
+  ],
+  "57": [
+   "Hadid",
+   "Temir"
+  ],
+  "58": [
+   "Mujodala",
+   "Bahslashuvchi ayol"
+  ],
+  "59": [
+   "Hashr",
+   "Toʻplanish"
+  ],
+  "60": [
+   "Mumtahana",
+   "Imtihon qilinuvchi ayol"
+  ],
+  "61": [
+   "Saff",
+   "Saf"
+  ],
+  "62": [
+   "Jumʼa",
+   "Juma"
+  ],
+  "63": [
+   "Munofiqun",
+   "Munofiqlar"
+  ],
+  "64": [
+   "Tagʻobun",
+   "Aldanish"
+  ],
+  "65": [
+   "Taloq",
+   "Ajrashish"
+  ],
+  "66": [
+   "Tahrim",
+   "Harom qilish"
+  ],
+  "67": [
+   "Mulk",
+   "Hukmronlik"
+  ],
+  "68": [
+   "Qalam",
+   "Qalam"
+  ],
+  "69": [
+   "Hoqqa",
+   "Muqarrar voqea"
+  ],
+  "70": [
+   "Maʼorij",
+   "Yuksalish yoʻllari"
+  ],
+  "71": [
+   "Nuh",
+   "Nuh"
+  ],
+  "72": [
+   "Jin",
+   "Jinlar"
+  ],
+  "73": [
+   "Muzzammil",
+   "Oʻranib olgan"
+  ],
+  "74": [
+   "Muddassir",
+   "Burkanib olgan"
+  ],
+  "75": [
+   "Qiyomat",
+   "Qiyomat"
+  ],
+  "76": [
+   "Inson",
+   "Inson"
+  ],
+  "77": [
+   "Mursalot",
+   "Yuborilganlar"
+  ],
+  "78": [
+   "Nabaʼ",
+   "Xabar"
+  ],
+  "79": [
+   "Noziʼot",
+   "Sugʻurib oluvchilar"
+  ],
+  "80": [
+   "Abasa",
+   "Qovogʻini soldi"
+  ],
+  "81": [
+   "Takvir",
+   "Oʻralish"
+  ],
+  "82": [
+   "Infitor",
+   "Yorilish"
+  ],
+  "83": [
+   "Mutoffifin",
+   "Oʻlchovda urib qoluvchilar"
+  ],
+  "84": [
+   "Inshiqoq",
+   "Yorilib ketish"
+  ],
+  "85": [
+   "Buruj",
+   "Burjlar"
+  ],
+  "86": [
+   "Toriq",
+   "Tunda keluvchi"
+  ],
+  "87": [
+   "Aʼlo",
+   "Eng oliy"
+  ],
+  "88": [
+   "Gʻoshiya",
+   "Qoplovchi"
+  ],
+  "89": [
+   "Fajr",
+   "Tong"
+  ],
+  "90": [
+   "Balad",
+   "Shahar"
+  ],
+  "91": [
+   "Shams",
+   "Quyosh"
+  ],
+  "92": [
+   "Layl",
+   "Kecha"
+  ],
+  "93": [
+   "Zuho",
+   "Choshgoh"
+  ],
+  "94": [
+   "Sharh",
+   "Koʻksni ochish"
+  ],
+  "95": [
+   "Tin",
+   "Anjir"
+  ],
+  "96": [
+   "Alaq",
+   "Laxta qon"
+  ],
+  "97": [
+   "Qadr",
+   "Qadr"
+  ],
+  "98": [
+   "Bayyina",
+   "Ochiq dalil"
+  ],
+  "99": [
+   "Zalzala",
+   "Zilzila"
+  ],
+  "100": [
+   "Odiyot",
+   "Chopqir otlar"
+  ],
+  "101": [
+   "Qoriʼa",
+   "Qattiq urilish"
+  ],
+  "102": [
+   "Takosur",
+   "Koʻpaytirish"
+  ],
+  "103": [
+   "Asr",
+   "Asr"
+  ],
+  "104": [
+   "Humaza",
+   "Gʻiybatchi"
+  ],
+  "105": [
+   "Fil",
+   "Fil"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Moʻun",
+   "Arzimas yordam"
+  ],
+  "108": [
+   "Kavsar",
+   "Kavsar"
+  ],
+  "109": [
+   "Kofirun",
+   "Kofirlar"
+  ],
+  "110": [
+   "Nasr",
+   "Yordam"
+  ],
+  "111": [
+   "Masad",
+   "Pishiq arqon"
+  ],
+  "112": [
+   "Ixlos",
+   "Ixlos"
+  ],
+  "113": [
+   "Falaq",
+   "Tong"
+  ],
+  "114": [
+   "Nos",
+   "Odamlar"
+  ]
+ }
+}

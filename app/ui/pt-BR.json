@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "Buscar surata…",
+   "prev": "‹  Anterior",
+   "next": "Próxima  ›",
+   "surah": "SURATA",
+   "ayah": "Versículo",
+   "settings": "Configurações",
+   "showTranslation": "Mostrar tradução",
+   "showTranslit": "Mostrar transcrição",
+   "arFontSize": "Tamanho da fonte árabe",
+   "trFontSize": "Tamanho da fonte da tradução",
+   "translitSize": "Tamanho da transcrição",
+   "white": "Branco",
+   "appLang": "Idioma do aplicativo",
+   "done": "Concluído",
+   "notes": "Notas",
+   "noNotes": "Ainda não há notas",
+   "offlineReady": "Baixado · disponível offline",
+   "offlineDelete": "Excluir",
+   "offlineError": "Falha no download. Verifique sua conexão com a internet.",
+   "ayahOne": "versículo",
+   "ayahFew": "versículos",
+   "ayahMany": "versículos",
+   "pluralRule": "en",
+   "contactDev": "Falar com o desenvolvedor",
+   "contactMail": "E-mail",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Mais tarde",
+   "jumuahRead": "Ler",
+   "emailCopied": "E-mail copiado",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Alcorão",
+   "hUnit": "h",
+   "minUnit": "min",
+   "jumuahPopText": "Hora de ler a surata Al-Kahf",
+   "rateApp": "Avaliar o app",
+   "aiCardOpen": "Abrir",
+   "guestTitle": "Entre na sua conta",
+   "guestSub": "Para não perder:",
+   "guestBm": "Favoritos em todos os seus aparelhos",
+   "guestMp3": "Recitadores e suratas favoritos",
+   "guestProgress": "Progresso de leitura",
+   "guestAi": "Acesso à assinatura do assistente de IA",
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Adicionado aos favoritos",
+   "favRemoved": "Removido dos favoritos",
+   "dlDone": "Baixado: {name}",
+   "dlStarted": "Download iniciado: {n}",
+   "deletedN": "Excluído: {n}"
+  },
+  "place": {
+   "Мекканская": "Meca",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Nota",
+   "copy": "Copiar",
+   "audio": "Áudio",
+   "noteAdded": "Nota adicionada",
+   "noteRemoved": "Nota removida",
+   "copied": "Versículo copiado",
+   "notReady": "Esta surata está em preparação",
+   "ayahBg": "Fundo do versículo",
+   "bg_white": "Branco",
+   "bg_sepia": "Sépia",
+   "bg_grey": "Cinza",
+   "bg_night": "Noite",
+   "bg_black": "Preto",
+   "allSurahs": "Todas as suratas",
+   "bookmarks": "Marcadores",
+   "empty": "Ainda não há nada aqui",
+   "auto": "Automático",
+   "close": "Fechar",
+   "whole": "Contínuo",
+   "byPages": "Por páginas",
+   "quranFull": "Alcorão completo",
+   "translationMode": "Tradução",
+   "mode": "Modo",
+   "pages": "Páginas",
+   "font": "Fonte",
+   "reciter": "Recitador",
+   "all": "Todas",
+   "ready": "Prontas",
+   "continue": "Continuar lendo",
+   "startReading": "Começar a ler",
+   "bookmarksLow": "Marcadores",
+   "preparing": "Em preparação",
+   "home": "Início",
+   "audioError": "Não foi possível carregar o áudio",
+   "aaDownloadQ": "Baixar o áudio de todos os versículos deste recitador? Ocupa muito espaço.",
+   "aaDeleteQ": "Excluir o áudio baixado dos versículos deste recitador?",
+   "aaError": "Não foi possível baixar o áudio. Verifique sua conexão.",
+   "aaOffline": "offline",
+   "copiedShort": "Copiado",
+   "hintAyah": "Toque no número do versículo",
+   "hintAyahSub": "Marcador, copiar, áudio"
+  },
+  "ai_chat": {
+   "left": "Perguntas restantes hoje: {n}",
+   "hint": "Perguntar",
+   "choose": "O que devo explicar neste versículo?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analise este versículo segundo as regras do tajwid: quais regras aparecem, em quais palavras e como lê-las corretamente.",
+   "q_explain": "Explique o significado deste versículo com base em tafsirs confiáveis e cite as fontes em que você se apoia.",
+   "c_explain": "Explicar o versículo",
+   "c_context": "Contexto",
+   "c_surah": "Sobre esta surata",
+   "c_themes": "Temas principais",
+   "needPremium": "O assistente de IA faz parte do Premium",
+   "subscribe": "Assinar",
+   "copy": "Copiar",
+   "copied": "Copiado",
+   "error": "Não foi possível obter uma resposta. Tente novamente.",
+   "leftShort": "Restam: {n}",
+   "history": "Histórico",
+   "backToChat": "Chat",
+   "newChat": "Novo chat",
+   "noChats": "Ainda não há chats salvos",
+   "expand": "Tela cheia",
+   "collapse": "Recolher",
+   "ayahWord": "versículo",
+   "aiNote": "A IA pode cometer erros. Consulte um tafsir e procure um sábio."
+  },
+  "ai_history": {
+   "history": "Histórico",
+   "bills": "Recibos",
+   "deleteAll": "Excluir tudo",
+   "deleteAllText": "Excluir todo o histórico de solicitações? Esta ação não pode ser desfeita.",
+   "emptyHistory": "Ainda não há solicitações à IA",
+   "emptyBills": "Ainda não há pagamentos",
+   "paid": "Pago",
+   "managePlay": "Gerenciar no Google Play"
+  },
+  "mp3": {
+   "reciters": "Recitadores",
+   "all": "Todos",
+   "listen": "Ouvir suratas",
+   "pickSurah": "Escolha uma surata abaixo",
+   "notAvailable": "Não disponível com este recitador",
+   "loading": "Carregando recitadores…",
+   "playError": "Não foi possível reproduzir o áudio",
+   "retry": "Tentar novamente",
+   "searchReciter": "Buscar recitador",
+   "shuffle": "Aleatório",
+   "repeat": "Repetir surata",
+   "download": "Baixar",
+   "downloadError": "Não foi possível baixar a surata",
+   "deleteDownload": "Remover deste telefone a surata baixada?",
+   "delete": "Remover",
+   "cancel": "Cancelar",
+   "surahsShort": "suratas",
+   "reciter": "Recitador",
+   "surahs": "Suratas",
+   "downloadAllQ": "Baixar todas as suratas deste recitador? Ocupa muito espaço.",
+   "deleteAllQ": "Excluir as suratas baixadas deste recitador?",
+   "size": "Tamanho",
+   "allSurahsN": "Todas as suratas",
+   "left": "Falta baixar",
+   "sizeUnknown": "Não foi possível obter o tamanho",
+   "noNet": "Sem conexão com a internet",
+   "noNetHint": "Offline, apenas as suratas baixadas estão disponíveis",
+   "more": "Mais"
+  },
+  "premium": {
+   "title": "Premium com assistente de IA",
+   "perDay": "Perguntas por dia",
+   "period": "PERÍODO",
+   "p_day": "Dia",
+   "p_week": "Semana",
+   "p_2weeks": "2 semanas",
+   "p_month": "Mês",
+   "p_6months": "6 meses",
+   "p_year": "Ano",
+   "per_week": "por semana",
+   "per_month": "por mês",
+   "per_6months": "por 6 meses",
+   "per_year": "por ano",
+   "total": "{n} perguntas no total · {p} a cada 100 perguntas",
+   "buy": "Obter por {p}",
+   "renew": "Renova automaticamente. Cancele quando quiser no Google Play.",
+   "pending": "O pagamento está sendo processado. O Premium será ativado automaticamente.",
+   "notDone": "Compra não concluída",
+   "forAccount": "O Premium será vinculado à conta:",
+   "transferTitle": "A assinatura está em outra conta",
+   "transferText": "Esta assinatura está paga, mas vinculada a outra conta do aplicativo. Mover o Premium para a conta atual? Na outra conta o assistente de IA será desativado.",
+   "transferYes": "Mover",
+   "transferNo": "Cancelar",
+   "linkHere": "Vincular a esta conta",
+   "subscribed": "Assinado",
+   "alreadyOwned": "Você já tem este plano"
+  },
+  "profile": {
+   "signIn": "Entrar",
+   "profile": "Perfil",
+   "guestTitle": "Você não entrou",
+   "aiTitle": "Assistente de IA",
+   "aiSub": "Explicações e respostas sobre versículos e palavras",
+   "cancelSub": "Cancelar assinatura",
+   "deleteProfile": "Excluir perfil",
+   "deleteQ": "Excluir o perfil?",
+   "cancelSubQ": "Cancelar a assinatura?",
+   "keepSub": "Manter",
+   "toCancel": "Sim, cancelar",
+   "cancel": "Voltar",
+   "delete": "Excluir",
+   "signOut": "Sair",
+   "subBlockTitle": "Cancele primeiro a assinatura",
+   "subBlockText": "Você tem uma assinatura Premium que renova automaticamente. Excluir a conta não a cancela: o Google Play continuaria cobrando. Cancele a assinatura no Google Play e depois você poderá excluir a conta.",
+   "delWillTitle": "Será excluído para sempre:",
+   "delBookmarks": "Marcadores",
+   "delProgress": "Progresso de leitura",
+   "delAiHistory": "Histórico de IA",
+   "delSubNote": "Sua assinatura do Google Play não é cancelada com isso.",
+   "subNextTitle": "O que acontece depois:",
+   "subOpensPlay": "O Google Play será aberto",
+   "subWorksUntil": "O Premium funciona até o fim do período",
+   "subNoCharges": "Sem novas cobranças"
+  },
+  "onboarding": {
+   "lang": "IDIOMA",
+   "terms": "Ao continuar, você aceita os Termos e a Política de Privacidade",
+   "soon": "O login com o Google estará disponível em breve",
+   "netError": "Sem internet. O idioma não foi baixado. Conecte-se e tente novamente",
+   "retry": "Tentar novamente",
+   "loading": "Carregando idioma…",
+   "failed": "Falha ao entrar. Tente novamente",
+   "offTitle": "Baixar tudo para ler sem internet?",
+   "offText": "Os textos do seu idioma ficam no celular. Você também pode fazer isso depois nas configurações, na escolha do idioma.",
+   "offNow": "Baixando…"
+  },
+  "legal": {
+   "terms": "Termos",
+   "privacy": "Privacidade",
+   "offline": "Não foi possível carregar. Verifique sua conexão com a internet e tente novamente."
+  },
+  "recite": {
+   "mode_voice": "De cor",
+   "voiceTap": "Toque e recite",
+   "voiceListening": "Ouvindo",
+   "voiceLoading": "Carregando modelo…",
+   "voiceNoStt": "O reconhecimento de fala não está disponível. Baixe o modelo abaixo.",
+   "voiceNoArabic": "A entrada de voz em árabe não está instalada. Baixe o modelo abaixo.",
+   "voiceMic": "Sem acesso ao microfone. Permita nas configurações do telefone.",
+   "voiceLoad": "Não foi possível iniciar o reconhecimento. Tente novamente.",
+   "voiceUseSystem": "Usar o reconhecimento do sistema",
+   "voiceErr": "Erro",
+   "voiceDone": "Concluído",
+   "tileErr": "erros",
+   "tileTime": "tempo",
+   "tileHints": "dicas",
+   "repeat": "Revisar",
+   "asrLog": "Registro do reconhecimento",
+   "asrCopy": "Copiar",
+   "modelTitle": "Reconhecimento preciso da recitação",
+   "modelSub": "Modelo do Alcorão, 60 MB. Funciona offline",
+   "modelDownload": "Baixar",
+   "modelCancel": "Cancelar",
+   "modelDelete": "Excluir",
+   "modelReady": "Modelo instalado",
+   "modelError": "Falha no download. Verifique sua conexão",
+   "surahOf": "Surata {n} de {t}",
+   "pageOf": "Página {p} de {n}",
+   "voiceNoNet": "Sem internet. Baixe o modelo do Alcorão em Configurações: ele funciona offline.",
+   "reciteClose": "Fechar",
+   "hint_read": "Recite em voz alta",
+   "hint_readSub": "O texto está oculto. As palavras aparecem à medida que você as recita.",
+   "hint_hint": "Toque no número de um versículo",
+   "hint_hintSub": "Dica: a próxima palavra aparece por um instante.",
+   "hint_err": "Erro: versículo de novo",
+   "hint_errSub": "O versículo se oculta de novo. Recite-o desde o início.",
+   "hint_start": "Começar"
+  },
+  "rate": {
+   "title": "Avalie o aplicativo Qurb",
+   "cancel": "Cancelar"
+  },
+  "deen": {
+   "addError": "Este arquivo não serve. Escolha MP3, M4A ou WAV até 30 MB",
+   "appNews": "Novidades da app",
+   "azanLow": "Adhan",
+   "azanVoice": "Voz do adhan",
+   "azkarAfter": "Adhkar após a oração",
+   "azkarBig": "Tela cheia",
+   "azkarClose": "Fechar",
+   "azkarOfDay": "Dhikr do dia",
+   "azkarSmall": "Recolher",
+   "azkarVoice": "Voz dos adhkar",
+   "before": "Lembrar antes",
+   "categories": "Categorias",
+   "chooseCityHint": "Escolha a cidade para ver os horários",
+   "city": "Cidade",
+   "cityAuto": "Detectar automaticamente",
+   "cityAutoSub": "Pela localização do celular",
+   "cityFind": "Detectar automaticamente",
+   "cityLocating": "Detectando…",
+   "cityNone": "Nenhuma cidade escolhida",
+   "clear": "Limpar",
+   "copied": "Copiado",
+   "date": "Data",
+   "dayFew": "dias",
+   "dayMany": "dias",
+   "dayOne": "dia",
+   "day_memo": "Comemorativo",
+   "day_must": "Obrigatório",
+   "day_want": "Recomendado",
+   "days": "Dias importantes",
+   "daysHint": "As datas são calculadas. O dia anunciado pode diferir um ou dois dias",
+   "days_fast": "Jejuns",
+   "days_holiday": "Festas",
+   "days_special": "Especiais",
+   "done": "Lido",
+   "duaOfDay": "Dua do dia",
+   "duaVoice": "Voz da dua",
+   "favs": "Marcadores",
+   "find_all": "Todas",
+   "find_azkar": "Adhkar",
+   "find_dua": "Dua",
+   "find_name": "99 nomes de Alá",
+   "find_surah": "Suratas",
+   "fixMin": "Ajuste, minutos",
+   "fixReset": "Recomeçar",
+   "fullMeaning": "Significado completo",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Ocultar tradução",
+   "high": "Regra das latitudes altas",
+   "high_auto": "Automático",
+   "high_auto_s": "",
+   "high_middle": "Meio da noite",
+   "high_middle_s": "",
+   "high_seventh": "Um sétimo da noite",
+   "high_seventh_s": "",
+   "hijri": "Muh|Saf|Rab I|Rab II|Jum I|Jum II|Rajab|Xab|Ram|Xaw|Dhul-Q|Dhul-H",
+   "holyDo": "O que fazer",
+   "holyText": "Veja o que fazer neste dia. Depois você o encontra em Novidades",
+   "holyToday": "Hoje",
+   "hourShort": "h",
+   "iqMin": "Iqama após o adhan, minutos",
+   "iqVoice": "Voz da iqama",
+   "iqamahLow": "Iqama",
+   "iqamahName": "Iqama",
+   "jumaIn": "Jumu'ah:",
+   "jumaToday": "Jumu'ah: hoje",
+   "jumaTomorrow": "Jumu'ah: amanhã",
+   "kind_azkar": "Adhkar",
+   "kind_dua": "Dua",
+   "kind_name": "99 nomes de Alá",
+   "kind_surah": "Suratas",
+   "listen": "Ouvir",
+   "madhab": "Escola (hora de Asr)",
+   "madhabHanafi": "Hanafita",
+   "madhabOther": "Outras",
+   "md": "{d} de {m}",
+   "method": "Método de cálculo",
+   "minShort": "min",
+   "minus": "−",
+   "modeOff": "Desligado",
+   "modeSound": "Som",
+   "modeVibrate": "Vibrar",
+   "months": "Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro",
+   "monthsOf": "janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro",
+   "monthsShort": "jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez",
+   "n_azkar": "Adhkar",
+   "n_azkar_s": "Uma lista no centro da tela",
+   "n_dua": "Dua após o adhan",
+   "n_dua_s": "5 segundos após o adhan",
+   "n_wake": "Acordar-me para o Fajr",
+   "n_wake_s": "Como um alarme, mesmo no silencioso",
+   "nameOfDay": "Nome do dia",
+   "names": "99 nomes de Alá",
+   "navNames": "99 Nomes",
+   "needCity": "Sem cidade, o adhan não tocará. Toque para detectar",
+   "news": "Novidades",
+   "noCity": "Esta cidade ainda não existe. Escolha a grande cidade mais próxima",
+   "noFavAzkar": "Ainda não há nada aqui",
+   "noFavs": "Ainda não há nada aqui",
+   "noSignIn": "O login com Google ainda não está disponível",
+   "nothing": "Nada encontrado",
+   "now": "agora",
+   "ntfAzkarBody": "Toque para abrir a lista",
+   "ntfDuaBody": "Leia a dua de depois do adhan",
+   "ntfDuaTitle": "Dua após o adhan",
+   "ntfIqBody": "Hora de se levantar para a oração",
+   "ntfPrayBody": "É hora da oração",
+   "ntfWakeBody": "Hora do Fajr. A oração é melhor do que o sono",
+   "off": "Desligado",
+   "pdfError": "Não foi possível criar o PDF",
+   "pdf_print": "Imprimir",
+   "pdf_save": "Baixar",
+   "pdf_share": "Compartilhar",
+   "permExact": "Toque para permitir alarmes exatos e ter o adhan na hora",
+   "permNotify": "Notificações bloqueadas. Toque para permitir",
+   "placeTitle": "Localização",
+   "place_denied": "Sem acesso à localização. Permita nas configurações",
+   "place_none": "Localização não encontrada. Tente mais tarde",
+   "place_off": "A localização está desligada. Ative-a e tente de novo",
+   "play": "Ouvir",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Horários de oração",
+   "prayTimesMenu": "Horários de oração",
+   "prayers": "Fajr,Dhuhr,Asr,Maghrib,Isha",
+   "qibla": "Bússola da qibla",
+   "refresh": "Atualizar",
+   "remTitle": "Lembretes",
+   "reset": "Recomeçar",
+   "savedAzkar": "Marcadores",
+   "savedDua": "Marcadores",
+   "savedPdf": "PDF salvo em Downloads",
+   "scheduleView": "Estilo do horário",
+   "search": "Buscar",
+   "searchCity": "Buscar cidade",
+   "searchDua": "Buscar",
+   "searchHint": "Buscar",
+   "searchName": "Buscar nome",
+   "set_pray": "Oração",
+   "set_sound": "Som",
+   "set_view": "Aparência",
+   "showTr": "Mostrar tradução",
+   "soundOwn": "Seu arquivo",
+   "startApp": "Começar",
+   "stop": "Parar",
+   "sunrise": "Nascer do sol",
+   "surahOfDay": "Surata do dia",
+   "tab_month": "Mês",
+   "tab_week": "Semana",
+   "tab_year": "Ano",
+   "thisWeek": "Esta semana",
+   "timeFormat": "Formato da hora",
+   "today": "hoje",
+   "trLoading": "Carregando tradução…",
+   "trOffline": "Sem Internet: tradução não carregada",
+   "trRetry": "Tradução não carregada. Toque para repetir",
+   "tzHint": "",
+   "untilIqamah": "Iqama:",
+   "untilNext": "Horários de oração",
+   "vAdd": "Adicionar o seu",
+   "vBuiltIn": "Incluído",
+   "vDownload": "Baixar",
+   "vError": "Falha no download. Verifique sua conexão",
+   "vNet": "Não baixado",
+   "vRemove": "Excluir",
+   "vSaved": "Baixado",
+   "viewCards": "Cartões",
+   "viewList": "Lista",
+   "volAzan": "Adhan",
+   "volDua": "Dua",
+   "volHint": "100% é o volume das notificações do celular",
+   "volRem": "Lembrete",
+   "volTitle": "Volume",
+   "weekdays": "seg|ter|qua|qui|sex|sáb|dom",
+   "whatToDo": "O que fazer",
+   "wall": "Papel de parede",
+   "wall_none": "Nenhum",
+   "wall_lights": "Luzes",
+   "wall_clouds": "Nuvens",
+   "wall_stars": "Estrelas",
+   "wall_rain": "Chuva",
+   "wall_snow": "Neve",
+   "wall_net": "Rede",
+   "wall_auto": "Dinâmicos",
+   "wall_auto_s": "Um novo fundo sempre que você abre o aplicativo",
+   "n_screen": "Como mostrar o adhan",
+   "n_screen_s": "Abre com o celular bloqueado. Volume nos botões laterais",
+   "permFull": "Para a tela do adhan abrir com o celular bloqueado, permita notificações em tela cheia. Toque aqui",
+   "azanOff": "Desligar",
+   "n_show_n": "Notificação",
+   "n_show_a": "Como alarme",
+   "m_mwl": "Liga Islâmica Mundial",
+   "m_karachi": "Carachi",
+   "m_egypt": "Egito",
+   "m_makkah": "Umm al-Qura, Meca",
+   "m_isna": "América do Norte (ISNA)",
+   "m_russia": "Rússia (16° / 15°)"
+  },
+  "holy": {
+   "fitr": "Eid al-Fitr",
+   "fitr.todo": "Dar o zakat al-fitr antes da oração do Eid.\nFazer o ghusl e vestir a melhor roupa limpa.\nAntes da oração, comer um número ímpar de tâmaras ou algo doce.\nIr à oração do Eid dizendo o takbir pelo caminho.\nFelicitar a família, visitar os parentes e reconciliar-se.\nNão é permitido jejuar neste dia.",
+   "adha": "Eid al-Adha",
+   "adha.todo": "Fazer o ghusl e vestir a melhor roupa limpa.\nÉ melhor não comer antes da oração do Eid.\nIr à oração do Eid dizendo o takbir em voz alta.\nDepois da oração, fazer o sacrifício se puder.\nDividir a carne: para si, os parentes e os necessitados.\nNão é permitido jejuar neste dia.",
+   "tashriq": "Dias de Tashriq",
+   "tashriq.todo": "Dias de comer, beber e lembrar Allah: não é permitido jejuar.\nDizer o takbir de tashriq depois de cada oração obrigatória.\nO sacrifício pode ser feito até o pôr do sol do terceiro dia do Eid.",
+   "lastten": "As 10 últimas noites",
+   "lastten.todo": "Procurar a Noite do Decreto, sobretudo nas noites ímpares.\nRezar à noite e ler o Alcorão.\nDizer a dua: “Allahumma innaka ‘afuwwun tuhibbul-‘afwa fa‘fu ‘anni”.\nFazer itikaf na mesquita se puder.\nDar mais sadaqa.",
+   "dhulhijja": "10 dias de Dhul-Hijja",
+   "dhulhijja.todo": "Os melhores dias do ano: mais boas ações, dhikr e sadaqa.\nJejuar nestes dias, sobretudo no dia de Arafah.\nDizer muitas vezes takbir, tahlil e tahmid.\nQuem vai sacrificar não corta o cabelo nem as unhas até o sacrifício.",
+   "shaban": "Início de Shaaban",
+   "shaban.todo": "O Profeta ﷺ jejuava em Shaaban mais do que nos outros meses.\nRepor os jejuns perdidos do Ramadã.\nPreparar-se para o Ramadã: ler mais Alcorão e fazer dua.",
+   "ramadan": "Início do Ramadã",
+   "ramadan.todo": "Jejuar todos os dias da alvorada ao pôr do sol.\nFazer a intenção à noite e comer o suhur antes da alvorada.\nQuebrar o jejum logo após o pôr do sol, de preferência com tâmaras ou água.\nRezar tarawih, ler o Alcorão.\nCuidar da língua e dos atos, dar mais sadaqa.",
+   "white": "Dias brancos",
+   "white.todo": "Jejum recomendado nos dias 13, 14 e 15 do mês lunar.\nTrês dias de jejum por mês são como jejuar o ano inteiro.",
+   "shawwal": "6 dias de Shawwal",
+   "shawwal.todo": "Jejuar seis dias de Shawwal depois do Eid.\nSeguidos ou separados, até o fim de Shawwal.\nO Ramadã e seis dias de Shawwal são como jejuar o ano inteiro.",
+   "arafah": "Dia de Arafah",
+   "arafah.todo": "Jejuar se não estiver no Hajj: expia os pecados do ano passado e do próximo.\nFazer mais dua: a melhor é a do dia de Arafah.\nComeçar o takbir de tashriq na oração do Fajr.",
+   "ashura": "Dia de Ashura",
+   "ashura.todo": "Jejuar neste dia: expia os pecados do ano passado.\nÉ recomendado juntar o dia 9 ou 11 de Muharram.\nSer mais generoso com a família.",
+   "monday": "Jejum de segunda-feira",
+   "monday.todo": "Jejuar\nLer o Alcorão\nFazer dhikr\nNão esquecer a dua e a sadaqa se puder",
+   "thursday": "Jejum de quinta-feira",
+   "thursday.todo": "Jejuar\nLer o Alcorão\nFazer dhikr\nNão esquecer a dua e a sadaqa se puder"
+  },
+  "allah": {
+   "n1": "The Most Gracious",
+   "n2": "The Most Merciful",
+   "n3": "The King",
+   "n4": "The Most Holy",
+   "n5": "The Source of Peace",
+   "n6": "The Giver of Security",
+   "n7": "The Guardian",
+   "n8": "The Almighty",
+   "n9": "The Compeller",
+   "n10": "The Supreme in Greatness",
+   "n11": "The Creator",
+   "n12": "The Maker",
+   "n13": "The Fashioner",
+   "n14": "The Ever-Forgiving",
+   "n15": "The All-Subduer",
+   "n16": "The Bestower",
+   "n17": "The Provider",
+   "n18": "The Opener, the Judge",
+   "n19": "The All-Knowing",
+   "n20": "The Withholder",
+   "n21": "The Extender",
+   "n22": "The Abaser",
+   "n23": "The Exalter",
+   "n24": "The Giver of Honour",
+   "n25": "The Giver of Dishonour",
+   "n26": "The All-Hearing",
+   "n27": "The All-Seeing",
+   "n28": "The Judge",
+   "n29": "The Just",
+   "n30": "The Subtle, the Kind",
+   "n31": "The All-Aware",
+   "n32": "The Forbearing",
+   "n33": "The Magnificent",
+   "n34": "The All-Forgiving",
+   "n35": "The Appreciative",
+   "n36": "The Most High",
+   "n37": "The Most Great",
+   "n38": "The Preserver",
+   "n39": "The Sustainer",
+   "n40": "The Reckoner",
+   "n41": "The Majestic",
+   "n42": "The Generous",
+   "n43": "The Watchful",
+   "n44": "The Responsive",
+   "n45": "The All-Encompassing",
+   "n46": "The All-Wise",
+   "n47": "The Loving",
+   "n48": "The Glorious",
+   "n49": "The Resurrector",
+   "n50": "The Witness",
+   "n51": "The Truth",
+   "n52": "The Trustee",
+   "n53": "The Most Strong",
+   "n54": "The Firm",
+   "n55": "The Protecting Friend",
+   "n56": "The Praiseworthy",
+   "n57": "The Accounter",
+   "n58": "The Originator",
+   "n59": "The Restorer",
+   "n60": "The Giver of Life",
+   "n61": "The Bringer of Death",
+   "n62": "The Ever-Living",
+   "n63": "The Self-Subsisting Sustainer",
+   "n64": "The Self-Sufficient Finder",
+   "n65": "The Noble",
+   "n66": "The One",
+   "n67": "The Unique",
+   "n68": "The Eternal Refuge",
+   "n69": "The Able",
+   "n70": "The All-Powerful",
+   "n71": "The Expediter",
+   "n72": "The Delayer",
+   "n73": "The First",
+   "n74": "The Last",
+   "n75": "The Manifest",
+   "n76": "The Hidden",
+   "n77": "The Governor",
+   "n78": "The Most Exalted",
+   "n79": "The Source of Goodness",
+   "n80": "The Accepter of Repentance",
+   "n81": "The Avenger",
+   "n82": "The Pardoner",
+   "n83": "The Most Kind",
+   "n84": "Owner of All Sovereignty",
+   "n85": "Owner of Majesty and Honour",
+   "n86": "The Equitable",
+   "n87": "The Gatherer",
+   "n88": "The Self-Sufficient",
+   "n89": "The Enricher",
+   "n90": "The Preventer",
+   "n91": "The Creator of Harm",
+   "n92": "The Creator of Good",
+   "n93": "The Light",
+   "n94": "The Guide",
+   "n95": "The Incomparable Originator",
+   "n96": "The Everlasting",
+   "n97": "The Inheritor",
+   "n98": "The Guide to the Right Path",
+   "n99": "The Most Patient",
+   "x1": "Este nome indica a vastidão da misericórdia de Allah, que abrange Sua criação.",
+   "x2": "Este nome indica a misericórdia de Allah com Seus servos. Por ela, Ele os guia e os ajuda a obedecê-Lo.",
+   "x3": "A Allah pertence o domínio de tudo. Toda a criação está sob Seu governo.",
+   "x4": "Allah está livre de toda imperfeição e é digno de ser glorificado.",
+   "x5": "Allah está livre de qualquer defeito em Sua essência, Seus atributos e Seus atos.",
+   "x6": "Um dos significados é que a criação está a salvo de injustiça da parte Dele. Allah não é injusto com ninguém.",
+   "x7": "Allah vela por Sua criação e é testemunha de suas obras.",
+   "x8": "Allah possui o poder perfeito. Ninguém pode vencê-Lo.",
+   "x9": "Toda a criação está submetida ao poder de Allah, e Ele ampara os que estão abatidos.",
+   "x10": "A grandeza e a majestade pertencem a Allah. Ele está livre de defeitos e de injustiça.",
+   "src1": "Fonte: Ibn Baz, comentário do Kitab at-Tawhid",
+   "src2": "Fonte: Ibn Kathir e as-Saadi, exegese de 59:23"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,1080 @@
+{
+ "groups": {
+  "app": {
+   "search": "Caută sura…",
+   "prev": "‹  Precedenta",
+   "next": "Următoarea  ›",
+   "surah": "SURA",
+   "ayah": "Verset",
+   "settings": "Setări",
+   "showTranslation": "Arată traducerea",
+   "showTranslit": "Arată transcrierea",
+   "arFontSize": "Mărimea fontului arab",
+   "trFontSize": "Mărimea fontului traducerii",
+   "translitSize": "Mărimea transcrierii",
+   "white": "Alb",
+   "appLang": "Limba aplicației",
+   "done": "Gata",
+   "notes": "Note",
+   "noNotes": "Încă nu există note",
+   "offlineReady": "Descărcat · disponibil offline",
+   "offlineDelete": "Șterge",
+   "offlineError": "Descărcarea a eșuat. Verificați conexiunea la internet.",
+   "ayahOne": "verset",
+   "ayahFew": "versete",
+   "ayahMany": "de versete",
+   "pluralRule": "ro",
+   "contactDev": "Contactați dezvoltatorul",
+   "contactMail": "E-mail",
+   "contactTelegram": "Telegram",
+   "jumuahLater": "Mai târziu",
+   "jumuahRead": "Citește",
+   "emailCopied": "Adresa de e-mail a fost copiată",
+   "unitMB": "MB",
+   "unitGB": "GB",
+   "navQuran": "Coran",
+   "hUnit": "h",
+   "minUnit": "min",
+   "jumuahPopText": "E timpul să citiți sura Al-Kahf",
+   "rateApp": "Evaluați aplicația",
+   "aiCardOpen": "Deschide",
+   "guestTitle": "Conectați-vă la cont",
+   "guestSub": "Ca să nu pierdeți:",
+   "guestBm": "Marcaje pe toate dispozitivele",
+   "guestMp3": "Recitatori și sure preferate",
+   "guestProgress": "Progresul lecturii",
+   "guestAi": "Acces la abonamentul asistentului AI",
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Adăugat la marcaje",
+   "favRemoved": "Eliminat din marcaje",
+   "dlDone": "Descărcat: {name}",
+   "dlStarted": "Descărcarea a început: {n}",
+   "deletedN": "Șterse: {n}"
+  },
+  "place": {
+   "Мекканская": "Mecca",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Notă",
+   "copy": "Copiază",
+   "audio": "Audio",
+   "noteAdded": "Notă adăugată",
+   "noteRemoved": "Notă eliminată",
+   "copied": "Verset copiat",
+   "notReady": "Această sură este în pregătire",
+   "ayahBg": "Fundalul versetului",
+   "bg_white": "Alb",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Gri",
+   "bg_night": "Noapte",
+   "bg_black": "Negru",
+   "allSurahs": "Toate surele",
+   "bookmarks": "Semne de carte",
+   "empty": "Încă nu este nimic aici",
+   "auto": "Automat",
+   "close": "Închide",
+   "whole": "Continuu",
+   "byPages": "Pe pagini",
+   "quranFull": "Coranul întreg",
+   "translationMode": "Traducere",
+   "mode": "Mod",
+   "pages": "Pagini",
+   "font": "Font",
+   "reciter": "Recitator",
+   "all": "Toate",
+   "ready": "Gata",
+   "continue": "Continuă lectura",
+   "startReading": "Începe lectura",
+   "bookmarksLow": "Semne de carte",
+   "preparing": "În pregătire",
+   "home": "Acasă",
+   "audioError": "Nu s-a putut încărca audio",
+   "aaDownloadQ": "Descărcați audio pentru toate versetele acestui recitator? Ocupă mult spațiu.",
+   "aaDeleteQ": "Ștergeți audio descărcat al versetelor acestui recitator?",
+   "aaError": "Nu s-a putut descărca audio. Verificați conexiunea.",
+   "aaOffline": "offline",
+   "copiedShort": "Copiat",
+   "hintAyah": "Atingeți numărul versetului",
+   "hintAyahSub": "Semn de carte, copiere, audio"
+  },
+  "ai_chat": {
+   "left": "Întrebări rămase azi: {n}",
+   "hint": "Întreabă",
+   "choose": "Ce să explic la acest verset?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analizează acest verset după regulile de tajwid: ce reguli apar, în ce cuvinte și cum se citesc corect.",
+   "q_explain": "Explică sensul acestui verset pe baza unor tafsiruri de încredere și numește sursele pe care te bazezi.",
+   "c_explain": "Explică versetul",
+   "c_context": "Context",
+   "c_surah": "Despre această sură",
+   "c_themes": "Teme principale",
+   "needPremium": "Asistentul IA face parte din Premium",
+   "subscribe": "Abonează-te",
+   "copy": "Copiază",
+   "copied": "Copiat",
+   "error": "Nu s-a putut obține un răspuns. Încercați din nou.",
+   "leftShort": "Rămase: {n}",
+   "history": "Istoric",
+   "backToChat": "Chat",
+   "newChat": "Chat nou",
+   "noChats": "Încă nu există chaturi salvate",
+   "expand": "Ecran complet",
+   "collapse": "Restrânge",
+   "ayahWord": "verset",
+   "aiNote": "IA poate greși. Verificați într-un tafsir și consultați un învățat."
+  },
+  "ai_history": {
+   "history": "Istoric",
+   "bills": "Chitanțe",
+   "deleteAll": "Șterge tot",
+   "deleteAllText": "Ștergeți tot istoricul solicitărilor? Acțiunea nu poate fi anulată.",
+   "emptyHistory": "Încă nu există solicitări către IA",
+   "emptyBills": "Încă nu există plăți",
+   "paid": "Plătit",
+   "managePlay": "Gestionează în Google Play"
+  },
+  "mp3": {
+   "reciters": "Recitatori",
+   "all": "Toți",
+   "listen": "Ascultă sure",
+   "pickSurah": "Alegeți o sură mai jos",
+   "notAvailable": "Nu există la acest recitator",
+   "loading": "Se încarcă recitatorii…",
+   "playError": "Nu s-a putut reda audio",
+   "retry": "Reîncearcă",
+   "searchReciter": "Caută recitator",
+   "shuffle": "Aleatoriu",
+   "repeat": "Repetă sura",
+   "download": "Descarcă",
+   "downloadError": "Sura nu a putut fi descărcată",
+   "deleteDownload": "Eliminați sura descărcată de pe acest telefon?",
+   "delete": "Elimină",
+   "cancel": "Anulează",
+   "surahsShort": "sure",
+   "reciter": "Recitator",
+   "surahs": "Sure",
+   "downloadAllQ": "Descărcați toate surele acestui recitator? Ocupă mult spațiu.",
+   "deleteAllQ": "Ștergeți surele descărcate ale acestui recitator?",
+   "size": "Mărime",
+   "allSurahsN": "Toate surele",
+   "left": "Rămas de descărcat",
+   "sizeUnknown": "Nu s-a putut afla mărimea",
+   "noNet": "Fără conexiune la internet",
+   "noNetHint": "Offline sunt disponibile doar surele descărcate",
+   "more": "Mai mult"
+  },
+  "premium": {
+   "title": "Premium cu asistent IA",
+   "perDay": "Întrebări pe zi",
+   "period": "PERIOADĂ",
+   "p_day": "Zi",
+   "p_week": "Săptămână",
+   "p_2weeks": "2 săptămâni",
+   "p_month": "Lună",
+   "p_6months": "6 luni",
+   "p_year": "An",
+   "per_week": "pe săptămână",
+   "per_month": "pe lună",
+   "per_6months": "pe 6 luni",
+   "per_year": "pe an",
+   "total": "{n} întrebări în total · {p} la 100 de întrebări",
+   "buy": "Obține pentru {p}",
+   "renew": "Se reînnoiește automat. Anulați oricând în Google Play.",
+   "pending": "Plata se procesează. Premium se va activa automat.",
+   "notDone": "Achiziție nefinalizată",
+   "forAccount": "Premium va fi asociat contului:",
+   "transferTitle": "Abonamentul este pe alt cont",
+   "transferText": "Acest abonament este plătit, dar asociat altui cont al aplicației. Mutați Premium pe contul curent? Pe celălalt cont asistentul IA va fi dezactivat.",
+   "transferYes": "Mută",
+   "transferNo": "Anulează",
+   "linkHere": "Asociază cu acest cont",
+   "subscribed": "Abonat",
+   "alreadyOwned": "Aveți deja acest plan"
+  },
+  "profile": {
+   "signIn": "Conectare",
+   "profile": "Profil",
+   "guestTitle": "Nu sunteți conectat",
+   "aiTitle": "Asistent IA",
+   "aiSub": "Explicații și răspunsuri despre versete și cuvinte",
+   "cancelSub": "Anulează abonamentul",
+   "deleteProfile": "Șterge profilul",
+   "deleteQ": "Ștergeți profilul?",
+   "cancelSubQ": "Anulați abonamentul?",
+   "keepSub": "Păstrează",
+   "toCancel": "Da, anulează",
+   "cancel": "Renunță",
+   "delete": "Șterge",
+   "signOut": "Deconectare",
+   "subBlockTitle": "Anulați mai întâi abonamentul",
+   "subBlockText": "Aveți un abonament Premium care se reînnoiește automat. Ștergerea contului nu îl anulează: Google Play ar continua să vă taxeze. Anulați abonamentul în Google Play, apoi vă puteți șterge contul.",
+   "delWillTitle": "Se va șterge definitiv:",
+   "delBookmarks": "Semne de carte",
+   "delProgress": "Progresul lecturii",
+   "delAiHistory": "Istoricul IA",
+   "delSubNote": "Abonamentul dumneavoastră Google Play nu este anulat prin aceasta.",
+   "subNextTitle": "Ce urmează:",
+   "subOpensPlay": "Se va deschide Google Play",
+   "subWorksUntil": "Premium funcționează până la sfârșitul perioadei",
+   "subNoCharges": "Fără taxări noi"
+  },
+  "onboarding": {
+   "lang": "LIMBĂ",
+   "terms": "Continuând, acceptați Termenii și Politica de confidențialitate",
+   "soon": "Conectarea cu Google va fi disponibilă în curând",
+   "netError": "Fără internet. Limba nu a fost descărcată. Conectați-vă și încercați din nou",
+   "retry": "Reîncearcă",
+   "loading": "Se încarcă limba…",
+   "failed": "Conectarea a eșuat. Încercați din nou",
+   "offTitle": "Descărcați totul pentru citire fără internet?",
+   "offText": "Textele în limba dvs. vor rămâne pe telefon. Puteți face asta și mai târziu în setări, la alegerea limbii.",
+   "offNow": "Se descarcă…"
+  },
+  "legal": {
+   "terms": "Termeni",
+   "privacy": "Confidențialitate",
+   "offline": "Nu s-a putut încărca. Verificați conexiunea la internet și încercați din nou."
+  },
+  "recite": {
+   "mode_voice": "Pe de rost",
+   "voiceTap": "Atingeți și recitați",
+   "voiceListening": "Ascult",
+   "voiceLoading": "Se încarcă modelul…",
+   "voiceNoStt": "Recunoașterea vorbirii nu este disponibilă. Descărcați modelul de mai jos.",
+   "voiceNoArabic": "Introducerea vocală în arabă nu este instalată. Descărcați modelul de mai jos.",
+   "voiceMic": "Fără acces la microfon. Permiteți-l în setările telefonului.",
+   "voiceLoad": "Recunoașterea nu a putut fi pornită. Încercați din nou.",
+   "voiceUseSystem": "Folosește recunoașterea sistemului",
+   "voiceErr": "Greșeală",
+   "voiceDone": "Gata",
+   "tileErr": "greșeli",
+   "tileTime": "timp",
+   "tileHints": "indicii",
+   "repeat": "Repetă",
+   "asrLog": "Jurnalul recunoașterii",
+   "asrCopy": "Copiază",
+   "modelTitle": "Recunoaștere precisă a recitării",
+   "modelSub": "Model pentru Coran, 60 MB. Funcționează offline",
+   "modelDownload": "Descarcă",
+   "modelCancel": "Anulează",
+   "modelDelete": "Șterge",
+   "modelReady": "Model instalat",
+   "modelError": "Descărcarea a eșuat. Verificați conexiunea",
+   "surahOf": "Sura {n} din {t}",
+   "pageOf": "Pagina {p} din {n}",
+   "voiceNoNet": "Fără internet. Descărcați modelul pentru Coran în Setări: funcționează offline.",
+   "reciteClose": "Închide",
+   "hint_read": "Recitați cu voce tare",
+   "hint_readSub": "Textul este ascuns. Cuvintele apar pe măsură ce le recitați.",
+   "hint_hint": "Atingeți numărul unui verset",
+   "hint_hintSub": "Indiciu: cuvântul următor se arată o clipă.",
+   "hint_err": "Greșeală: versetul din nou",
+   "hint_errSub": "Versetul se ascunde din nou. Recitați-l de la început.",
+   "hint_start": "Începe"
+  },
+  "rate": {
+   "title": "Evaluați aplicația Qurb",
+   "cancel": "Anulează"
+  },
+  "deen": {
+   "addError": "Fișierul nu este potrivit. Alegeți MP3, M4A sau WAV de până la 30 MB",
+   "appNews": "Noutăți despre aplicație",
+   "azanLow": "Adhan",
+   "azanVoice": "Vocea adhanului",
+   "azkarAfter": "Adhkar după rugăciune",
+   "azkarBig": "Ecran complet",
+   "azkarClose": "Închide",
+   "azkarOfDay": "Dhikr-ul zilei",
+   "azkarSmall": "Restrânge",
+   "azkarVoice": "Vocea pentru adhkar",
+   "before": "Amintește-mi înainte",
+   "categories": "Categorii",
+   "chooseCityHint": "Alegeți orașul pentru a vedea orele",
+   "city": "Oraș",
+   "cityAuto": "Detectează automat",
+   "cityAutoSub": "După locația telefonului",
+   "cityFind": "Detectează automat",
+   "cityLocating": "Se detectează…",
+   "cityNone": "Niciun oraș ales",
+   "clear": "Șterge",
+   "copied": "Copiat",
+   "date": "Data",
+   "dayFew": "zile",
+   "dayMany": "de zile",
+   "dayOne": "zi",
+   "day_memo": "Comemorativ",
+   "day_must": "Obligatoriu",
+   "day_want": "Recomandat",
+   "days": "Zile importante",
+   "daysHint": "Datele sunt calculate. Ziua anunțată poate diferi cu o zi-două",
+   "days_fast": "Posturi",
+   "days_holiday": "Sărbători",
+   "days_special": "Speciale",
+   "done": "Citit",
+   "duaOfDay": "Dua zilei",
+   "duaVoice": "Vocea pentru dua",
+   "favs": "Semne de carte",
+   "find_all": "Toate",
+   "find_azkar": "Adhkar",
+   "find_dua": "Dua",
+   "find_name": "99 de nume ale lui Allah",
+   "find_surah": "Sure",
+   "fixMin": "Ajustare, minute",
+   "fixReset": "Ia de la capăt",
+   "fullMeaning": "Sensul complet",
+   "h12": "12",
+   "h24": "24",
+   "hideTr": "Ascunde traducerea",
+   "high": "Regula latitudinilor înalte",
+   "high_auto": "Automat",
+   "high_auto_s": "",
+   "high_middle": "Mijlocul nopții",
+   "high_middle_s": "",
+   "high_seventh": "O șeptime din noapte",
+   "high_seventh_s": "",
+   "hijri": "Muh|Saf|Rabi I|Rabi II|Jum I|Jum II|Rajab|Șaban|Ram|Șawwal|Dhul-Q|Dhul-H",
+   "holyDo": "Ce să faci",
+   "holyText": "Vedeți ce să faceți în această zi. Mai târziu o găsiți la Noutăți",
+   "holyToday": "Azi",
+   "hourShort": "h",
+   "iqMin": "Iqama după adhan, minute",
+   "iqVoice": "Vocea iqamei",
+   "iqamahLow": "Iqama",
+   "iqamahName": "Iqama",
+   "jumaIn": "Jumu'a:",
+   "jumaToday": "Jumu'a: azi",
+   "jumaTomorrow": "Jumu'a: mâine",
+   "kind_azkar": "Adhkar",
+   "kind_dua": "Dua",
+   "kind_name": "99 de nume ale lui Allah",
+   "kind_surah": "Sure",
+   "listen": "Ascultă",
+   "madhab": "Școala (ora Asr)",
+   "madhabHanafi": "Hanafită",
+   "madhabOther": "Altele",
+   "md": "{d} {m}",
+   "method": "Metoda de calcul",
+   "minShort": "min",
+   "minus": "−",
+   "modeOff": "Oprit",
+   "modeSound": "Sunet",
+   "modeVibrate": "Vibrație",
+   "months": "Ianuarie|Februarie|Martie|Aprilie|Mai|Iunie|Iulie|August|Septembrie|Octombrie|Noiembrie|Decembrie",
+   "monthsOf": "ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie",
+   "monthsShort": "ian|feb|mar|apr|mai|iun|iul|aug|sept|oct|nov|dec",
+   "n_azkar": "Adhkar",
+   "n_azkar_s": "O listă în mijlocul ecranului",
+   "n_dua": "Dua după adhan",
+   "n_dua_s": "La 5 secunde după adhan",
+   "n_wake": "Trezește-mă la Fajr",
+   "n_wake_s": "Ca o alarmă, chiar și pe silențios",
+   "nameOfDay": "Numele zilei",
+   "names": "99 de nume ale lui Allah",
+   "navNames": "99 Nume",
+   "needCity": "Orașul nu este cunoscut, adhanul nu va suna. Atingeți pentru detectare",
+   "news": "Noutăți",
+   "noCity": "Acest oraș încă nu există. Alegeți cel mai apropiat oraș mare",
+   "noFavAzkar": "Încă nu este nimic aici",
+   "noFavs": "Încă nu este nimic aici",
+   "noSignIn": "Conectarea cu Google nu este încă disponibilă",
+   "nothing": "Nimic găsit",
+   "now": "acum",
+   "ntfAzkarBody": "Atingeți pentru a deschide lista",
+   "ntfDuaBody": "Citiți dua de după adhan",
+   "ntfDuaTitle": "Dua după adhan",
+   "ntfIqBody": "E timpul să vă ridicați la rugăciune",
+   "ntfPrayBody": "Este ora rugăciunii",
+   "ntfWakeBody": "Ora Fajr. Rugăciunea este mai bună decât somnul",
+   "off": "Oprit",
+   "pdfError": "PDF-ul nu a putut fi creat",
+   "pdf_print": "Tipărește",
+   "pdf_save": "Descarcă",
+   "pdf_share": "Distribuie",
+   "permExact": "Permiteți alarmele exacte, ca adhanul să sune la timp",
+   "permNotify": "Notificările sunt blocate. Atingeți pentru a permite",
+   "placeTitle": "Locație",
+   "place_denied": "Fără acces la locație. Permiteți-l în setări",
+   "place_none": "Locația nu a fost găsită. Încercați mai târziu",
+   "place_off": "Locația este oprită. Porniți-o și încercați din nou",
+   "play": "Ascultă",
+   "plus": "+",
+   "prayIn": "–",
+   "prayTimes": "Orele de rugăciune",
+   "prayTimesMenu": "Orele de rugăciune",
+   "prayers": "Fajr,Dhuhr,Asr,Maghrib,Isha",
+   "qibla": "Busola qibla",
+   "refresh": "Actualizează",
+   "remTitle": "Mementouri",
+   "reset": "Ia de la capăt",
+   "savedAzkar": "Semne de carte",
+   "savedDua": "Semne de carte",
+   "savedPdf": "PDF salvat în Descărcări",
+   "scheduleView": "Stilul programului",
+   "search": "Caută",
+   "searchCity": "Caută orașul",
+   "searchDua": "Caută",
+   "searchHint": "Caută",
+   "searchName": "Caută un nume",
+   "set_pray": "Rugăciune",
+   "set_sound": "Sunet",
+   "set_view": "Aspect",
+   "showTr": "Arată traducerea",
+   "soundOwn": "Fișierul dvs.",
+   "startApp": "Începe",
+   "stop": "Oprește",
+   "sunrise": "Răsărit",
+   "surahOfDay": "Sura zilei",
+   "tab_month": "Lună",
+   "tab_week": "Săptămână",
+   "tab_year": "An",
+   "thisWeek": "Săptămâna aceasta",
+   "timeFormat": "Formatul orei",
+   "today": "azi",
+   "trLoading": "Se încarcă traducerea…",
+   "trOffline": "Fără internet: traducerea nu s-a încărcat",
+   "trRetry": "Traducerea nu s-a încărcat. Atingeți pentru a repeta",
+   "tzHint": "",
+   "untilIqamah": "Iqama:",
+   "untilNext": "Orele de rugăciune",
+   "vAdd": "Adaugă propriul",
+   "vBuiltIn": "Inclus",
+   "vDownload": "Descarcă",
+   "vError": "Descărcarea a eșuat. Verificați conexiunea",
+   "vNet": "Nedescărcat",
+   "vRemove": "Șterge",
+   "vSaved": "Descărcat",
+   "viewCards": "Carduri",
+   "viewList": "Listă",
+   "volAzan": "Adhan",
+   "volDua": "Dua",
+   "volHint": "100% este volumul notificărilor telefonului",
+   "volRem": "Memento",
+   "volTitle": "Volum",
+   "weekdays": "lun|mar|mie|joi|vin|sâm|dum",
+   "whatToDo": "Ce să faci",
+   "wall": "Fundal",
+   "wall_none": "Fără",
+   "wall_lights": "Luminițe",
+   "wall_clouds": "Nori",
+   "wall_stars": "Stele",
+   "wall_rain": "Ploaie",
+   "wall_snow": "Ninsoare",
+   "wall_net": "Rețea",
+   "wall_auto": "Dinamice",
+   "wall_auto_s": "La fiecare deschidere a aplicației, următorul fundal",
+   "n_screen": "Cum se afișează adhanul",
+   "n_screen_s": "Se deschide când telefonul este blocat. Volumul, din butoanele laterale",
+   "permFull": "Pentru ca ecranul adhanului să apară pe telefonul blocat, permiteți notificările pe tot ecranul. Atingeți aici",
+   "azanOff": "Oprește",
+   "n_show_n": "Notificare",
+   "n_show_a": "Ca o alarmă",
+   "m_mwl": "Liga Musulmană Mondială",
+   "m_karachi": "Karachi",
+   "m_egypt": "Egipt",
+   "m_makkah": "Umm al-Qura, Mecca",
+   "m_isna": "America de Nord (ISNA)",
+   "m_russia": "Rusia (16° / 15°)"
+  },
+  "holy": {
+   "fitr.todo": "Pay zakat al-fitr before the Eid prayer.\nDo ghusl and put on your best clean clothes.\nBefore the prayer eat an odd number of dates or something sweet.\nGo to the Eid prayer saying takbir on the way.\nGreet your family, visit relatives, make peace with those you have quarrelled with.\nFasting on this day is not allowed.",
+   "adha.todo": "Do ghusl and put on your best clean clothes.\nIt is better not to eat before the Eid prayer.\nGo to the Eid prayer saying takbir aloud.\nAfter the prayer offer the qurban if you are able.\nShare the meat: for yourself, your relatives and those in need.\nFasting on this day is not allowed.",
+   "tashriq.todo": "Days of eating, drinking and remembering Allah — fasting is not allowed.\nAfter every obligatory prayer say the takbir at-tashriq.\nThe qurban can be offered until sunset on the third day of Eid.",
+   "lastten.todo": "Seek the Night of Decree, especially in the odd nights.\nStand in night prayers and read the Quran.\nSay the dua: “Allahumma innaka ‘afuwwun tuhibbul-‘afwa fa‘fu ‘anni”.\nPerform i‘tikaf in the mosque if you are able.\nGive more sadaqah.",
+   "dhulhijja.todo": "The best days of the year: more good deeds, dhikr and sadaqah.\nFast on these days, especially on the Day of Arafah.\nSay takbir, tahlil and tahmid often.\nWhoever intends to offer qurban should not cut hair or nails until the qurban.",
+   "shaban.todo": "The Prophet ﷺ fasted in Sha‘ban more than in other months.\nMake up missed fasts of Ramadan.\nPrepare for Ramadan: read more Quran and make dua.",
+   "ramadan.todo": "Fast every day from dawn to sunset.\nMake the intention to fast at night, eat suhur before dawn.\nBreak the fast right after sunset, preferably with dates or water.\nPray tarawih, read the Quran.\nGuard your tongue and deeds, give more sadaqah.",
+   "white.todo": "Recommended fast on the 13th, 14th and 15th of the lunar month.\nThree days of fasting every month are like fasting the whole year.",
+   "shawwal.todo": "Fast six days in the month of Shawwal after Eid.\nIn a row or separately, until the end of Shawwal.\nRamadan and six days of Shawwal are like fasting the whole year.",
+   "arafah.todo": "Fast if you are not on Hajj: the fast expiates the sins of the past and the coming year.\nMake more dua — the best dua is the dua on the Day of Arafah.\nStart the takbir at-tashriq from the Fajr prayer.",
+   "ashura.todo": "Fast on this day: the fast expiates the sins of the past year.\nIt is recommended to add a fast on the 9th or 11th of Muharram.\nBe more generous to your family.",
+   "monday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "thursday.todo": "Keep the fast\nRead the Quran\nMake dhikr\nDo not forget du'a and sadaqah when you can",
+   "fitr": "Eid al-Fitr",
+   "adha": "Eid al-Adha",
+   "tashriq": "Zilele Tashriq",
+   "lastten": "Ultimele 10 nopți",
+   "dhulhijja": "10 zile din Dhul-Hijja",
+   "shaban": "Începutul lunii Șaban",
+   "ramadan": "Începutul Ramadanului",
+   "white": "Zilele albe",
+   "shawwal": "6 zile din Șawwal",
+   "arafah": "Ziua Arafat",
+   "ashura": "Ziua Așura",
+   "monday": "Postul de luni",
+   "thursday": "Postul de joi"
+  },
+  "allah": {
+   "n1": "The Most Gracious",
+   "n2": "The Most Merciful",
+   "n3": "The King",
+   "n4": "The Most Holy",
+   "n5": "The Source of Peace",
+   "n6": "The Giver of Security",
+   "n7": "The Guardian",
+   "n8": "The Almighty",
+   "n9": "The Compeller",
+   "n10": "The Supreme in Greatness",
+   "n11": "The Creator",
+   "n12": "The Maker",
+   "n13": "The Fashioner",
+   "n14": "The Ever-Forgiving",
+   "n15": "The All-Subduer",
+   "n16": "The Bestower",
+   "n17": "The Provider",
+   "n18": "The Opener, the Judge",
+   "n19": "The All-Knowing",
+   "n20": "The Withholder",
+   "n21": "The Extender",
+   "n22": "The Abaser",
+   "n23": "The Exalter",
+   "n24": "The Giver of Honour",
+   "n25": "The Giver of Dishonour",
+   "n26": "The All-Hearing",
+   "n27": "The All-Seeing",
+   "n28": "The Judge",
+   "n29": "The Just",
+   "n30": "The Subtle, the Kind",
+   "n31": "The All-Aware",
+   "n32": "The Forbearing",
+   "n33": "The Magnificent",
+   "n34": "The All-Forgiving",
+   "n35": "The Appreciative",
+   "n36": "The Most High",
+   "n37": "The Most Great",
+   "n38": "The Preserver",
+   "n39": "The Sustainer",
+   "n40": "The Reckoner",
+   "n41": "The Majestic",
+   "n42": "The Generous",
+   "n43": "The Watchful",
+   "n44": "The Responsive",
+   "n45": "The All-Encompassing",
+   "n46": "The All-Wise",
+   "n47": "The Loving",
+   "n48": "The Glorious",
+   "n49": "The Resurrector",
+   "n50": "The Witness",
+   "n51": "The Truth",
+   "n52": "The Trustee",
+   "n53": "The Most Strong",
+   "n54": "The Firm",
+   "n55": "The Protecting Friend",
+   "n56": "The Praiseworthy",
+   "n57": "The Accounter",
+   "n58": "The Originator",
+   "n59": "The Restorer",
+   "n60": "The Giver of Life",
+   "n61": "The Bringer of Death",
+   "n62": "The Ever-Living",
+   "n63": "The Self-Subsisting Sustainer",
+   "n64": "The Self-Sufficient Finder",
+   "n65": "The Noble",
+   "n66": "The One",
+   "n67": "The Unique",
+   "n68": "The Eternal Refuge",
+   "n69": "The Able",
+   "n70": "The All-Powerful",
+   "n71": "The Expediter",
+   "n72": "The Delayer",
+   "n73": "The First",
+   "n74": "The Last",
+   "n75": "The Manifest",
+   "n76": "The Hidden",
+   "n77": "The Governor",
+   "n78": "The Most Exalted",
+   "n79": "The Source of Goodness",
+   "n80": "The Accepter of Repentance",
+   "n81": "The Avenger",
+   "n82": "The Pardoner",
+   "n83": "The Most Kind",
+   "n84": "Owner of All Sovereignty",
+   "n85": "Owner of Majesty and Honour",
+   "n86": "The Equitable",
+   "n87": "The Gatherer",
+   "n88": "The Self-Sufficient",
+   "n89": "The Enricher",
+   "n90": "The Preventer",
+   "n91": "The Creator of Harm",
+   "n92": "The Creator of Good",
+   "n93": "The Light",
+   "n94": "The Guide",
+   "n95": "The Incomparable Originator",
+   "n96": "The Everlasting",
+   "n97": "The Inheritor",
+   "n98": "The Guide to the Right Path",
+   "n99": "The Most Patient",
+   "x1": "Acest nume arată întinderea milei lui Allah, care cuprinde creația Sa.",
+   "x2": "Acest nume arată mila lui Allah față de robii Săi. Prin ea îi călăuzește și îi ajută să I se supună.",
+   "x3": "Lui Allah Îi aparține stăpânirea asupra tuturor lucrurilor. Întreaga creație se află sub cârmuirea Sa.",
+   "x4": "Allah este lipsit de orice imperfecțiune și vrednic de slăvire.",
+   "x5": "Allah este lipsit de orice cusur în esența, atributele și faptele Sale.",
+   "x6": "Unul dintre sensuri este că făpturile sunt ferite de nedreptate din partea Sa. Allah nu nedreptățește pe nimeni.",
+   "x7": "Allah veghează asupra creației Sale și este martor la faptele ei.",
+   "x8": "Allah are putere desăvârșită. Nimeni nu-L poate învinge.",
+   "x9": "Întreaga creație este supusă puterii lui Allah, iar El îi ridică pe cei slăbiți.",
+   "x10": "Măreția și slava Îi aparțin lui Allah. El este lipsit de cusururi și de nedreptate.",
+   "src1": "Sursa: Ibn Baz, comentariu la Kitab at-Tawhid",
+   "src2": "Sursa: Ibn Kathir și as-Saadi, comentariu la 59:23"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}
