@@ -14,11 +14,11 @@ Nëse hyni me Google, unë marr emrin tuaj, adresën e email-it, foton e profili
 
 ## Sinkronizimi
 
-Nëse hyni në llogari, shënjuesit, duatë dhe dhikret e preferuara, recituesit dhe suret e preferuara, ecuria e leximit dhe cilësimet, përfshirë qytetin e zgjedhur nga lista, ruhen në Firebase, shërbimin cloud të Google. Vendndodhja e telefonit, zëri i mikrofonit dhe skedarët tuaj të ezanit nuk dërgohen atje. Kur dilni, shënjuesit dhe ecuria ruhen në cloud dhe fshihen nga telefoni.
+Nëse hyni në llogari, shënjuesit, duatë dhe dhikret e preferuara, recituesit dhe suret e preferuara, ecuria e leximit dhe cilësimet ruhen në Firebase, shërbimin cloud të Google. Vendndodhja e telefonit, zëri i mikrofonit dhe skedarët tuaj të ezanit nuk dërgohen atje. Kur dilni, shënjuesit dhe ecuria ruhen në cloud dhe fshihen nga telefoni.
 
 ## Vendndodhja
 
-Leja duhet vetëm për të gjetur qytetin tuaj, për kohët e namazit dhe drejtimin e Qabes. Aplikacioni kërkon vendndodhje të përafërt dhe vetëm kur është i hapur. Llogaritja bëhet në telefon; unë nuk e marr vendndodhjen tuaj. Emrin e qytetit e jep shërbimi i gjeokodimit të telefonit, zakonisht ai i Google. Mund të mos jepni leje dhe ta zgjidhni qytetin nga lista.
+Leja duhet vetëm për të gjetur qytetin tuaj, për kohët e namazit dhe drejtimin e Qabes. Aplikacioni kërkon vendndodhje të përafërt dhe vetëm kur është i hapur. Llogaritja bëhet në telefon; unë nuk e marr vendndodhjen tuaj. Emrin e qytetit e jep shërbimi i gjeokodimit të telefonit, zakonisht ai i Google. Pa leje, kohët e namazit dhe drejtimi i Qabes nuk shfaqen.
 
 ## Mikrofoni dhe mënyra Përmendësh
 

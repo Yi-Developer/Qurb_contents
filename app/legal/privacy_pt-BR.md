@@ -14,11 +14,11 @@ Se você entrar com o Google, recebo seu nome, endereço de e-mail, foto de perf
 
 ## Sincronização
 
-Se você entrar na conta, os marcadores, duas e adhkar favoritos, recitadores e suratas favoritos, o progresso de leitura e as configurações, incluindo a cidade escolhida na lista, ficam guardados no Firebase, o serviço de nuvem do Google. A localização do celular, o som do microfone e seus próprios arquivos de adhan não são enviados para lá. Ao sair, os marcadores e o progresso são salvos na nuvem e apagados do celular.
+Se você entrar na conta, os marcadores, duas e adhkar favoritos, recitadores e suratas favoritos, o progresso de leitura e as configurações ficam guardados no Firebase, o serviço de nuvem do Google. A localização do celular, o som do microfone e seus próprios arquivos de adhan não são enviados para lá. Ao sair, os marcadores e o progresso são salvos na nuvem e apagados do celular.
 
 ## Localização
 
-A permissão serve apenas para encontrar sua cidade, para os horários de oração e a direção da Caaba. O aplicativo pede uma localização aproximada e só enquanto está aberto. O cálculo é feito no celular; eu não recebo sua localização. O nome da cidade vem do serviço de geocodificação do celular, normalmente o do Google. Você pode recusar e escolher a cidade na lista.
+A permissão serve apenas para encontrar sua cidade, para os horários de oração e a direção da Caaba. O aplicativo pede uma localização aproximada e só enquanto está aberto. O cálculo é feito no celular; eu não recebo sua localização. O nome da cidade vem do serviço de geocodificação do celular, normalmente o do Google. Sem permissão, os horários de oração e a direção da Caaba não aparecem.
 
 ## Microfone e modo De cor
 

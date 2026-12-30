@@ -14,11 +14,11 @@ Agar Google orqali kirsangiz, [Firebase Authentication](https://firebase.google.
 
 ## Sinxronlash
 
-Kirsangiz, Google’ning Firebase bulutida xatchoʻplar, tanlangan duo va zikrlar, sevimli qorilar va suralar, oʻqish jarayoni va sozlamalar, jumladan roʻyxatdan tanlangan shahar saqlanadi. Telefoningiz joylashuvi, mikrofon ovozi va oʻz azon fayllaringiz u yerga yuborilmaydi. Chiqqaningizda xatchoʻplar va jarayon bulutda saqlanib, telefondan oʻchiriladi.
+Kirsangiz, Google’ning Firebase bulutida xatchoʻplar, tanlangan duo va zikrlar, sevimli qorilar va suralar, oʻqish jarayoni va sozlamalar saqlanadi. Telefoningiz joylashuvi, mikrofon ovozi va oʻz azon fayllaringiz u yerga yuborilmaydi. Chiqqaningizda xatchoʻplar va jarayon bulutda saqlanib, telefondan oʻchiriladi.
 
 ## Joylashuv
 
-Ruxsat faqat namoz vaqtlari va Kaʼba yoʻnalishi uchun shahringizni aniqlashga kerak. Ilova taxminiy joyni va faqat ochiq turganda soʻraydi. Hisob telefonning oʻzida bajariladi, men joylashuvingizni olmayman. Shahar nomini telefonning geokodlash xizmati, odatda Google beradi. Ruxsat bermasdan shaharni roʻyxatdan tanlash mumkin.
+Ruxsat faqat namoz vaqtlari va Kaʼba yoʻnalishi uchun shahringizni aniqlashga kerak. Ilova taxminiy joyni va faqat ochiq turganda soʻraydi. Hisob telefonning oʻzida bajariladi, men joylashuvingizni olmayman. Shahar nomini telefonning geokodlash xizmati, odatda Google beradi. Ruxsatsiz namoz vaqtlari va Kaʼba yoʻnalishi koʻrsatilmaydi.
 
 ## Mikrofon va «Yoddan» rejimi
 

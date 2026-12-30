@@ -14,11 +14,11 @@ Google ile giriş yaparsanız, [Firebase Authentication](https://firebase.google
 
 ## Eşitleme
 
-Giriş yaparsanız yer imleriniz, favori dua ve zikirleriniz, favori kâri ve sureleriniz, okuma ilerlemeniz ve listeden seçtiğiniz şehir dahil ayarlarınız Google’ın bulut hizmeti Firebase’de saklanır. Telefonunuzun konumu, mikrofon sesi ve kendi ezan dosyalarınız oraya gönderilmez. Çıkış yaptığınızda yer imleri ve ilerleme buluta kaydedilir ve telefondan silinir.
+Giriş yaparsanız yer imleriniz, favori dua ve zikirleriniz, favori kâri ve sureleriniz, okuma ilerlemeniz ve ayarlarınız Google’ın bulut hizmeti Firebase’de saklanır. Telefonunuzun konumu, mikrofon sesi ve kendi ezan dosyalarınız oraya gönderilmez. Çıkış yaptığınızda yer imleri ve ilerleme buluta kaydedilir ve telefondan silinir.
 
 ## Konum
 
-İzin yalnızca namaz vakitleri ve Kâbe yönü için şehrinizi bulmak üzere gereklidir. Uygulama yaklaşık konumu, yalnızca açıkken ister. Hesaplama telefonunuzda yapılır, konumunuzu almam. Şehir adını telefonun coğrafi kodlama hizmeti, genellikle Google verir. İzin vermeyip şehri listeden seçebilirsiniz.
+İzin yalnızca namaz vakitleri ve Kâbe yönü için şehrinizi bulmak üzere gereklidir. Uygulama yaklaşık konumu, yalnızca açıkken ister. Hesaplama telefonunuzda yapılır, konumunuzu almam. Şehir adını telefonun coğrafi kodlama hizmeti, genellikle Google verir. İzin olmadan namaz vakitleri ve Kâbe yönü gösterilmez.
 
 ## Mikrofon ve Ezber modu
 

@@ -14,11 +14,11 @@ Si inicia sesión con Google, recibo su nombre, dirección de correo electrónic
 
 ## Sincronización
 
-Si inicia sesión, sus marcadores, duas y adhkar favoritos, recitadores y suras favoritos, progreso de lectura y ajustes, incluida la ciudad elegida en la lista, se guardan en Firebase, el servicio en la nube de Google. La ubicación del teléfono, el audio del micrófono y sus propios archivos de adhan no se envían allí. Al cerrar sesión, los marcadores y el progreso se guardan en la nube y se borran del teléfono.
+Si inicia sesión, sus marcadores, duas y adhkar favoritos, recitadores y suras favoritos, progreso de lectura y ajustes se guardan en Firebase, el servicio en la nube de Google. La ubicación del teléfono, el audio del micrófono y sus propios archivos de adhan no se envían allí. Al cerrar sesión, los marcadores y el progreso se guardan en la nube y se borran del teléfono.
 
 ## Ubicación
 
-El permiso solo sirve para encontrar su ciudad y calcular las horas de oración y la dirección de la Kaaba. La aplicación pide una ubicación aproximada y solo mientras está abierta. El cálculo se hace en el teléfono; yo no recibo su ubicación. El nombre de la ciudad lo da el servicio de geocodificación del teléfono, normalmente el de Google. Puede negar el permiso y elegir la ciudad en la lista.
+El permiso solo sirve para encontrar su ciudad y calcular las horas de oración y la dirección de la Kaaba. La aplicación pide una ubicación aproximada y solo mientras está abierta. El cálculo se hace en el teléfono; yo no recibo su ubicación. El nombre de la ciudad lo da el servicio de geocodificación del teléfono, normalmente el de Google. Sin permiso no se muestran las horas de oración ni la dirección de la Kaaba.
 
 ## Micrófono y modo De memoria
 

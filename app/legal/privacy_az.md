@@ -14,11 +14,11 @@ Google ilə daxil olsanız, [Firebase Authentication](https://firebase.google.co
 
 ## Sinxronlaşdırma
 
-Daxil olsanız, əlfəcinlər, seçilmiş dua və zikrlər, sevimli qarilər və surələr, oxu irəliləyişi və siyahıdan seçdiyiniz şəhər daxil olmaqla parametrlər Google-un Firebase buludunda saxlanılır. Telefonun yeri, mikrofon səsi və öz azan fayllarınız ora göndərilmir. Çıxış edəndə əlfəcinlər və irəliləyiş buludda saxlanılır və telefondan silinir.
+Daxil olsanız, əlfəcinlər, seçilmiş dua və zikrlər, sevimli qarilər və surələr, oxu irəliləyişi və parametrlər Google-un Firebase buludunda saxlanılır. Telefonun yeri, mikrofon səsi və öz azan fayllarınız ora göndərilmir. Çıxış edəndə əlfəcinlər və irəliləyiş buludda saxlanılır və telefondan silinir.
 
 ## Məkan
 
-İcazə yalnız namaz vaxtları və Kəbə istiqaməti üçün şəhərinizi müəyyən etməyə lazımdır. Tətbiq təxmini yeri və yalnız açıq olanda soruşur. Hesablama telefonun özündə aparılır, mən yerinizi almıram. Şəhərin adını telefonun geokodlaşdırma xidməti, adətən Google verir. İcazə verməyib şəhəri siyahıdan seçə bilərsiniz.
+İcazə yalnız namaz vaxtları və Kəbə istiqaməti üçün şəhərinizi müəyyən etməyə lazımdır. Tətbiq təxmini yeri və yalnız açıq olanda soruşur. Hesablama telefonun özündə aparılır, mən yerinizi almıram. Şəhərin adını telefonun geokodlaşdırma xidməti, adətən Google verir. İcazə olmadan namaz vaxtları və Kəbə istiqaməti göstərilmir.
 
 ## Mikrofon və «Əzbər» rejimi
 

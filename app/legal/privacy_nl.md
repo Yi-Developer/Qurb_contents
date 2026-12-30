@@ -14,11 +14,11 @@ Als je inlogt met Google, ontvang ik je naam, e-mailadres, profielfoto en accoun
 
 ## Synchronisatie
 
-Als je je aanmeldt, worden bladwijzers, favoriete dua’s en adhkar, favoriete recitatoren en soera’s, leesvoortgang en instellingen, waaronder de stad die je uit de lijst koos, bewaard in Firebase, de clouddienst van Google. De locatie van je telefoon, microfoongeluid en je eigen adhan-bestanden gaan daar niet heen. Bij afmelden worden bladwijzers en voortgang in de cloud bewaard en van de telefoon verwijderd.
+Als je je aanmeldt, worden bladwijzers, favoriete dua’s en adhkar, favoriete recitatoren en soera’s, leesvoortgang en instellingen bewaard in Firebase, de clouddienst van Google. De locatie van je telefoon, microfoongeluid en je eigen adhan-bestanden gaan daar niet heen. Bij afmelden worden bladwijzers en voortgang in de cloud bewaard en van de telefoon verwijderd.
 
 ## Locatie
 
-De toestemming is alleen nodig om je stad te bepalen voor gebedstijden en de richting van de Kaaba. De app vraagt een globale locatie en alleen terwijl hij open is. De berekening gebeurt op je telefoon; ik ontvang je locatie niet. De plaatsnaam komt van de geocodeerdienst van de telefoon, meestal die van Google. Je kunt toestemming weigeren en een stad uit de lijst kiezen.
+De toestemming is alleen nodig om je stad te bepalen voor gebedstijden en de richting van de Kaaba. De app vraagt een globale locatie en alleen terwijl hij open is. De berekening gebeurt op je telefoon; ik ontvang je locatie niet. De plaatsnaam komt van de geocodeerdienst van de telefoon, meestal die van Google. Zonder toestemming worden gebedstijden en de richting van de Kaaba niet getoond.
 
 ## Microfoon en de stand Uit het hoofd
 

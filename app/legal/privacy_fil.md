@@ -14,11 +14,11 @@ Kapag nag-sign in ka gamit ang Google, natatanggap ko ang iyong pangalan, email 
 
 ## Pag-sync
 
-Kung mag-sign in ka, iniimbak sa Firebase, ang cloud service ng Google, ang mga bookmark, paboritong dua at adhkar, paboritong mambabasa at surah, progreso sa pagbasa, at settings, kasama ang lungsod na pinili mo sa listahan. Hindi ipinapadala roon ang lokasyon ng telepono, tunog ng mikropono, at sarili mong adhan file. Kapag nag-sign out, sine-save sa cloud ang mga bookmark at progreso at inaalis sa telepono.
+Kung mag-sign in ka, iniimbak sa Firebase, ang cloud service ng Google, ang mga bookmark, paboritong dua at adhkar, paboritong mambabasa at surah, progreso sa pagbasa, at settings. Hindi ipinapadala roon ang lokasyon ng telepono, tunog ng mikropono, at sarili mong adhan file. Kapag nag-sign out, sine-save sa cloud ang mga bookmark at progreso at inaalis sa telepono.
 
 ## Lokasyon
 
-Kailangan lamang ang pahintulot para malaman ang iyong lungsod, para sa oras ng salah at direksyon ng Kaaba. Tinatayang lokasyon lamang ang hinihingi ng app at kapag bukas lang ito. Sa telepono ginagawa ang pagkalkula; hindi ko natatanggap ang iyong lokasyon. Ang pangalan ng lungsod ay galing sa geocoding service ng telepono, karaniwang sa Google. Maaari kang tumanggi at pumili ng lungsod sa listahan.
+Kailangan lamang ang pahintulot para malaman ang iyong lungsod, para sa oras ng salah at direksyon ng Kaaba. Tinatayang lokasyon lamang ang hinihingi ng app at kapag bukas lang ito. Sa telepono ginagawa ang pagkalkula; hindi ko natatanggap ang iyong lokasyon. Ang pangalan ng lungsod ay galing sa geocoding service ng telepono, karaniwang sa Google. Kung walang pahintulot, hindi ipapakita ang oras ng salah at direksyon ng Kaaba.
 
 ## Mikropono at Recite mode
 

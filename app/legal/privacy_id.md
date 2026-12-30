@@ -14,11 +14,11 @@ Jika Anda masuk dengan Google, saya menerima nama, alamat email, foto profil, da
 
 ## Sinkronisasi
 
-Jika Anda masuk, penanda, doa dan zikir favorit, qari dan surah favorit, kemajuan membaca, serta pengaturan, termasuk kota yang dipilih dari daftar, disimpan di Firebase, layanan cloud Google. Lokasi ponsel, suara mikrofon, dan berkas azan milik Anda tidak dikirim ke sana. Saat keluar, penanda dan kemajuan disimpan di cloud lalu dihapus dari ponsel.
+Jika Anda masuk, penanda, doa dan zikir favorit, qari dan surah favorit, kemajuan membaca, serta pengaturan disimpan di Firebase, layanan cloud Google. Lokasi ponsel, suara mikrofon, dan berkas azan milik Anda tidak dikirim ke sana. Saat keluar, penanda dan kemajuan disimpan di cloud lalu dihapus dari ponsel.
 
 ## Lokasi
 
-Izin hanya diperlukan untuk menentukan kota Anda, demi waktu salat dan arah Ka'bah. Aplikasi meminta lokasi perkiraan dan hanya saat dibuka. Perhitungan dilakukan di ponsel; saya tidak menerima lokasi Anda. Nama kota diberikan oleh layanan geocoding ponsel, biasanya milik Google. Anda boleh menolak izin dan memilih kota dari daftar.
+Izin hanya diperlukan untuk menentukan kota Anda, demi waktu salat dan arah Ka'bah. Aplikasi meminta lokasi perkiraan dan hanya saat dibuka. Perhitungan dilakukan di ponsel; saya tidak menerima lokasi Anda. Nama kota diberikan oleh layanan geocoding ponsel, biasanya milik Google. Tanpa izin, waktu salat dan arah Ka'bah tidak ditampilkan.
 
 ## Mikrofon dan mode Hafalan
 

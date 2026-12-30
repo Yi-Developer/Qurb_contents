@@ -14,11 +14,11 @@ Se iniciar sessão com o Google, recebo o seu nome, endereço de e-mail, fotogra
 
 ## Sincronização
 
-Se iniciar sessão, os marcadores, duas e adhkar favoritos, recitadores e suras favoritos, o progresso de leitura e as definições, incluindo a cidade escolhida na lista, ficam guardados no Firebase, o serviço de nuvem do Google. A localização do telemóvel, o som do microfone e os seus ficheiros de adhan não são enviados para lá. Ao terminar a sessão, os marcadores e o progresso são guardados na nuvem e apagados do telemóvel.
+Se iniciar sessão, os marcadores, duas e adhkar favoritos, recitadores e suras favoritos, o progresso de leitura e as definições ficam guardados no Firebase, o serviço de nuvem do Google. A localização do telemóvel, o som do microfone e os seus ficheiros de adhan não são enviados para lá. Ao terminar a sessão, os marcadores e o progresso são guardados na nuvem e apagados do telemóvel.
 
 ## Localização
 
-A permissão serve apenas para encontrar a sua cidade, para as horas de oração e a direção da Caaba. A aplicação pede uma localização aproximada e só enquanto está aberta. O cálculo é feito no telemóvel; eu não recebo a sua localização. O nome da cidade vem do serviço de geocodificação do telemóvel, normalmente o do Google. Pode recusar e escolher a cidade na lista.
+A permissão serve apenas para encontrar a sua cidade, para as horas de oração e a direção da Caaba. A aplicação pede uma localização aproximada e só enquanto está aberta. O cálculo é feito no telemóvel; eu não recebo a sua localização. O nome da cidade vem do serviço de geocodificação do telemóvel, normalmente o do Google. Sem permissão, as horas de oração e a direção da Caaba não são mostradas.
 
 ## Microfone e modo De cor
 

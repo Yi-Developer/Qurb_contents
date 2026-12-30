@@ -14,11 +14,11 @@ Si vous vous connectez avec Google, je reçois votre nom, votre adresse e-mail, 
 
 ## Synchronisation
 
-Si vous vous connectez, vos signets, douas et adhkar favoris, récitateurs et sourates favoris, votre progression et vos réglages, y compris la ville choisie dans la liste, sont conservés dans Firebase, le service cloud de Google. La position du téléphone, le son du microphone et vos propres fichiers d’adhan n’y sont pas envoyés. À la déconnexion, signets et progression sont enregistrés dans le cloud puis supprimés du téléphone.
+Si vous vous connectez, vos signets, douas et adhkar favoris, récitateurs et sourates favoris, votre progression et vos réglages sont conservés dans Firebase, le service cloud de Google. La position du téléphone, le son du microphone et vos propres fichiers d’adhan n’y sont pas envoyés. À la déconnexion, signets et progression sont enregistrés dans le cloud puis supprimés du téléphone.
 
 ## Localisation
 
-L’autorisation sert uniquement à trouver votre ville pour les heures de prière et la direction de la Kaaba. L’application demande une position approximative, et seulement lorsqu’elle est ouverte. Le calcul se fait sur le téléphone, je ne reçois pas votre position. Le nom de la ville est fourni par le service de géocodage du téléphone, en général celui de Google. Vous pouvez refuser et choisir une ville dans la liste.
+L’autorisation sert uniquement à trouver votre ville pour les heures de prière et la direction de la Kaaba. L’application demande une position approximative, et seulement lorsqu’elle est ouverte. Le calcul se fait sur le téléphone, je ne reçois pas votre position. Le nom de la ville est fourni par le service de géocodage du téléphone, en général celui de Google. Sans autorisation, les heures de prière et la direction de la Kaaba ne s’affichent pas.
 
 ## Microphone et mode Par cœur
 

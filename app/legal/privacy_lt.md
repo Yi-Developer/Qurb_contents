@@ -14,11 +14,11 @@ Jei prisijungiate su „Google“, per [Firebase Authentication](https://firebas
 
 ## Sinchronizavimas
 
-Jei prisijungiate, žymės, mėgstamos duos ir adhkar, mėgstami skaitovai ir suros, skaitymo eiga ir nustatymai, įskaitant iš sąrašo pasirinktą miestą, saugomi „Google“ debesies paslaugoje „Firebase“. Telefono vieta, mikrofono garsas ir jūsų pačių adhan failai ten nesiunčiami. Atsijungiant žymės ir eiga išsaugomos debesyje ir ištrinamos iš telefono.
+Jei prisijungiate, žymės, mėgstamos duos ir adhkar, mėgstami skaitovai ir suros, skaitymo eiga ir nustatymai saugomi „Google“ debesies paslaugoje „Firebase“. Telefono vieta, mikrofono garsas ir jūsų pačių adhan failai ten nesiunčiami. Atsijungiant žymės ir eiga išsaugomos debesyje ir ištrinamos iš telefono.
 
 ## Vieta
 
-Leidimas reikalingas tik jūsų miestui nustatyti – maldos laikams ir Kaabos krypčiai. Programėlė prašo apytikslės vietos ir tik kol yra atidaryta. Skaičiuojama pačiame telefone, jūsų vietos aš negaunu. Miesto pavadinimą pateikia telefono geokodavimo paslauga, dažniausiai „Google“. Galite leidimo neduoti ir pasirinkti miestą iš sąrašo.
+Leidimas reikalingas tik jūsų miestui nustatyti – maldos laikams ir Kaabos krypčiai. Programėlė prašo apytikslės vietos ir tik kol yra atidaryta. Skaičiuojama pačiame telefone, jūsų vietos aš negaunu. Miesto pavadinimą pateikia telefono geokodavimo paslauga, dažniausiai „Google“. Be leidimo maldos laikai ir Kaabos kryptis nerodomi.
 
 ## Mikrofonas ir režimas „Mintinai“
 

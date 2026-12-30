@@ -14,11 +14,11 @@ Nếu bạn đăng nhập bằng Google, tôi nhận được tên, địa chỉ
 
 ## Đồng bộ
 
-Nếu bạn đăng nhập, dấu trang, dua và adhkar yêu thích, người xướng đọc và surah yêu thích, tiến độ đọc và cài đặt, gồm cả thành phố chọn từ danh sách, được lưu trong Firebase, dịch vụ đám mây của Google. Vị trí điện thoại, âm thanh micrô và tệp adhan của riêng bạn không được gửi đến đó. Khi đăng xuất, dấu trang và tiến độ được lưu lên đám mây rồi xóa khỏi điện thoại.
+Nếu bạn đăng nhập, dấu trang, dua và adhkar yêu thích, người xướng đọc và surah yêu thích, tiến độ đọc và cài đặt được lưu trong Firebase, dịch vụ đám mây của Google. Vị trí điện thoại, âm thanh micrô và tệp adhan của riêng bạn không được gửi đến đó. Khi đăng xuất, dấu trang và tiến độ được lưu lên đám mây rồi xóa khỏi điện thoại.
 
 ## Vị trí
 
-Quyền này chỉ cần để xác định thành phố của bạn cho giờ lễ nguyện và hướng Kaaba. Ứng dụng chỉ xin vị trí gần đúng và chỉ khi đang mở. Việc tính toán diễn ra trên điện thoại; tôi không nhận được vị trí của bạn. Tên thành phố do dịch vụ mã hóa địa lý của điện thoại cung cấp, thường là của Google. Bạn có thể từ chối và chọn thành phố từ danh sách.
+Quyền này chỉ cần để xác định thành phố của bạn cho giờ lễ nguyện và hướng Kaaba. Ứng dụng chỉ xin vị trí gần đúng và chỉ khi đang mở. Việc tính toán diễn ra trên điện thoại; tôi không nhận được vị trí của bạn. Tên thành phố do dịch vụ mã hóa địa lý của điện thoại cung cấp, thường là của Google. Nếu không cấp quyền, giờ lễ nguyện và hướng Kaaba sẽ không hiển thị.
 
 ## Micrô và chế độ Đọc thuộc
 

@@ -14,11 +14,11 @@ If you sign in with Google, I receive your name, email address, profile photo an
 
 ## Sync
 
-If you sign in, your bookmarks, favourite duas and adhkar, favourite reciters and surahs, reading progress and settings, including the city you picked from the list, are stored in Firebase, Google’s cloud service. Your phone’s location, microphone audio and your own adhan files are not sent there. When you sign out, bookmarks and progress are saved to the cloud and removed from the phone.
+If you sign in, your bookmarks, favourite duas and adhkar, favourite reciters and surahs, reading progress and settings are stored in Firebase, Google’s cloud service. Your phone’s location, microphone audio and your own adhan files are not sent there. When you sign out, bookmarks and progress are saved to the cloud and removed from the phone.
 
 ## Location
 
-Permission is needed only to find your city for prayer times and the direction of the Kaaba. The app asks for an approximate location and only while it is open. The calculation happens on your phone, and I do not receive your location. The city name comes from your phone’s geocoding service, usually Google’s. You can refuse permission and pick a city from the list.
+Permission is needed only to find your city for prayer times and the direction of the Kaaba. The app asks for an approximate location and only while it is open. The calculation happens on your phone, and I do not receive your location. The city name comes from your phone’s geocoding service, usually Google’s. Without permission, prayer times and the direction of the Kaaba are not shown.
 
 ## Microphone and the Recite mode
 

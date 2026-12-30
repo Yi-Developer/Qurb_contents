@@ -14,11 +14,11 @@ Dacă vă conectați cu Google, primesc numele, adresa de e-mail, fotografia de 
 
 ## Sincronizare
 
-Dacă vă autentificați, semnele de carte, dualele și adhkar-urile favorite, recitatorii și surele favorite, progresul citirii și setările, inclusiv orașul ales din listă, se păstrează în Firebase, serviciul cloud Google. Locația telefonului, sunetul microfonului și fișierele dvs. de adhan nu sunt trimise acolo. La deconectare, semnele de carte și progresul se salvează în cloud și se șterg de pe telefon.
+Dacă vă autentificați, semnele de carte, dualele și adhkar-urile favorite, recitatorii și surele favorite, progresul citirii și setările se păstrează în Firebase, serviciul cloud Google. Locația telefonului, sunetul microfonului și fișierele dvs. de adhan nu sunt trimise acolo. La deconectare, semnele de carte și progresul se salvează în cloud și se șterg de pe telefon.
 
 ## Locație
 
-Permisiunea este necesară doar pentru a afla orașul dvs., pentru orele de rugăciune și direcția Kaabei. Aplicația cere o locație aproximativă și numai cât este deschisă. Calculul se face pe telefon; eu nu primesc locația dvs. Numele orașului vine de la serviciul de geocodare al telefonului, de obicei cel Google. Puteți refuza și alege orașul din listă.
+Permisiunea este necesară doar pentru a afla orașul dvs., pentru orele de rugăciune și direcția Kaabei. Aplicația cere o locație aproximativă și numai cât este deschisă. Calculul se face pe telefon; eu nu primesc locația dvs. Numele orașului vine de la serviciul de geocodare al telefonului, de obicei cel Google. Fără permisiune, orele de rugăciune și direcția Kaabei nu se afișează.
 
 ## Microfon și modul Pe de rost
 

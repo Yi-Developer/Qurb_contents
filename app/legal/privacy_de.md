@@ -14,11 +14,11 @@ Wenn Sie sich mit Google anmelden, erhalte ich über [Firebase Authentication](h
 
 ## Synchronisierung
 
-Wenn Sie sich anmelden, werden Lesezeichen, bevorzugte Duas und Adhkar, Lieblingsrezitatoren und -suren, Lesefortschritt und Einstellungen einschließlich der aus der Liste gewählten Stadt in Firebase, dem Cloud-Dienst von Google, gespeichert. Der Standort des Telefons, Mikrofonaufnahmen und eigene Adhan-Dateien werden nicht dorthin gesendet. Beim Abmelden werden Lesezeichen und Fortschritt in der Cloud gesichert und vom Telefon entfernt.
+Wenn Sie sich anmelden, werden Lesezeichen, bevorzugte Duas und Adhkar, Lieblingsrezitatoren und -suren, Lesefortschritt und Einstellungen in Firebase, dem Cloud-Dienst von Google, gespeichert. Der Standort des Telefons, Mikrofonaufnahmen und eigene Adhan-Dateien werden nicht dorthin gesendet. Beim Abmelden werden Lesezeichen und Fortschritt in der Cloud gesichert und vom Telefon entfernt.
 
 ## Standort
 
-Die Berechtigung dient nur dazu, Ihre Stadt für die Gebetszeiten und die Richtung der Kaaba zu bestimmen. Die App fragt nur den ungefähren Standort ab und nur, solange sie geöffnet ist. Berechnet wird auf dem Telefon, ich erhalte Ihren Standort nicht. Den Stadtnamen liefert der Geokodierungsdienst des Telefons, meist der von Google. Sie können die Berechtigung ablehnen und die Stadt aus der Liste wählen.
+Die Berechtigung dient nur dazu, Ihre Stadt für die Gebetszeiten und die Richtung der Kaaba zu bestimmen. Die App fragt nur den ungefähren Standort ab und nur, solange sie geöffnet ist. Berechnet wird auf dem Telefon, ich erhalte Ihren Standort nicht. Den Stadtnamen liefert der Geokodierungsdienst des Telefons, meist der von Google. Ohne Berechtigung werden Gebetszeiten und die Richtung der Kaaba nicht angezeigt.
 
 ## Mikrofon und der Auswendig-Modus
 

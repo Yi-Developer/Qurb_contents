@@ -14,11 +14,11 @@ Ako se prijavite preko Google-a, primam vaše ime, imejl adresu, profilnu fotogr
 
 ## Sinhronizacija
 
-Ako se prijavite, oznake, omiljene dove i zikrovi, omiljeni učači i sure, napredak čitanja i podešavanja, uključujući grad izabran sa liste, čuvaju se u usluzi Firebase, u oblaku kompanije Google. Lokacija telefona, zvuk mikrofona i vaše datoteke ezana ne šalju se tamo. Pri odjavi se oznake i napredak sačuvaju u oblaku i brišu sa telefona.
+Ako se prijavite, oznake, omiljene dove i zikrovi, omiljeni učači i sure, napredak čitanja i podešavanja čuvaju se u usluzi Firebase, u oblaku kompanije Google. Lokacija telefona, zvuk mikrofona i vaše datoteke ezana ne šalju se tamo. Pri odjavi se oznake i napredak sačuvaju u oblaku i brišu sa telefona.
 
 ## Lokacija
 
-Dozvola je potrebna samo da se odredi vaš grad radi vremena molitve i pravca Kabe. Aplikacija traži približnu lokaciju i to samo dok je otvorena. Računanje se obavlja na telefonu; ja ne primam vašu lokaciju. Naziv grada daje usluga geokodiranja telefona, obično Google. Možete odbiti dozvolu i izabrati grad sa liste.
+Dozvola je potrebna samo da se odredi vaš grad radi vremena molitve i pravca Kabe. Aplikacija traži približnu lokaciju i to samo dok je otvorena. Računanje se obavlja na telefonu; ja ne primam vašu lokaciju. Naziv grada daje usluga geokodiranja telefona, obično Google. Bez dozvole se vremena molitve i pravac Kabe ne prikazuju.
 
 ## Mikrofon i režim Napamet
 
