@@ -1,1758 +1,1758 @@
 {
  "cat": {
-  "Waking up and sleep": "起床和睡觉",
-  "Prayer (Salah)": "祈祷（礼拜）",
-  "Home and mosque": "家和清真寺",
-  "Clothing and ablution": "服装和沐浴",
-  "Food and drink": "食物和饮料",
+  "Waking up and sleep": "起床与睡眠",
+  "Prayer (Salah)": "礼拜",
+  "Home and mosque": "居家与清真寺",
+  "Clothing and ablution": "衣着与小净",
+  "Food and drink": "饮食",
   "Travel": "旅行",
-  "Hardship and trials": "艰辛与考验",
+  "Hardship and trials": "困难与考验",
   "Illness and death": "疾病与死亡",
-  "Rain, wind and sky": "雨、风和天空",
-  "Family and children": "家庭和孩子",
-  "Remembrance and repentance": "纪念和悔改",
-  "Interaction and conduct": "互动与行为",
-  "Hajj and Umrah": "朝觐和副朝",
-  "Miscellaneous": "杂项"
+  "Rain, wind and sky": "雨、风与天空",
+  "Family and children": "家庭与子女",
+  "Remembrance and repentance": "记主与忏悔",
+  "Interaction and conduct": "待人与举止",
+  "Hajj and Umrah": "朝觐与副朝",
+  "Miscellaneous": "其他"
  },
  "sets": {
-  "morning": "早上阿兹卡斯",
-  "evening": "晚上阿兹卡斯",
-  "prayer": "祷告后",
-  "sleep": "睡觉前"
+  "morning": "晨间赞词",
+  "evening": "晚间赞词",
+  "prayer": "礼拜之后",
+  "sleep": "睡前"
  },
  "items": {
   "hisn.32.3": {
-   "t": "witr 中的 qunut 的 Dua (3)",
-   "tr": "安拉啊，我们唯有崇拜你，我们向你祈祷和顶礼，我们向你努力和加速；我们希望得到你的仁慈，并害怕你的惩罚——事实上，你的惩罚将会降临到不信道者身上。安拉啊，我们祈求你的帮助和宽恕，我们用善意赞美你，我们不拒绝你，我们相信你，我们在你面前谦卑自己，我们放弃那些拒绝你的人。",
-   "s": "Bayhaqi - from Umar, mawquf · Al-Sunan al-Kubra № 3187 · Hisn al-Muslim № 118",
+   "t": "奇数拜中的古努特杜阿 (3)",
+   "tr": "真主啊，我们只崇拜你，只向你礼拜和叩头，只为你奋勉和奔走；我们希望你的慈悯，畏惧你的惩罚——的确，你的惩罚必将降临不信者。真主啊，我们求你援助，求你饶恕，我们以善美赞颂你，不否认你，我们信仰你，顺服你，并远离否认你的人。",
+   "s": "Bayhaqi - 传自 Umar，mawquf · Al-Sunan al-Kubra № 3187 · Hisn al-Muslim № 118",
    "tl": "Allāhumma iyyāka na‘bud, walaka nuṣallī wanasjud, wa-ilayka nas‘ā wanaḥfid, narjū raḥmatak, wanakhshā ‘adhābak, inna ‘adhābaka bi-l-kāfirīna mulḥaq. Allāhumma innā nasta‘īnuk, wanastaghfiruk, wanuthnī ‘alayka-l-khayr, walā nakfuruk, wanu’minu bik, wanakhḍa‘u lak, wanakhla‘u man yakfuruk"
   },
   "hisn.9.1": {
-   "t": "完成小净后（1）",
-   "tr": "我见证，除了安拉，没有别的神，他是孤独的，没有伴侣，我见证穆罕默德是他的仆人和使者。\n无论谁说这句话，天堂的八扇门都打开了。",
+   "t": "完成小净后 (1)",
+   "tr": "我作证：除真主外别无神灵，他独一无二；我又作证：穆罕默德是他的仆人和使者。\n谁念了这段话，乐园的八道门都为他敞开。",
    "s": "Muslim № 234 · Hisn al-Muslim № 13",
    "tl": "Ashhadu an lā ilāha illā-llāhu waḥdahu lā sharīka lah, wa-ashhadu anna muḥammadan ‘abduhu warasūluh"
   },
   "hisn.11.1": {
-   "t": "进屋后",
-   "tr": "我们以真主的名义进入，以真主的名义离开，我们依靠我们的主。\n然后用萨拉姆问候家人。",
+   "t": "进家门时",
+   "tr": "我们奉真主之名进入，奉真主之名离开，我们托靠我们的主。\n然后向家人道色兰。",
    "s": "Abu Dawud № 5096 · Hisn al-Muslim № 18",
    "tl": "Bismi-llāhi walajnā, wabismi-llāhi kharajnā, wa‘alā rabbinā tawakkalnā"
   },
   "hisn.19.2": {
-   "t": "礼拜 (sujud) (2)",
-   "tr": "真主啊，我们的主啊，荣耀归于你，赞美归于你。安拉啊，请原谅我。",
+   "t": "叩头中 (2)",
+   "tr": "与鞠躬时相同。",
    "s": "Bukhari № 794 · Muslim № 484 · Hisn al-Muslim № 42",
    "tl": "Subḥānaka-llāhumma rabbanā wabiḥamdik, Allāhumma-ghfir lī"
   },
   "hisn.56.3": {
-   "t": "贾纳扎祈祷中为死去的孩子祈祷 (3)",
-   "tr": "安拉啊，请使他成为我们的先行者，走在我们前面的人，并给予他奖赏。 ——哈桑·巴斯里如是说。",
-   "s": "Bukhari, in a note · Al-Jana’iz 65 · Hisn al-Muslim № 161",
+   "t": "殡礼中为夭折孩童的杜阿 (3)",
+   "tr": "真主啊，求你使他成为我们的先行者、先去者和报酬。——哈桑·巴士里曾这样念。",
+   "s": "Bukhari, 见注释 · Al-Jana’iz 65 · Hisn al-Muslim № 161",
    "tl": "Allāhumma-j‘alhu lanā faraṭā, wasalafā, wa-ajrā"
   },
   "hisn.30.1": {
-   "t": "睡眠中感到焦虑、恐惧或孤独时",
-   "tr": "我寻求安拉完美话语的庇护，免受他的愤怒和惩罚，免受他仆人的邪恶，来自魔鬼的低语和他们对我的攻击。",
+   "t": "睡眠中焦虑、恐惧或孤独时",
+   "tr": "我以真主完美的言辞求庇护，免遭他的恼怒和惩罚，免遭他的仆人的伤害，免遭恶魔的教唆，免遭它们来到我跟前。",
    "s": "Abu Dawud № 3893 · Tirmidhi № 3528 · Hisn al-Muslim № 113",
    "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti min ghaḍabihi wa‘iqābih, washarri ‘ibādih, wamin hamazāti-sh-shayāṭīni wa-an yaḥḍurūn"
   },
   "hisn.18.1": {
-   "t": "鞠躬后起身（1）",
-   "tr": "安拉垂听赞美他的人。",
+   "t": "鞠躬起身时 (1)",
+   "tr": "真主听见赞颂他的人。",
    "s": "Bukhari № 689 · Hisn al-Muslim № 38",
    "tl": "Sami‘a-llāhu liman ḥamidah"
   },
   "hisn.18.3": {
-   "t": "鞠躬后起身（3）",
-   "tr": "（赞美）充满诸天、大地和天地间的一切，并充满你此后所要的一切。你配得赞美和荣耀——这是仆人最真实的话，我们都是你的仆人。安拉啊，没有人能够扣留你所给予的，也没有人能够给予你所扣留的，富人的财富在你面前也不会受益。",
+   "t": "鞠躬起身时 (3)",
+   "tr": "（这赞颂）充满诸天、大地和天地之间，并充满此后你所意欲的一切。你应受赞颂和光荣——这是仆人所说的最真实的话，我们都是你的仆人。真主啊，你所赐予的，无人能阻止；你所阻止的，无人能赐予；在你那里，富人的财富对他毫无益处。",
    "s": "Muslim № 477 · Hisn al-Muslim № 40",
    "tl": "Mil’a-s-samāwāti wamil’a-l-arḍi wamā baynahumā, wamil’a mā shi’ta min shay’in ba‘d, ahla-th-thanā’i wa-l-majd, aḥaqqu mā qāla-l-‘abd, wakullunā laka ‘abd, Allāhumma lā māni‘a limā a‘ṭayt, walā mu‘ṭiya limā mana‘t, walā yanfa‘u dhā-l-jaddi minka-l-jadd"
   },
   "hisn.1.4": {
-   "t": "醒来后（4）",
-   "tr": "背诵古兰经“Al Imran”的第 190-200 节经文，开头是：\n...（至本章末尾）\n事实上，天地的创造以及昼夜的更替对于那些有悟性的人来说都是迹象……\n时间：晚上醒来时，看着天空。",
+   "t": "醒来时 (4)",
+   "tr": "诵读“仪姆兰的家属”章第190-200节，开头是：\n……（直到本章结束）\n的确，在天地的创造中，在昼夜的更替中，对有理智的人确有许多迹象……\n何时：夜间醒来仰望天空时。",
    "s": "Bukhari № 6215 · Muslim № 763 · Hisn al-Muslim № 4",
    "tl": "Inna fī khalqi-s-samāwāti wa-l-arḍi wa-khtilāfi-l-layli wa-n-nahāri la’āyātin li-ūlī-l-albāb"
   },
   "hisn.52.1": {
-   "t": "提示临终者作清真言",
-   "tr": "临终遗言是“????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????? ?????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????临终者会被温柔地想起这些话。",
+   "t": "提醒临终者念作证词",
+   "tr": "谁临终的最后一句话是“لاَ إِلَهَ إِلاَّ اللَّهُ”（除真主外别无神灵），谁就进入乐园。应温和地提醒临终者念这句话。",
    "s": "Abu Dawud № 3116 · Hisn al-Muslim № 153",
    "tl": "Lā ilāha illā-llāh"
   },
   "hisn.60.1": {
-   "t": "参观墓地时",
-   "tr": "这些住宅的居民、信徒和穆斯林，愿你们平安！事实上，如果真主愿意，我们将加入你们。 （愿真主怜悯我们这些先行者和后来者。）我祈求真主保佑我们和你们幸福。",
+   "t": "探望坟地时",
+   "tr": "这些住所中的信士们和穆斯林们啊，愿你们平安！如果真主意欲，我们必将与你们相会。（愿真主慈悯我们当中先去的人和后来的人。）我为我们和你们向真主祈求安康。",
    "s": "Muslim № 974 · Hisn al-Muslim № 165",
    "tl": "As-salāmu ‘alaykum ahla-d-diyār, mina-l-mu’minīna wa-l-muslimīn, wa-innā in shā’a-llāhu bikum lāḥiqūn, (wayarḥamu-llāhu-l-mustaqdimīna minnā wa-l-musta’khirīn) as’alu-llāha lanā walakumu-l-‘āfiya"
   },
   "hisn.13.1": {
-   "t": "进入清真寺后",
-   "tr": "右脚进入并说：\n我向全能的安拉寻求庇护，寻求他高贵的面容和他永恒的权威，免受可恶的魔鬼的侵害。以真主的名义，愿真主的使者祈祷与平安。安拉啊，请为我打开你仁慈的大门。",
+   "t": "进清真寺时",
+   "tr": "先迈右脚进入，并念：\n我求伟大的真主，以他尊贵的面容和无始的权柄，保护我免遭被驱逐的恶魔伤害。奉真主之名，愿祝福与平安归于真主的使者。真主啊，求你为我打开你慈悯的门。",
    "s": "Abu Dawud № 466 · Muslim № 713 · Hisn al-Muslim № 20",
    "tl": "A‘ūdhu bi-llāhi-l-‘aẓīm, wabiwajhihi-l-karīm, wasulṭānihi-l-qadīm, mina-sh-shayṭāni-r-rajīm, bismi-llāh, wa-ṣ-ṣalātu wa-s-salāmu ‘alā rasūli-llāh, Allāhumma-ftaḥ lī abwāba raḥmatik"
   },
   "hisn.24.8": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (8)",
-   "tr": "安拉啊，凭借你对看不见的知识和你对创造的力量——让我活下去，只要你知道生命对我有好处，当你知道死亡对我有好处时，就带走我。安拉啊，我祈求您在秘密和公开场合敬畏您，在满足和愤怒中求真言，在财富和贫困中节制，求永无止境的幸福，求不停止的喜乐，求对您的法令的满足，求死后安逸的生活，求仰望您的面容的喜悦，求与您见面的渴望——没有有害的苦难和误导性的考验。安拉啊，请用信仰的装饰来装饰我们，使我们成为受到正确引导的向导。",
+   "t": "末次作证词后、出拜前的杜阿 (8)",
+   "tr": "真主啊，以你对幽玄的知识和对万物的大能——当你知道生对我有益时，求你让我活着；当你知道死对我有益时，求你让我归去。真主啊，我向你祈求在隐秘和公开时都敬畏你，在喜悦和愤怒时都说真理之言，在富裕和贫穷时都保持适中；我祈求不尽的恩典、不断的喜悦、对你的定然的满意、死后的安逸生活、观看你的面容的喜乐以及与你相会的渴望——没有伤害人的灾难，也没有使人迷误的磨难。真主啊，求你以信仰的装饰来装饰我们，使我们成为得正道的引路人。",
    "s": "Nasa'i № 1305 · Ahmad · Hisn al-Muslim № 62",
    "tl": "Allāhumma bi‘ilmika-l-ghayb, waqudratika ‘alā-l-khalq, aḥyinī mā ‘alimta-l-ḥayāta khayran lī, watawaffanī idhā ‘alimta-l-wafāta khayran lī, Allāhumma innī as’aluka khashyataka fī-l-ghaybi wa-sh-shahāda, wa-as’aluka kalimata-l-ḥaqqi fī-r-riḍā wa-l-ghaḍab, wa-as’aluka-l-qaṣda fī-l-ghinā wa-l-faqr, wa-as’aluka na‘īman lā yanfad, wa-as’aluka qurrata ‘aynin lā tanqaṭi‘, wa-as’aluka-r-riḍā ba‘da-l-qaḍā’, wa-as’aluka barda-l-‘ayshi ba‘da-l-mawt, wa-as’aluka ladhdhata-n-naẓari ilā wajhik, wa-sh-shawqa ilā liqā’ika fī ghayri ḍarrā’a muḍirra, walā fitnatin muḍilla, Allāhumma zayyinnā bizīnati-l-īmān, wa-j‘alnā hudātan muhtadīn"
   },
   "hisn.22.1": {
-   "t": "塔沙胡德（坐着）",
-   "tr": "向安拉问好，祈祷和一切美好的事物。先知啊，愿你平安，愿真主的怜悯和祝福。愿和平降临在我们和真主的正义仆人身上。我见证除安拉外绝无应有的神，我见证穆罕默德是他的仆人和使者。",
+   "t": "作证词（跪坐）",
+   "tr": "一切祝贺、礼拜和美好的言行都归于真主。先知啊，愿你平安，愿真主的慈悯和吉庆归于你。愿我们和真主的清廉的仆人们平安。我作证：除真主外别无神灵；我又作证：穆罕默德是他的仆人和使者。",
    "s": "Bukhari № 831 · Muslim № 402 · Hisn al-Muslim № 52",
    "tl": "At-taḥiyyātu lillāh, wa-ṣ-ṣalawāt, wa-ṭ-ṭayyibāt, as-salāmu ‘alayka ayyuhā-n-nabiyyu waraḥmatu-llāhi wabarakātuh, as-salāmu ‘alaynā wa‘alā ‘ibādi-llāhi-ṣ-ṣāliḥīn, ashhadu an lā ilāha illā-llāh, wa-ashhadu anna muḥammadan ‘abduhu warasūluh"
   },
   "hisn.37.2": {
-   "t": "当担心统治者的不公正时（2）",
-   "tr": "真主是最伟大的！安拉比他所有的创造物更强大，安拉比我所恐惧和提防的事物更强大。我向真主寻求庇护，除了他之外，没有别的神，除非得到他的允许，否则他会阻止七层天堂落入地球——免受你的仆人某某、他的军队、来自精灵和人类的追随者和支持者的邪恶。安拉啊，请保护我免受他们的邪恶侵害。您的赞美是伟大的，您保护的人是强大的，您的名字是值得称颂的，除了您之外，没有上帝。 - 3次。",
+   "t": "害怕统治者不公时 (2)",
+   "tr": "真主至大！真主比他的一切被造物更强大，真主比我所害怕和提防的更强大。我求庇护于真主，除他外别无神灵，他支撑七层天，不让它们坠落到大地上，除非得到他的许可——求他保护我免遭你的仆人某某及其军队、追随者和支持者，无论是精灵还是人类的伤害。真主啊，求你保护我免遭他们的伤害。对你的赞颂是伟大的，受你保护的人是强大的，你的尊名是多福的，除你外别无神灵。——3遍。",
    "s": "Bukhari, \"al-Adab al-Mufrad\" № 708 · Hisn al-Muslim № 130",
    "tl": "Allāhu akbar, Allāhu a‘azzu min khalqihi jamī‘ā, Allāhu a‘azzu mimmā akhāfu wa-aḥdhar, a‘ūdhu bi-llāhi-l-ladhī lā ilāha illā huw, al-mumsiki-s-samāwāti-s-sab‘i an yaqa‘na ‘alā-l-arḍi illā bi-idhnih, min sharri ‘abdika fulān, wajunūdihi wa-atbā‘ihi wa-ashyā‘ih, mina-l-jinni wa-l-ins, Allāhumma kun lī jāran min sharrihim, jalla thanā’uka wa‘azza jāruk, watabāraka-smuk, walā ilāha ghayruk"
   },
   "hisn.130.10": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (10)",
-   "tr": "先知ﷺ教导皈依伊斯兰教的人如何祈祷：\n安拉啊，宽恕我，怜悯我，引导我，赐予我幸福，供养我——这些话为你聚集了今世和后世的美好。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (10)",
+   "tr": "先知 ﷺ 教导归信伊斯兰的人这样祈祷：\n真主啊，求你饶恕我，慈悯我，引导我，赐我安康，供给我——这些话为你汇集了今世和后世的幸福。",
    "s": "Muslim № 2697 · Hisn al-Muslim № 263",
    "tl": "Allāhumma-ghfir lī, wa-rḥamnī, wa-hdinī, wa‘āfinī wa-rzuqnī"
   },
   "hisn.67.1": {
-   "t": "当看到新月时",
-   "tr": "真主是最伟大的！安拉啊，让这个月充满我们的安全和信仰，安全和伊斯兰教，并在你所爱和满意的事情上取得成功，我们的主。我们的主和你们的主是安拉。",
+   "t": "见到新月时",
+   "tr": "真主至大！真主啊，求你使这新月带着平安与信仰、安康与伊斯兰升临我们，并使我们成功地做你所喜爱、所满意的事，我们的主啊。我们的主和你的主是真主。",
    "s": "Tirmidhi № 3451 · Darimi · Hisn al-Muslim № 175",
    "tl": "Allāhu akbar, Allāhumma ahillahu ‘alaynā bi-l-amni wa-l-īmān, wa-s-salāmati wa-l-islām, wa-t-tawfīqi limā tuḥibbu rabbanā watarḍā, rabbunā warabbuka-llāh"
   },
   "hisn.7.1": {
-   "t": "离开厕所后",
-   "tr": "我请求你的原谅。\n何时：离开时；右脚离开。",
+   "t": "出厕所时",
+   "tr": "求你饶恕。\n何时：出来时；先迈右脚出来。",
    "s": "Abu Dawud № 30 · Tirmidhi № 7 · Hisn al-Muslim № 11",
    "tl": "Ghufrānak"
   },
   "hisn.24.1": {
-   "t": "最后一次 tashahhud 之后、萨拉姆之前的 Dua (1)",
-   "tr": "安拉啊，我向你寻求庇护，免遭坟墓的惩罚、火狱的惩罚、生与死的考验以及达加尔审判的邪恶。",
+   "t": "末次作证词后、出拜前的杜阿 (1)",
+   "tr": "真主啊，我求你保护，免遭坟墓的刑罚，免遭火狱的刑罚，免遭生与死的磨难，免遭旦扎里的磨难之恶。",
    "s": "Bukhari № 1377 · Muslim № 588 · Hisn al-Muslim № 55",
    "tl": "Allāhumma innī a‘ūdhu bika min ‘adhābi-l-qabr, wamin ‘adhābi jahannam, wamin fitnati-l-maḥyā wa-l-mamāt, wamin sharri fitnati-l-masīḥi-d-dajjāl"
   },
   "hisn.41.2": {
-   "t": "为了偿还债务（2）",
-   "tr": "安拉啊，我向你寻求庇护，使我免受焦虑和悲伤、软弱和懒惰、吝啬和怯懦、债务负担和人民的压迫。",
+   "t": "为偿还债务 (2)",
+   "tr": "第34章中的杜阿。",
    "s": "Bukhari № 2893 · Hisn al-Muslim № 137",
    "tl": "Allāhumma innī a‘ūdhu bika mina-l-hammi wa-l-ḥazan…"
   },
   "hisn.79.1": {
-   "t": "杜阿为新婚夫妇",
-   "tr": "愿真主保佑你们，赐福给你们，并使你们俩在善事上团结起来。",
+   "t": "为新婚夫妇的杜阿",
+   "tr": "愿真主赐福于你，愿他降福于你，愿他使你们俩在善美中结合。",
    "s": "Abu Dawud № 2130 · Tirmidhi № 1091 · Hisn al-Muslim № 190",
    "tl": "Bāraka-llāhu lak, wabāraka ‘alayk, wajama‘a baynakumā fī khayr"
   },
   "hisn.40.1": {
-   "t": "当对信仰有怀疑时（一）",
-   "tr": "寻求真主的庇护（??????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+   "t": "对信仰产生疑虑时 (1)",
+   "tr": "向真主求庇护（أَعُوذُ بِاللَّهِ），并停止思考引起疑虑的事。",
    "s": "Bukhari № 3276 · Muslim № 134 · Hisn al-Muslim № 133",
    "tl": "(A‘ūdhu bi-llāh)"
   },
   "hisn.118.1": {
-   "t": "在萨法和马尔瓦的山上",
-   "tr": "接近萨法时，先知ﷺ背诵道： ץِнَّ ََََََََْ َ ََِْ َ ِِْ ََََِِ ِ َهِ （事实上，萨法和玛尔瓦是安拉的象征之一）说： ََََُْ ََِـ ََََ َ َهَ ِهِ - 我从安拉开始的事情开始。他爬上去，直到看到天房，然后转向朝拜，说道：\n安拉是最伟大的（3次）。除真主外，别无上帝，他是孤独的，没有伙伴；他拥有统治权和赞美，他拥有掌管万有的能力。万物非主，唯有安拉；他履行了他的诺言，帮助了他的仆人，并独自击败了同盟者。\n说这句话 3 次，在他们之间做杜阿；在 Marwah - 与 Safa 相同。",
+   "t": "在萨法和麦尔卧山上",
+   "tr": "先知 ﷺ 走近萨法时诵读：إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ（萨法和麦尔卧确是真主的标识），并说：أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ——我从真主开始的地方开始。他登上去，直到看见克尔白，然后面向朝向说：\n真主至大（3遍）。除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。除真主外别无神灵，他独一；他实践了诺言，援助了他的仆人，独自击败了联军。\n这样念3遍，其间做杜阿；在麦尔卧与在萨法相同。",
    "s": "Muslim № 1218 · Hisn al-Muslim № 236",
    "tl": "Inna-ṣ-ṣafā wa-l-marwata min sha‘ā’iri-llāh\nAbda’u bimā bada’a-llāhu bih\nAllāhu akbar, Allāhu akbar, Allāhu akbar, lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, lā ilāha illā-llāhu waḥdah, anjaza wa‘dah, wanaṣara ‘abdah, wahazama-l-aḥzāba waḥdah"
   },
   "hisn.63.2": {
-   "t": "求雨（二）",
-   "tr": "安拉啊，请赐予我们雨水吧！ （3次）",
+   "t": "求雨的杜阿 (2)",
+   "tr": "真主啊，求你赐我们雨水！（3遍）",
    "s": "Bukhari № 1014 · Muslim № 897 · Hisn al-Muslim № 170",
    "tl": "Allāhumma aghithnā, Allāhumma aghithnā, Allāhumma aghithnā"
   },
   "hisn.34.1": {
-   "t": "为焦虑和悲伤（1）",
-   "tr": "安拉啊，我是你的仆人，你仆人和婢女的儿子。我的发丝在你手中，你对我的决定已执行，你对我的审判是公义的。我以您命名的每一个名字，或在您的圣书中启示您，或教导您的任何创造物，或您自己保存在未见的知识中的每一个名字，请求您使《古兰经》成为我心中的泉水，我胸中的光明，消除我的悲伤，消除我的焦虑。\n无论谁说这句话，安拉都会消除他的悲伤，并用欢乐取而代之。",
+   "t": "忧虑和悲伤时 (1)",
+   "tr": "真主啊，我是你的仆人，是你的男仆和女仆的儿子。我的额发在你的手中，你对我的判决必定执行，你对我的定夺是公正的。我以你的每一个尊名祈求你——你用以自称的，或在你的经典中降示的，或教给你的某个被造物的，或在你那里的幽玄知识中独自保留的——求你使古兰经成为我心中的春天、我胸中的光明，消除我的悲伤，驱散我的忧虑。\n谁念了这段话，真主就消除他的悲伤，代之以喜悦。",
    "s": "Ahmad № 3712 · Hisn al-Muslim № 120",
    "tl": "Allāhumma innī ‘abduk, ibnu ‘abdik, ibnu amatik, nāṣiyatī biyadik, māḍin fiyya ḥukmuk, ‘adlun fiyya qaḍā’uk, as’aluka bikulli-smin huwa laka sammayta bihi nafsak, aw anzaltahu fī kitābik, aw ‘allamtahu aḥadan min khalqik, awi-sta’tharta bihi fī ‘ilmi-l-ghaybi ‘indak, an taj‘ala-l-qur’āna rabī‘a qalbī, wanūra ṣadrī, wajalā’a ḥuznī, wadhahāba hammī"
   },
   "hisn.130.11": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (11)",
-   "tr": "最好的祈求是 ?????? ?????? ???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (11)",
+   "tr": "最好的杜阿是الْحَمْدُ لِلَّهِ，最好的记主词是لاَ إِلَهَ إِلاَّ اللَّهُ。",
    "s": "Tirmidhi № 3383 · Ibn Majah № 3800 · Hisn al-Muslim № 264",
    "tl": "Al-ḥamdu lillāh\nLā ilāha illā-llāh"
   },
   "hisn.28.11": {
-   "t": "睡觉前（11）",
-   "tr": "安拉啊，看不见和看见的全知者，天地的创造者，万物的主宰和主宰！我见证除你之外，绝无上帝。我向你寻求庇护，免遭我灵魂的邪恶、魔鬼的邪恶和他对多神教的召唤，以及免于给自己带来邪恶或给穆斯林带来邪恶。",
+   "t": "睡前 (11)",
+   "tr": "与早晨记主词第11条相同。",
    "s": "Abu Dawud № 5067 · Tirmidhi № 3392 · Hisn al-Muslim № 109",
    "tl": "Allāhumma ‘ālima-l-ghaybi wa-sh-shahāda…"
   },
   "hisn.16.2": {
-   "t": "祈祷开始时的 Dua（第一首大赞歌之后）(2)",
-   "tr": "真主啊，荣耀归于你，赞美归于你，你的名是受称颂的，你的威严是受尊崇的，除你之外，绝无应受崇拜的。",
+   "t": "拜功开端的杜阿（首次大赞后） (2)",
+   "tr": "真主啊，赞美你，颂扬你；你的尊名是多福的，你的尊严是崇高的，除你外别无神灵。",
    "s": "Abu Dawud № 775 · Tirmidhi № 242 · Hisn al-Muslim № 28",
    "tl": "Subḥānaka-llāhumma wabiḥamdik, watabāraka-smuk, wata‘ālā jadduk, walā ilāha ghayruk"
   },
   "hisn.45.1": {
-   "t": "如何赶走魔鬼和他的低语",
-   "tr": "寻求安拉的庇护： ????????????????????????????????????",
-   "s": "Abu Dawud № 4781 · Ibn Majah · Quran 16:98 · Hisn al-Muslim № 141",
+   "t": "如何驱赶恶魔及其教唆",
+   "tr": "向真主求庇护：أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ。",
+   "s": "Abu Dawud № 4781 · Ibn Majah · 古兰经 16:98 · Hisn al-Muslim № 141",
    "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
   },
   "hisn.53.1": {
-   "t": "遭受不幸的人的杜阿",
-   "tr": "确实，我们属于安拉，我们也归向他。安拉啊，请奖励我的不幸，并用更好的东西来代替我。\n无论谁说这句话，安拉一定会给他一个更好的替代者。",
+   "t": "遭遇不幸者的杜阿",
+   "tr": "我们确是属于真主的，我们必将归于他。真主啊，求你在我的不幸中报酬我，并以更好的替换它。\n谁念了这段话，真主必定赐给他更好的替换。",
    "s": "Muslim № 918 · Hisn al-Muslim № 154",
    "tl": "Innā lillāhi wa-innā ilayhi rāji‘ūn, Allāhumma jurnī fī muṣībatī wa-akhlif lī khayran minhā"
   },
   "hisn.87.1": {
-   "t": "致曾帮助过你的人",
-   "tr": "愿真主以美好回报你。 ——以此表达最好的谢意。",
+   "t": "对帮助过你的人",
+   "tr": "愿真主以善报答你。——这表达了最好的感谢。",
    "s": "Tirmidhi № 2035 · Hisn al-Muslim № 198",
    "tl": "Jazāka-llāhu khayrā"
   },
   "hisn.90.1": {
-   "t": "献给给你财富的人",
-   "tr": "愿真主保佑您的家庭和财富。",
+   "t": "对愿把财产给你的人",
+   "tr": "愿真主在你的家人和财产中赐福于你。",
    "s": "Bukhari № 2049 · Hisn al-Muslim № 201",
    "tl": "Bāraka-llāhu laka fī ahlika wamālik"
   },
   "hisn.28.9": {
-   "t": "睡觉前（9）",
-   "tr": "安拉啊，七层天的主宰和强大宝座的主宰，我们的主宰和万物的主宰，五谷和枣核的分裂者，托拉、福音和古兰经的启示者！我向你寻求庇护，免受你所持有的一切邪恶之害。安拉啊，你是第一位的，在你之前没有任何事物；你是最后的，在你之后没有任何东西；你是显圣者，没有什么高于你；你是隐藏者，没有什么比你更接近了。还清我们的债务，让我们摆脱贫困。",
+   "t": "睡前 (9)",
+   "tr": "真主啊，七层天的主，伟大阿尔什的主，我们的主，万物的主，使谷粒和枣核绽开的主，降示讨拉特、引支勒和古兰经的主！我求你保护，免遭你所抓住额发的一切之恶。真主啊，你是最先的，在你之前没有任何物；你是最后的，在你之后没有任何物；你是极显著的，在你之上没有任何物；你是极隐微的，没有任何物比你更近。求你替我们偿还债务，使我们摆脱贫穷。",
    "s": "Muslim № 2713 · Hisn al-Muslim № 107",
    "tl": "Allāhumma rabba-s-samāwāti-s-sab‘i warabba-l-‘arshi-l-‘aẓīm, rabbanā warabba kulli shay’, fāliqa-l-ḥabbi wa-n-nawā, wamunzila-t-tawrāti wa-l-injīli wa-l-furqān, a‘ūdhu bika min sharri kulli shay’in anta ākhidhun bināṣiyatih. Allāhumma anta-l-awwalu falaysa qablaka shay’, wa-anta-l-ākhiru falaysa ba‘daka shay’, wa-anta-ẓ-ẓāhiru falaysa fawqaka shay’, wa-anta-l-bāṭinu falaysa dūnaka shay’, iqḍi ‘annā-d-dayna wa-aghninā mina-l-faqr"
   },
   "hisn.130.12": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (12)",
-   "tr": "“持久的善行”（al-baqiyat as-salihat）： אََََِْ ٌِِِ ََََُِْ َِِّهُِ َهَِ ََِهَ َِِّ ?????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (12)",
+   "tr": "“长存的善功”（巴基亚特·撒利哈特）：سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ。",
    "s": "Ahmad № 513 (A. Shakir) · Hisn al-Muslim № 265",
    "tl": "Subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar, walā ḥawla walā quwwata illā bi-llāh"
   },
   "hisn.37.1": {
-   "t": "当担心统治者的不公正时（1）",
-   "tr": "安拉啊，七层天和强大宝座的主宰，求你保护我免受某某（说出他的名字）和他的支持者在你的创造物中的侵害，以免他们中的任何一个人急于伤害我或犯罪。你保护的人是强大的，你的赞美是伟大的，除了你之外，没有神。",
+   "t": "害怕统治者不公时 (1)",
+   "tr": "真主啊，七层天的主，伟大阿尔什的主，求你保护我免遭某某（说出名字）及其在你的被造物中的支持者的伤害，不让他们中的任何人急于伤害我或侵犯我。受你保护的人是强大的，对你的赞颂是伟大的，除你外别无神灵。",
    "s": "Bukhari, \"al-Adab al-Mufrad\" № 707 · Hisn al-Muslim № 129",
    "tl": "Allāhumma rabba-s-samāwāti-s-sab‘, warabba-l-‘arshi-l-‘aẓīm, kun lī jāran min fulāni bni fulān, wa-aḥzābihi min khalā’iqik, an yafruṭa ‘alayya aḥadun minhum aw yaṭghā, ‘azza jāruk, wajalla thanā’uk, walā ilāha illā ant"
   },
   "hisn.24.9": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (9)",
-   "tr": "安拉啊，我祈求你——因为你是独一者，自足者，既不生育也不诞生，没有人能与你相比——宽恕我的罪过，你是宽恕者，仁慈者。",
+   "t": "末次作证词后、出拜前的杜阿 (9)",
+   "tr": "真主啊，我祈求你——因为你是独一的，是万物所仰赖的，你没有生育，也没有被生育，没有任何物与你相等——求你饶恕我的罪过；你是至赦的，是至慈的。",
    "s": "Nasa'i № 1301 · Ahmad · Hisn al-Muslim № 63",
    "tl": "Allāhumma innī as’aluka yā-llāhu bi-annaka-l-wāḥidu-l-aḥadu-ṣ-ṣamadu-l-ladhī lam yalid walam yūlad walam yakun lahu kufūn aḥad, an taghfira lī dhunūbī innaka anta-l-ghafūru-r-raḥīm"
   },
   "hisn.27.13": {
-   "t": "早上和晚上阿德卡 (13)",
-   "tr": "我对安拉为主、伊斯兰教为宗教、穆罕默德为先知感到满意。 - 3次;安拉一定会让他在审判日感到高兴。",
+   "t": "早晚记主词 (13)",
+   "tr": "我喜悦真主为主，喜悦伊斯兰为宗教，喜悦穆罕默德 ﷺ 为先知。——3遍；在审判日，真主必定使他喜悦。",
    "s": "Abu Dawud № 5072 · Ahmad · Hisn al-Muslim № 87",
    "tl": "Raḍītu bi-llāhi rabbā, wabi-l-islāmi dīnā, wabimuḥammadin ṣallā-llāhu ‘alayhi wasallama nabiyyā"
   },
   "hisn.112.1": {
-   "t": "为你侮辱过的人杜阿",
-   "tr": "安拉啊，任何被我侮辱的信徒——请让这成为他在复活日接近你的一种方式。",
+   "t": "为你辱骂过的人的杜阿",
+   "tr": "真主啊，无论我辱骂过哪一位信士，求你使这件事在复活日成为他接近你的途径。",
    "s": "Bukhari № 6361 · Muslim № 2601 · Hisn al-Muslim № 230",
    "tl": "Allāhumma fa-ayyumā mu’minin sababtuhu fa-j‘al dhālika lahu qurbatan ilayka yawma-l-qiyāma"
   },
   "hisn.25.7": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后） (7)",
-   "tr": "万物非主，唯有安拉，他没有伙伴。统治权属于他，一切赞美都属于他，他赐予生命，也导致死亡，他对万事都有能力。 （晨礼和昏礼之后 10 次。）",
+   "t": "出拜后的记主词（拜后） (7)",
+   "tr": "……他使人生，使人死，他对万事是大能的。——晨礼和昏礼后10遍。",
    "s": "Tirmidhi № 3474 · Ahmad · Hisn al-Muslim № 72",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu yuḥyī wayumītu wahuwa ‘alā kulli shay’in qadīr"
   },
   "hisn.15.1": {
-   "t": "听到拜恩时的话（一）",
-   "tr": "在宣礼员之后重复除“hayya 'ala-s-salah”和“hayya 'ala-l-falah”之外的所有内容 - 在此说：\n除了安拉之外，没有任何力量和能力。",
+   "t": "听到宣礼时的话 (1)",
+   "tr": "跟着宣礼员重复每一句，但听到“快来礼拜”和“快来成功”时念：\n无法无力，唯凭真主。",
    "s": "Bukhari № 613 · Muslim № 385 · Hisn al-Muslim № 22",
    "tl": "Lā ḥawla walā quwwata illā bi-llāh"
   },
   "hisn.101.2": {
-   "t": "留下的人——致行人（2）",
-   "tr": "愿真主赐予你虔诚作为道路的准备，宽恕你的罪过，让你无论身在何处都容易过上好日子。",
+   "t": "留下的人对旅行者 (2)",
+   "tr": "愿真主赐你敬畏作为旅途的干粮，饶恕你的罪过，无论你在哪里都使你易于行善。",
    "s": "Tirmidhi № 3444 · Hisn al-Muslim № 213",
    "tl": "Zawwadaka-llāhu-t-taqwā, waghafara dhanbak, wayassara laka-l-khayra ḥaythu mā kunt"
   },
   "hisn.10.2": {
-   "t": "离开家后（2）",
-   "tr": "安拉啊，我向你寻求庇护，免遭误入歧途或被引入歧途，免遭滑倒或被迫滑倒，免遭冤屈或被冤枉，免于无知行事或被无知对待。",
+   "t": "出家门时 (2)",
+   "tr": "真主啊，我求你保护，使我不迷误，也不被人引入迷误；不失足，也不被人绊倒；不亏负人，也不受人亏负；不愚昧待人，也不受愚昧对待。",
    "s": "Abu Dawud № 5094 · Nasa'i № 5486 · Tirmidhi · Hisn al-Muslim № 17",
    "tl": "Allāhumma innī a‘ūdhu bika an aḍill, aw uḍall, aw azill, aw uzall, aw aẓlim, aw uẓlam, aw ajhal, aw yujhala ‘alayy"
   },
   "hisn.9.3": {
-   "t": "完成小净后（3）",
-   "tr": "安拉啊，荣耀归于你，赞美归于你。我见证除了您之外没有上帝，我请求您的宽恕并向您悔改。",
+   "t": "完成小净后 (3)",
+   "tr": "真主啊，赞美你，颂扬你。我作证：除你外别无神灵，我求你饶恕，我向你忏悔。",
    "s": "Nasa'i · Al-Sunan al-Kubra № 9829 · Hisn al-Muslim № 15",
    "tl": "Subḥānaka-llāhumma wabiḥamdik, ashhadu an lā ilāha illā ant, astaghfiruka wa-atūbu ilayk"
   },
   "hisn.34.2": {
-   "t": "为焦虑和悲伤（2）",
-   "tr": "安拉啊，我向你寻求庇护，使我免受焦虑和悲伤、软弱和懒惰、吝啬和怯懦、债务负担和人民的压迫。",
+   "t": "忧虑和悲伤时 (2)",
+   "tr": "真主啊，我求你保护，免遭忧虑和悲伤、软弱和懒惰、吝啬和胆怯、债务的重压和人们的欺压。",
    "s": "Bukhari № 2893 · Hisn al-Muslim № 121",
    "tl": "Allāhumma innī a‘ūdhu bika mina-l-hammi wa-l-ḥazan, wa-l-‘ajzi wa-l-kasal, wa-l-bukhli wa-l-jubn, waḍala‘i-d-dayni waghalabati-r-rijāl"
   },
   "hisn.27.23": {
-   "t": "早上和晚上阿德卡 (23)",
-   "tr": "我寻求真主完美话语的庇护，远离他所创造的邪恶。 - 晚上3次；那天晚上，有毒生物的螫刺不会伤害他。",
+   "t": "早晚记主词 (23)",
+   "tr": "我以真主完美的言辞求庇护，免遭他所创造之物的伤害。——晚上3遍；当夜毒虫的叮咬不会伤害他。",
    "s": "Tirmidhi № 3437 · Ahmad · Hisn al-Muslim № 97",
    "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti min sharri mā khalaq"
   },
   "hisn.106.2": {
-   "t": "当发生愉快或不愉快的事情时（2）",
-   "tr": "遇到不愉快的事：\n在任何情况下都赞美真主。",
+   "t": "遇到喜事或不悦之事时 (2)",
+   "tr": "遇到不悦之事时：\n在任何情况下，一切赞颂全归真主。",
    "s": "Ibn Majah № 3803 · Ibn as-Sunni · al-Hakim · Hisn al-Muslim № 218",
    "tl": "Al-ḥamdu lillāhi ‘alā kulli ḥāl"
   },
   "hisn.115.1": {
-   "t": "Talbiyah（朝觐或副朝期间的受戒）",
-   "tr": "我在你面前，阿拉啊，我在这里！我在这里，你没有伙伴，我在这里！事实上，赞美、恩典和统治都属于你，你没有伙伴。",
+   "t": "应召词（正朝或副朝受戒时）",
+   "tr": "我响应你的召唤，真主啊，我响应你的召唤！我响应你的召唤，你没有同伴，我响应你的召唤！一切赞颂、恩典和权柄确是你的，你没有同伴。",
    "s": "Bukhari № 1549 · Muslim № 1184 · Hisn al-Muslim № 233",
    "tl": "Labbayka-llāhumma labbayk, labbayka lā sharīka laka labbayk, inna-l-ḥamd, wa-n-ni‘ma, laka wa-l-mulk, lā sharīka lak"
   },
   "hisn.27.24": {
-   "t": "早上和晚上阿德卡 (24)",
-   "tr": "向先知致敬 ﷺ - 早上 10 次，晚上 10 次： ?????? ??????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????在审判日接受他的代祷。",
+   "t": "早晚记主词 (24)",
+   "tr": "祝福先知 ﷺ——早晨10遍，晚上10遍：اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ——这样的人将在审判日得到他的说情。",
    "s": "Tabarani · Ibn Abi Asim · As-Salat № 61 · Hisn al-Muslim № 98",
    "tl": "Allāhumma ṣalli wasallim ‘alā nabiyyinā muḥammad"
   },
   "hisn.68.2": {
-   "t": "开斋后 (iftar) (2)",
-   "tr": "安拉啊，我以包容万物的仁慈请求你——原谅我。",
+   "t": "开斋时 (2)",
+   "tr": "真主啊，我以你包罗万物的慈悯祈求你——求你饶恕我。",
    "s": "Ibn Majah № 1753 · Hisn al-Muslim № 177",
    "tl": "Allāhumma innī as’aluka biraḥmatika-l-latī wasi‘at kulla shay’in an taghfira lī"
   },
   "hisn.62.1": {
-   "t": "听到雷声后",
-   "tr": "荣耀归于那一位，雷霆因他的赞美而荣耀他，天使也因敬畏他而荣耀他。\n阿卜杜拉·伊本·阿兹-祖拜尔一听到雷声，就会停止说话，说出这样的话。",
+   "t": "听到雷声时",
+   "tr": "赞美真主，雷霆赞颂他，众天使也因畏惧他而赞颂他。\n阿卜杜拉·本·祖拜尔听到雷声时，就停止谈话，念这段话。",
    "s": "Bukhari, \"al-Adab al-Mufrad\" № 723 · Malik · Al-Muwatta 2/992 · Hisn al-Muslim № 168",
    "tl": "Subḥāna-l-ladhī yusabbiḥu-r-ra‘du biḥamdihi wa-l-malā’ikatu min khīfatih"
   },
   "hisn.70.1": {
-   "t": "吃完饭后（1）",
-   "tr": "赞美真主，他给了我这些，并在我没有任何力量的情况下为我提供了它。 - 过去的罪孽被宽恕。",
+   "t": "饭后 (1)",
+   "tr": "一切赞颂全归真主，他赐我这食物，供给我，而我自己无力无能。——过去的罪过得到饶恕。",
    "s": "Abu Dawud № 4023 · Tirmidhi № 3458 · Ibn Majah № 3285 · Hisn al-Muslim № 180",
    "tl": "Al-ḥamdu lillāhi-l-ladhī aṭ‘amanī hādhā, warazaqanīh, min ghayri ḥawlin minnī walā quwwa"
   },
   "hisn.38.1": {
-   "t": "对敌人的恳求",
-   "tr": "安拉啊，天书的启示者，计算迅速，击败同盟者！安拉啊，击败他们并动摇他们。",
+   "t": "抵御敌人的杜阿",
+   "tr": "真主啊，降示经典的主，清算迅速的主，求你击败联军！真主啊，求你击败他们，震撼他们。",
    "s": "Muslim № 1742 · Hisn al-Muslim № 131",
    "tl": "Allāhumma munzila-l-kitāb, sarī‘a-l-ḥisāb, ihzimi-l-aḥzāb, Allāhumma-hzimhum wazalzilhum"
   },
   "hisn.70.2": {
-   "t": "吃完后（2）",
-   "tr": "赞美真主——赞美丰富、纯洁和有福；我们的主啊，赞美是永远不够的，是永远不会被放弃的，也是人不能没有的。",
+   "t": "饭后 (2)",
+   "tr": "一切赞颂全归真主——众多、纯洁、吉庆的赞颂；永不嫌多、永不放弃、不可缺少的赞颂，我们的主啊。",
    "s": "Bukhari № 5458 · Hisn al-Muslim № 181",
    "tl": "Al-ḥamdu lillāhi ḥamdan kathīran ṭayyiban mubārakan fīh, ghayra makfiyyin walā muwadda‘, walā mustaghnan ‘anhu rabbanā"
   },
   "hisn.9.2": {
-   "t": "完成小净后（2）",
-   "tr": "安拉啊，请使我成为悔改者之一，使我成为净化自己的人之一。",
+   "t": "完成小净后 (2)",
+   "tr": "真主啊，求你使我成为忏悔的人，使我成为洁净的人。",
    "s": "Tirmidhi № 55 · Hisn al-Muslim № 14",
    "tl": "Allāhumma-j‘alnī mina-t-tawwābīn, wa-j‘alnī mina-l-mutaṭahhirīn"
   },
   "hisn.5.1": {
-   "t": "脱衣服之前",
-   "tr": "以安拉的名义。 - 这是精灵的眼睛和人的裸体之间的屏障。",
+   "t": "脱衣前",
+   "tr": "奉真主之名。——这是精灵的眼睛与人的羞体之间的帷幕。",
    "s": "Tirmidhi № 606 · Hisn al-Muslim № 9",
    "tl": "Bismi-llāh"
   },
   "hisn.27.1": {
-   "t": "早上和晚上的阿德卡 (1)",
-   "tr": "时间：早上 - 晨曦后至日出；晚上 - 晡礼之后直到日落（许多学者也允许在昏礼之后）。\nAyat al-Kursi（2:255，上文第 25 章中的文字）。谁在早上念诵它，就可以免受精灵的伤害，直到晚上，晚上念诵它，直到早晨。",
-   "s": "al-Hakim № 2064 · Quran 2:255 · Hisn al-Muslim № 75",
+   "t": "早晚记主词 (1)",
+   "tr": "何时：早晨——晨礼后到日出；晚上——晡礼后到日落（许多学者也允许在昏礼后）。\n库尔西经文（2:255，经文见上面第25章）。谁在早晨诵读，就受保护免遭精灵伤害直到晚上；谁在晚上诵读，就受保护直到早晨。",
+   "s": "al-Hakim № 2064 · 古兰经 2:255 · Hisn al-Muslim № 75",
    "tl": "Allāhu lā ilāha illā huwa-l-ḥayyu-l-qayyūmu lā ta’khudhuhu sinatun walā nawmun lahu mā fī-s-samāwāti wamā fī-l-arḍi man dhā-l-ladhī yashfa‘u ‘indahu illā bi-idhnihi ya‘lamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishay’in min ‘ilmihi illā bimā shā’a wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍa walā ya’ūduhu ḥifẓuhumā wahuwa-l-‘aliyyu-l-‘aẓīm"
   },
   "hisn.41.1": {
-   "t": "用于偿还债务 (1)",
-   "tr": "安拉啊，你的合法性足以使我满足于你的非法性，并以你的恩惠使我独立于除你之外的一切。 - 先知ﷺ说，如果一个人欠了一座山那么大的债务，安拉会解决它。",
+   "t": "为偿还债务 (1)",
+   "tr": "真主啊，求你使我满足于你所准许的，而不需要你所禁止的；求你以你的恩惠使我除你之外不求任何人。——先知 ﷺ 说：即使一个人的债务像山一样大，真主也会替他偿还。",
    "s": "Tirmidhi № 3563 · Hisn al-Muslim № 136",
    "tl": "Allāhumma-kfinī biḥalālika ‘an ḥarāmik, wa-aghninī bifaḍlika ‘amman siwāk"
   },
   "hisn.124.1": {
-   "t": "对于身体的疼痛",
-   "tr": "将手放在疼痛部位并说：\n3次，\n然后7次：\n我寻求安拉和他的力量的庇护，以免受我所感受和所恐惧的邪恶的影响。",
+   "t": "身体疼痛时",
+   "tr": "把手放在疼痛处，念：\n3遍，\n然后7遍：\n我求庇护于真主和他的大能，免遭我所感到和所担忧之恶。",
    "s": "Muslim № 2202 · Hisn al-Muslim № 243",
    "tl": "Bismi-llāh\nA‘ūdhu bi-llāhi waqudratihi min sharri mā ajidu wa-uḥādhir"
   },
   "hisn.27.14": {
-   "t": "早晚阿德卡 (14)",
-   "tr": "永生者啊，自我维持者啊，靠着你的仁慈，我寻求帮助：纠正我所有的事务，不要让我独自一人，哪怕是一眨眼的时间。",
+   "t": "早晚记主词 (14)",
+   "tr": "永生的主啊，维护万物的主啊，我凭你的慈悯求援：求你改善我的一切事务，不要把我交给我自己，哪怕一眨眼的工夫。",
    "s": "al-Hakim № 2000 · Nasa'i · Al-Sunan al-Kubra № 10405 · Hisn al-Muslim № 88",
    "tl": "Yā ḥayyu yā qayyūmu biraḥmatika astaghīthu aṣliḥ lī sha’nī kullahu walā takilnī ilā nafsī ṭarfata ‘ayn"
   },
   "hisn.55.1": {
-   "t": "Janazah 祈祷中为死者祈祷的杜阿（在第三次大赞歌之后）(1)",
-   "tr": "安拉啊，宽恕他，怜悯他，赐予他福祉，宽恕他。尊重他的接待，扩大他的入口，用水、雪和冰雹清洗他，洗净他的罪孽，就像你洗净白衣上的污垢一样。作为交换，给他一个比他的家更好的家，一个比他的家人更好的家庭，一个比他的配偶更好的配偶，让他进入天堂，并保护他免受坟墓的惩罚和火的惩罚。",
+   "t": "殡礼中为亡人的杜阿（第三次大赞后） (1)",
+   "tr": "真主啊，求你饶恕他，慈悯他，赐他安康，原谅他。求你优厚地款待他，拓宽他的入口，用水、雪和冰雹洗涤他，洗净他的罪过，犹如你洗净白衣上的污垢。求你赐他比他的家更好的家，比他的家人更好的家人，比他的配偶更好的配偶，让他进入乐园，保护他免遭坟墓的刑罚和火狱的刑罚。",
    "s": "Muslim № 963 · Hisn al-Muslim № 156",
    "tl": "Allāhumma-ghfir lahu wa-rḥamh, wa‘āfih, wa-‘fu ‘anh, wa-akrim nuzulah, wawassi‘ mudkhalah, wa-ghsilhu bi-l-mā’i wa-th-thalji wa-l-barad, wanaqqihi mina-l-khaṭāyā kamā naqqayta-th-thawba-l-abyaḍa mina-d-danas, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, wazawjan khayran min zawjih, wa-adkhilhu-l-janna, wa-a‘idhhu min ‘adhābi-l-qabri wa‘adhābi-n-nār"
   },
   "hisn.21.2": {
-   "t": "诵读《古兰经》期间的礼拜 (sajdat at-tilawah) (2)",
-   "tr": "安拉啊，请为我记录这次礼拜的奖赏，用它除去我的罪孽负担，使它成为我与你的宝藏，并从我那里接受它，就像你从你的仆人达乌德那里接受它一样。",
+   "t": "诵读古兰经时的叩头 (2)",
+   "tr": "真主啊，求你因这次叩头为我记录一份报酬，为我免去一份罪责，使它成为我在你那里的储蓄，并接受我的叩头，犹如你接受你的仆人达伍德的叩头。",
    "s": "Tirmidhi № 579 · Hisn al-Muslim № 51",
    "tl": "Allāhumma-ktub lī bihā ‘indaka ajrā, waḍa‘ ‘annī bihā wizrā, wa-j‘alhā lī ‘indaka dhukhrā, wataqabbalhā minnī kamā taqabbaltahā min ‘abdika dāwud"
   },
   "hisn.19.3": {
-   "t": "礼拜 (sujud) (3)",
-   "tr": "最荣耀、最神圣、天使和圣灵之主（吉普利尔）。",
+   "t": "叩头中 (3)",
+   "tr": "与鞠躬时相同。",
    "s": "Muslim № 487 · Hisn al-Muslim № 43",
    "tl": "Subbūḥun quddūs, rabbu-l-malā’ikati wa-r-rūḥ"
   },
   "hisn.29.1": {
-   "t": "如果你晚上翻来覆去",
-   "tr": "除真主、独一者、征服者、诸天、大地及其间万物的主宰、全能者、宽恕者外，绝无应受崇拜的。",
+   "t": "夜里辗转难眠时",
+   "tr": "除真主外别无神灵，他是独一的，是制服一切的，是诸天、大地和天地之间的主，是万能的，是至赦的。",
    "s": "al-Hakim № 1980 · Nasa'i · Hisn al-Muslim № 112",
    "tl": "Lā ilāha illā-llāhu-l-wāḥidu-l-qahhār, rabbu-s-samāwāti wa-l-arḍi wamā baynahumā-l-‘azīzu-l-ghaffār"
   },
   "hisn.101.1": {
-   "t": "留下的人——致行人（一）",
-   "tr": "我将你的宗教、你的可信度和你的行为的结论托付给安拉。",
+   "t": "留下的人对旅行者 (1)",
+   "tr": "我把你的宗教、你的诚信和你的善功的结局托付给真主。",
    "s": "Tirmidhi № 3443 · Ahmad · Hisn al-Muslim № 212",
    "tl": "Astawdi‘u-llāha dīnak, wa-amānatak, wakhawātīma ‘amalik"
   },
   "hisn.17.3": {
-   "t": "鞠躬 (ruku') (3)",
-   "tr": "最荣耀、最神圣、天使和圣灵之主（吉普利尔）。",
+   "t": "鞠躬中 (3)",
+   "tr": "至洁的主，至圣的主，众天使和鲁哈（哲布勒伊莱）的主。",
    "s": "Muslim № 487 · Hisn al-Muslim № 35",
    "tl": "Subbūḥun quddūs, rabbu-l-malā’ikati wa-r-rūḥ"
   },
   "hisn.119.1": {
    "t": "阿拉法日",
-   "tr": "最好的祈求是阿拉法日的祈求，也是我和我之前的先知所说的最好的祈求：\n除真主外，别无上帝，他是孤独的，没有伙伴；他拥有统治权和赞美，他拥有掌管万有的能力。",
+   "tr": "最好的杜阿是阿拉法日的杜阿，我和我以前的众先知所说的最好的话是：\n除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。",
    "s": "Tirmidhi № 3585 · Hisn al-Muslim № 237",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr"
   },
   "hisn.2.1": {
-   "t": "穿衣服时",
-   "tr": "赞美真主，他给了我这件衣服，并且在我没有任何力量的情况下为我提供了它。",
+   "t": "穿衣时",
+   "tr": "一切赞颂全归真主，他赐我这衣服穿，供给我，而我自己无力无能。",
    "s": "Abu Dawud № 4023 · Tirmidhi · Hisn al-Muslim № 5",
    "tl": "Al-ḥamdu lillāhi-l-ladhī kasānī hādhā (ath-thawb) warazaqanīhi min ghayri ḥawlin minnī walā quwwa"
   },
   "hisn.61.1": {
-   "t": "当风吹过的时候（一）",
-   "tr": "安拉啊，我向你祈求它的好处，我向你寻求庇护，免受它的邪恶。",
+   "t": "刮风时 (1)",
+   "tr": "真主啊，我向你祈求它的好处，求你保护我免遭它的坏处。",
    "s": "Abu Dawud № 5097 · Ibn Majah · Hisn al-Muslim № 166",
    "tl": "Allāhumma innī as’aluka khayrahā, wa-a‘ūdhu bika min sharrihā"
   },
   "hisn.14.1": {
-   "t": "离开清真寺后",
-   "tr": "左脚离开并说：\n以真主的名义，愿真主的使者祈祷与平安。安拉啊，我向您祈求您的恩惠。安拉啊，请保护我免受可恶的魔鬼的侵害。",
+   "t": "出清真寺时",
+   "tr": "先迈左脚出去，并念：\n奉真主之名，愿祝福与平安归于真主的使者。真主啊，我向你祈求你的恩惠。真主啊，求你保护我免遭被驱逐的恶魔伤害。",
    "s": "Muslim № 713 · Ibn Majah № 771 · Hisn al-Muslim № 21",
    "tl": "Bismi-llāhi wa-ṣ-ṣalātu wa-s-salāmu ‘alā rasūli-llāh, Allāhumma innī as’aluka min faḍlik, Allāhumma-‘ṣimnī mina-sh-shayṭāni-r-rajīm"
   },
   "hisn.31.2": {
-   "t": "如果你看到一个噩梦",
-   "tr": "向安拉寻求庇护，远离魔鬼和所见的邪恶 3 次： ????????????????????????????????????????????????????????????????????????",
+   "t": "做了噩梦时",
+   "tr": "向真主求庇护，免遭恶魔和所见之梦的坏处，3遍：أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ。",
    "s": "Muslim № 2262 · Hisn al-Muslim № 114",
    "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
   },
   "hisn.33.1": {
-   "t": "维特萨拉姆之后",
-   "tr": "荣耀归于至圣君王。 - 3 次，第三次大声并拖长，添加： ََِّ َََِِِكََِ َََُِِّ - 天使和圣灵之主。",
+   "t": "奇数拜出拜后",
+   "tr": "赞美君王，至洁的主。——3遍，第三遍高声并拉长声音，再加上：رَبِّ الْمَلاَئِكَةِ وَالرُّوحِ——众天使和鲁哈的主。",
    "s": "Nasa'i № 1699 · Daraqutni · Hisn al-Muslim № 119",
    "tl": "Subḥāna-l-maliki-l-quddūs\nRabbi-l-malā’ikati wa-r-rūḥ"
   },
   "hisn.24.7": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (7)",
-   "tr": "安拉啊，我祈求你赐予我天堂，并寻求你的庇护，使我免于火狱。",
+   "t": "末次作证词后、出拜前的杜阿 (7)",
+   "tr": "真主啊，我向你祈求乐园，求你保护我免遭火狱。",
    "s": "Abu Dawud № 792 · Hisn al-Muslim № 61",
    "tl": "Allāhumma innī as’aluka-l-jannata wa-a‘ūdhu bika mina-n-nār"
   },
   "hisn.92.1": {
-   "t": "当害怕陷入逃避（多神教）时",
-   "tr": "安拉啊，我向您寻求庇护，避免故意与您交往，并为我不知道的事情请求您的宽恕。",
+   "t": "害怕陷入以物配主时",
+   "tr": "真主啊，我求你保护，使我不明知故犯地以物配你；我所不知道的，我求你饶恕。",
    "s": "Ahmad № 19606 · Hisn al-Muslim № 203",
    "tl": "Allāhumma innī a‘ūdhu bika an ushrika bika wa-anā a‘lam, wa-astaghfiruka limā lā a‘lam"
   },
   "hisn.127.1": {
-   "t": "献祭（宰杀）时",
-   "tr": "以安拉的名义，安拉是最伟大的。安拉啊，这是来自你，也是为了你。安拉啊，接受我吧。",
+   "t": "宰牲时",
+   "tr": "奉真主之名，真主至大。真主啊，这来自你，也为了你。真主啊，求你接受我的。",
    "s": "Muslim № 1967 · Bayhaqi · Hisn al-Muslim № 246",
    "tl": "Bismi-llāhi wa-llāhu akbar, Allāhumma minka walak, Allāhumma taqabbal minnī"
   },
   "hisn.130.4": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (4)",
-   "tr": "说这比太阳升起的一切更受先知ﷺ的喜爱。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (4)",
+   "tr": "念这段话，对先知 ﷺ 来说比太阳所照临的一切更可爱。",
    "s": "Muslim № 2695 · Hisn al-Muslim № 257",
    "tl": "Subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar"
   },
   "hisn.80.1": {
-   "t": "新郎的杜阿（在与妻子第一次见面时）和购买动物时",
-   "tr": "安拉啊，我祈求你赐予她善良和你创造她的善良品质，并寻求你的庇护，使我免受她的邪恶和你创造她的邪恶品质。\n何时： 与妻子第一次见面时 - 将手放在她的额头上（头的前面）；购买骆驼时 - 握住其驼峰的顶部。",
+   "t": "新郎的杜阿（初见妻子时）及购买牲畜时",
+   "tr": "真主啊，我向你祈求她的好处和你赋予她的天性的好处，求你保护我免遭她的坏处和你赋予她的天性的坏处。\n何时：初次与妻子相见时——把手放在她的前额（头的前部）；购买骆驼时——抓住它的驼峰顶部。",
    "s": "Abu Dawud № 2160 · Ibn Majah № 2252 · Hisn al-Muslim № 191",
    "tl": "Allāhumma innī as’aluka khayrahā wakhayra mā jabaltahā ‘alayh, wa-a‘ūdhu bika min sharrihā washarri mā jabaltahā ‘alayh"
   },
   "hisn.121.1": {
-   "t": "扔鹅卵石时的 Takbir（jamarat）",
-   "tr": "投掷每块鹅卵石时，请说“ََُ”。在第一根和第二根支柱之后 - 向前移动，面向朝拜站立，举起双手并做出 dua。第三次（Jamrat al-Aqabah）之后 - 不要停止。",
+   "t": "射石时的大赞",
+   "tr": "投每一颗石子时念اللَّهُ أَكْبَرُ。投完第一根和第二根石柱后——向前走，面向朝向站立，举起双手做杜阿。投完第三根（阿格白石柱）后——不要停留。",
    "s": "Bukhari № 1751 · Muslim № 1218 · Hisn al-Muslim № 239",
    "tl": "Allāhu akbar"
   },
   "hisn.69.2": {
-   "t": "吃饭前（2）",
-   "tr": "安拉所喂养的人，让他说：\n安拉啊，请保佑我们，并给我们提供更好的东西。\n他赐牛奶给谁喝：\n安拉啊，请保佑我们，并赐予我们更多。",
+   "t": "饭前 (2)",
+   "tr": "真主赐谁食物，谁就念：\n真主啊，求你在这食物中赐福我们，并赐我们比这更好的食物。\n真主赐谁奶喝，谁就念：\n真主啊，求你在这奶中赐福我们，并赐我们更多的奶。",
    "s": "Tirmidhi № 3455 · Hisn al-Muslim № 179",
    "tl": "Allāhumma bārik lanā fīhi wa-aṭ‘imnā khayran minh\nAllāhumma bārik lanā fīhi wazidnā minh"
   },
   "hisn.1.2": {
-   "t": "醒来后（2）",
-   "tr": "除安拉外，别无上帝，他是孤独的，没有伙伴。统治权归他所有，赞美归他所有，他对万事都有能力。荣耀归于真主，赞美真主，除真主外，绝无应受崇拜的神，真主是最伟大的，除了至高者、至大者以外，没有任何力量和力量。主啊，请原谅我。\n时间：如果您半夜醒来。谁说这句话就会被宽恕，如果他祈祷，他的祈祷就会被接受。",
+   "t": "醒来时 (2)",
+   "tr": "除真主外别无神灵，他独一无二。权柄归他，赞颂归他，他对万事是大能的。赞美真主，一切赞颂全归真主，除真主外别无神灵，真主至大，无法无力，唯凭至高至大的真主。我的主啊，求你饶恕我。\n何时：夜间醒来时。谁念了这段话，就得到饶恕；如果他礼拜，他的拜功就被接受。",
    "s": "Bukhari № 1154 · Hisn al-Muslim № 2",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr, subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar, walā ḥawla walā quwwata illā bi-llāhi-l-‘aliyyi-l-‘aẓīm, rabbi-ghfir lī"
   },
   "hisn.36.2": {
-   "t": "遇到敌人或当权者时（2）",
-   "tr": "安拉啊，你是我的支持者和帮助者。靠你我行动，靠你我进攻，靠你我战斗。",
+   "t": "遇到敌人或掌权者时 (2)",
+   "tr": "真主啊，你是我的依靠，是我的援助者。我凭你行动，凭你进攻，凭你作战。",
    "s": "Abu Dawud № 2632 · Tirmidhi · Hisn al-Muslim № 127",
    "tl": "Allāhumma anta ‘aḍudī, wa-anta naṣīrī, bika ajūl, wabika aṣūl, wabika uqātil"
   },
   "hisn.27.21": {
-   "t": "早上和晚上阿德卡 (21)",
-   "tr": "安拉啊，我祈求您赐予有益的知识、良好的供给和公认的行为。 - 在早晨。",
+   "t": "早晚记主词 (21)",
+   "tr": "真主啊，我向你祈求有益的知识、佳美的给养和被接受的善功。——早晨。",
    "s": "Ibn Majah № 925 · Hisn al-Muslim № 95",
    "tl": "Allāhumma innī as’aluka ‘ilman nāfi‘ā, warizqan ṭayyibā, wa‘amalan mutaqabbalā"
   },
   "hisn.98.1": {
-   "t": "进入市场后",
-   "tr": "除真主外，别无上帝，他是孤独的，没有伙伴；他是统治者和赞美者，他赐予生命并导致死亡，他自己是永生不死的。一切美好都在他手中，他拥有掌管万事的能力。\n安拉将记录一百万件善事，消除一百万件坏事，并提升他一百万个等级。",
+   "t": "进市场时",
+   "tr": "除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他使人生，使人死，而他是永生不死的。一切福利在他手中，他对万事是大能的。\n真主为他记录一百万善功，抹去一百万罪过，把他提升一百万品级。",
    "s": "Tirmidhi № 3428 · Ibn Majah № 2235 · Hisn al-Muslim № 209",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, yuḥyī wayumīt, wahuwa ḥayyun lā yamūt, biyadihi-l-khayr, wahuwa ‘alā kulli shay’in qadīr"
   },
   "hisn.24.6": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (6)",
-   "tr": "安拉啊，我向你寻求庇护，免遭吝啬、怯懦、衰弱的年老、今世的考验和坟墓的惩罚。",
+   "t": "末次作证词后、出拜前的杜阿 (6)",
+   "tr": "真主啊，我求你保护，免遭吝啬，免遭胆怯，免遭衰老，免遭今世的磨难和坟墓的刑罚。",
    "s": "Bukhari № 6374 · Hisn al-Muslim № 60",
    "tl": "Allāhumma innī a‘ūdhu bika mina-l-bukhl, wa-a‘ūdhu bika mina-l-jubn, wa-a‘ūdhu bika min an uradda ilā ardhali-l-‘umur, wa-a‘ūdhu bika min fitnati-d-dunyā, wa‘adhābi-l-qabr"
   },
   "hisn.108.3": {
-   "t": "传播萨拉姆",
-   "tr": "伊斯兰教中最好的就是喂饱人们并问候你认识的和不认识的人。\n问候： َََََُْ ََّهِ َََََََُُُ ََََََُُُ - 愿你平安，愿真主的怜悯和他的祝福。",
+   "t": "传播色兰",
+   "tr": "伊斯兰中最好的事，是供人食物，并向你认识和不认识的人道色兰。\n问候语：السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ——愿你们平安，愿真主的慈悯和吉庆归于你们。",
    "s": "Bukhari № 12 · Muslim № 39 · Hisn al-Muslim № 226",
    "tl": "As-salāmu ‘alaykum waraḥmatu-llāhi wabarakātuh"
   },
   "hisn.18.2": {
-   "t": "鞠躬后起身（2）",
-   "tr": "我们的主，愿赞美归于你——赞美丰富、纯净且有福。",
+   "t": "鞠躬起身时 (2)",
+   "tr": "我们的主啊，赞颂归你——众多、纯洁、吉庆的赞颂。",
    "s": "Bukhari № 799 · Hisn al-Muslim № 39",
    "tl": "Rabbanā walaka-l-ḥamd, ḥamdan kathīran ṭayyiban mubārakan fīh"
   },
   "hisn.23.1": {
-   "t": "在塔沙胡德之后向先知ﷺ致敬 (1)",
-   "tr": "安拉啊，请为穆罕默德和穆罕默德的家人祈祷，就像您为易卜拉欣和易卜拉欣的家人祈祷一样——您是值得称赞的、光荣的。安拉啊，请祝福穆罕默德和穆罕默德的家人，就像您祝福易卜拉欣和易卜拉欣的家人一样——您是值得称赞的、光荣的。",
+   "t": "作证词后对先知 ﷺ 的祝福 (1)",
+   "tr": "真主啊，求你祝福穆罕默德和穆罕默德的家属，犹如你祝福易卜拉欣和易卜拉欣的家属；你是可颂的，是光荣的。真主啊，求你降吉庆于穆罕默德和穆罕默德的家属，犹如你降吉庆于易卜拉欣和易卜拉欣的家属；你是可颂的，是光荣的。",
    "s": "Bukhari № 3370 · Hisn al-Muslim № 53",
    "tl": "Allāhumma ṣalli ‘alā muḥammad, wa‘alā āli muḥammad, kamā ṣallayta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd, Allāhumma bārik ‘alā muḥammad, wa‘alā āli muḥammad, kamā bārakta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd"
   },
   "hisn.57.2": {
-   "t": "慰问的话（2）",
-   "tr": "如果有人说以下的话 - 这也很好：\n愿真主增加你的奖赏，赐予你美好的安慰并宽恕你的死者。",
+   "t": "慰唁的话 (2)",
+   "tr": "念下面的话也很好：\n愿真主增加你的报酬，赐你美好的慰藉，饶恕你的亡人。",
    "s": "an-Nawawi, \"al-Adhkar\", p. 126 · Hisn al-Muslim № 162",
    "tl": "A‘ẓama-llāhu ajrak, wa-aḥsana ‘azā’ak, waghafara limayyitik"
   },
   "hisn.103.1": {
-   "t": "黎明时分的旅人",
-   "tr": "让一位听众见证我们对真主的赞美和他对我们的美好恩惠。我们的主啊，与我们同在并赐予我们恩惠——寻求真主的庇护，远离火狱。",
+   "t": "旅行者在黎明时",
+   "tr": "愿听见的人见证我们对真主的赞颂和他对我们的美好恩典。我们的主啊，求你陪伴我们，施恩于我们——我们求真主保护我们免遭火狱。",
    "s": "Muslim № 2718 · Hisn al-Muslim № 215",
    "tl": "Samma‘a sāmi‘un biḥamdi-llāhi waḥusni balā’ihi ‘alaynā, rabbanā ṣāḥibnā, wa-afḍil ‘alaynā ‘ā’idhan bi-llāhi mina-n-nār"
   },
   "hisn.25.5": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后）(5)",
-   "tr": "说：他是安拉，独一者。安拉，永恒的避难所。他既不生产，也不诞生，没有任何事物可以与他相比。你说：我向黎明之主寻求庇护，免受他所创造之物的邪恶，免受黑暗降临时的邪恶，免受那些吹结者的邪恶，以及来自嫉妒者嫉妒时的邪恶。你说：我向人类的主、人类的主宰、人类的上帝寻求庇护，以免受正在隐退的低语者的邪恶，他在人类的胸中低语，来自精灵和人类。\n《Al-Ikhlas》、《Al-Falaq》和《An-Nas》古兰经 (112-114) - 每次祈祷后；晨礼和昏礼之后 - 各 3 次。",
-   "s": "Abu Dawud № 1523 · Nasa'i · Quran 112–114 · Hisn al-Muslim № 70",
+   "t": "出拜后的记主词（拜后） (5)",
+   "tr": "“忠诚”章、“曙光”章和“世人”章（112-114）——每次拜功后；晨礼和昏礼后——各3遍。",
+   "s": "Abu Dawud № 1523 · Nasa'i · 古兰经 112–114 · Hisn al-Muslim № 70",
    "tl": "Qul huwa-llāhu aḥad Allāhu-ṣ-ṣamad lam yalid walam yūlad walam yakun llahū kufuwan aḥad qul a‘ūdhu birabbi-l-falaq min sharri mā khalaq wamin sharri ghāsiqin idhā waqab wamin sharri-n-naffāthāti fī-l-‘uqad wamin sharri ḥāsidin idhā ḥasad qul a‘ūdhu birabbi-n-nās maliki-n-nās ilāhi-n-nās min sharri-l-waswāsi-l-khannās al-ladhī yuwaswisu fī ṣudūri-n-nās mina-l-jinnati wa-n-nās"
   },
   "hisn.17.2": {
-   "t": "鞠躬 (ruku') (2)",
-   "tr": "真主啊，我们的主啊，荣耀归于你，赞美归于你。安拉啊，请原谅我。",
+   "t": "鞠躬中 (2)",
+   "tr": "真主啊，我们的主，赞美你，颂扬你。真主啊，求你饶恕我。",
    "s": "Bukhari № 794 · Muslim № 484 · Hisn al-Muslim № 34",
    "tl": "Subḥānaka-llāhumma rabbanā wabiḥamdik, Allāhumma-ghfir lī"
   },
   "hisn.27.11": {
-   "t": "早上和晚上阿德卡 (11)",
-   "tr": "安拉啊，看不见和看见的全知者，天地的创造者，万物的主宰和主宰！我见证除你之外，绝无上帝。我向你寻求庇护，免遭我灵魂的邪恶、魔鬼的邪恶和他对多神教的召唤，以及免于给自己带来邪恶或给穆斯林带来邪恶。",
+   "t": "早晚记主词 (11)",
+   "tr": "真主啊，知道幽玄和可见之物的主，天地的创造者，万物的主和掌权者！我作证：除你外别无神灵。我求你保护，免遭我自身的恶，免遭恶魔的恶和他对以物配主的召唤，免得我给自己招来恶或给某个穆斯林造成恶。",
    "s": "Abu Dawud № 5067 · Tirmidhi № 3529 · Hisn al-Muslim № 85",
    "tl": "Allāhumma ‘ālima-l-ghaybi wa-sh-shahādati fāṭira-s-samāwāti wa-l-arḍ, rabba kulli shay’in wamalīkah, ashhadu an lā ilāha illā ant, a‘ūdhu bika min sharri nafsī, wamin sharri-sh-shayṭāni washirkih, wa-an aqtarifa ‘alā nafsī sū’ā, aw ajurrahu ilā muslim"
   },
   "hisn.126.1": {
-   "t": "受到惊吓时",
-   "tr": "除真主外，别无上帝。",
+   "t": "受惊吓时",
+   "tr": "除真主外别无神灵。",
    "s": "Bukhari № 3346 · Muslim · Hisn al-Muslim № 245",
    "tl": "Lā ilāha illā-llāh"
   },
   "hisn.4.2": {
-   "t": "致穿上新衣服的人（2）",
-   "tr": "穿新，生得值得称赞，死得烈。",
+   "t": "对穿新衣的人 (2)",
+   "tr": "愿你穿新衣，活得受人赞颂，死为烈士。",
    "s": "Ibn Majah № 3558 · Hisn al-Muslim № 8",
    "tl": "Il-bas jadīdā, wa‘ish ḥamīdā, wamut shahīdā"
   },
   "hisn.27.20": {
-   "t": "早晚阿德卡 (20)",
-   "tr": "荣耀归于真主，赞美归于他——以他所创造的数量，以他喜悦的程度，以他宝座的重量，以他言语的墨水量。 - 早上3次。",
+   "t": "早晚记主词 (20)",
+   "tr": "赞美真主，颂扬真主：其数如他的被造物之众，直至他喜悦，其重如他的阿尔什，其多如写他的言辞的墨汁。——早晨3遍。",
    "s": "Muslim № 2726 · Hisn al-Muslim № 94",
    "tl": "Subḥāna-llāhi wabiḥamdih: ‘adada khalqih, wariḍā nafsih, wazinata ‘arshih, wamidāda kalimātih"
   },
   "hisn.17.5": {
-   "t": "鞠躬 (ruku') (5)",
-   "tr": "荣耀归于一切力量、统治、庄严和威严的拥有者。",
+   "t": "鞠躬中 (5)",
+   "tr": "赞美拥有一切大能、权柄、尊大和庄严的主。",
    "s": "Abu Dawud № 873 · Nasa'i № 1049 · Hisn al-Muslim № 37",
    "tl": "Subḥāna dhī-l-jabarūt, wa-l-malakūt, wa-l-kibriyā’, wa-l-‘aẓama"
   },
   "hisn.19.1": {
-   "t": "跪拜 (sujud) (1)",
-   "tr": "荣耀归于我的至高者主。 （3次）",
+   "t": "叩头中 (1)",
+   "tr": "赞美我至高的主。（3遍）",
    "s": "Tirmidhi № 261 · Muslim № 772 · Abu Dawud · Hisn al-Muslim № 41",
    "tl": "Subḥāna rabbiya-l-a‘lā"
   },
   "hisn.84.1": {
-   "t": "聚会时该说什么",
-   "tr": "我的主，请宽恕我并接受我的悔改，您是悔改的接受者、宽恕者。\n据统计，在先知ﷺ的一次聚会上，他说过这句话100次。",
+   "t": "聚会中说什么",
+   "tr": "我的主啊，求你饶恕我，接受我的忏悔；你是准许忏悔的，是至赦的。\n有人数过，先知 ﷺ 在一次聚会中念了100遍。",
    "s": "Tirmidhi № 3434 · Hisn al-Muslim № 195",
    "tl": "Rabbi-ghfir lī, watub ‘alayy, innaka anta-t-tawwābu-l-ghafūr"
   },
   "hisn.39.1": {
-   "t": "当害怕人的时候",
-   "tr": "安拉啊，只要你愿意，我就足以对抗他们。",
+   "t": "害怕他人时",
+   "tr": "真主啊，求你以你所意欲的方式使我免遭他们的伤害。",
    "s": "Muslim № 3005 · Hisn al-Muslim № 132",
    "tl": "Allāhumma-kfinīhim bimā shi’t"
   },
   "hisn.19.4": {
-   "t": "礼拜 (sujud) (4)",
-   "tr": "安拉啊，我已经向你俯伏，我相信你，我已经屈服于你。我的脸已经拜倒在创造它、塑造它、产生它的听觉和视觉的那一位面前。真主是有福的，他是最优秀的创造者。",
+   "t": "叩头中 (4)",
+   "tr": "真主啊，我为你叩头，我信仰你，我顺服你。我的脸为创造它、使它成形、赋予它听觉和视觉的主叩头。多福的真主，最好的创造者。",
    "s": "Muslim № 771 · Hisn al-Muslim № 44",
    "tl": "Allāhumma laka sajadt, wabika āmant, walaka aslamt, sajada wajhī lilladhī khalaqah, waṣawwarah, washaqqa sam‘ahu wabaṣarah, tabāraka-llāhu aḥsanu-l-khāliqīn"
   },
   "hisn.32.1": {
-   "t": "witr 中的 qunut 的 Dua (1)",
-   "tr": "安拉啊，请在你所引导的人中引导我；赐予我幸福，与您赐予幸福的人同在；将我纳入你所照顾的人之中；祝福你所给予的；保护我免受你所命定的祸害——因为你命定，没有人命定你。与你为友的人不被羞辱，与你为敌的人不被尊荣。我们的主，你是有福的，被尊崇的。",
+   "t": "奇数拜中的古努特杜阿 (1)",
+   "tr": "真主啊，求你引导我，使我与你所引导的人同列；赐我安康，使我与你赐予安康的人同列；眷顾我，使我与你所眷顾的人同列；在你所赐予的之中赐福于我；保护我免遭你所判定之恶——因为你判决，而无人能判决你。你所友爱的人不会卑贱，你所仇视的人不会尊荣。我们的主啊，你是多福的，是崇高的。",
    "s": "Abu Dawud № 1425 · Tirmidhi · Nasa'i · Hisn al-Muslim № 116",
    "tl": "Allāhumma-hdinī fīman hadayt, wa‘āfinī fīman ‘āfayt, watawallanī fīman tawallayt, wabārik lī fīmā a‘ṭayt, waqinī sharra mā qaḍayt, fa-innaka taqḍī walā yuqḍā ‘alayk, innahu lā yadhillu man wālayt, walā ya‘izzu man ‘ādayt, tabārakta rabbanā wata‘ālayt"
   },
   "hisn.27.7": {
-   "t": "早上和晚上的阿德卡 (7)",
-   "tr": "安拉啊，今天早上我或您的任何创造物所获得的任何祝福都仅来自于您，没有伙伴。赞美和感谢归于你。\n晚上： ????????????????????????谁说它就完成了白天（夜晚）的感谢。",
+   "t": "早晚记主词 (7)",
+   "tr": "真主啊，今晨我或你的任何被造物所享有的一切恩典，都只来自你，你独一无二。赞颂归你，感谢归你。\n晚上：مَا أَمْسَى بِي。谁念了这段话，就完成了当日（当夜）的感谢。",
    "s": "Abu Dawud № 5073 · Hisn al-Muslim № 81",
    "tl": "Allāhumma mā aṣbaḥa bī min ni‘matin aw bi-aḥadin min khalqika faminka waḥdaka lā sharīka lak, falaka-l-ḥamdu walaka-sh-shukr\nMā amsā bī"
   },
   "hisn.43.1": {
-   "t": "当事情变得困难时",
-   "tr": "安拉啊，除了您使困难变得容易的事情之外，没有什么是容易的，只要您愿意，您就可以使困难变得容易。",
+   "t": "事情变得困难时",
+   "tr": "真主啊，只有你使之容易的才是容易的；如果你意欲，你就使困难变得容易。",
    "s": "Ibn Hibban № 2427 · Hisn al-Muslim № 139",
    "tl": "Allāhumma lā sahla illā mā ja‘altahu sahlā, wa-anta taj‘alu-l-ḥazna idhā shi’ta sahlā"
   },
   "hisn.24.10": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (10)",
-   "tr": "安拉啊，我祈求你——赞美归于你，除了你，没有别的神，只有你，没有伙伴，你是赐予者。噢，天地的创造者，威严和荣誉的拥有者，永生的，自给自足的，我向你祈求天堂，我向你寻求庇护，免受火焰的伤害。",
+   "t": "末次作证词后、出拜前的杜阿 (10)",
+   "tr": "真主啊，我祈求你——因为赞颂归你，除你外别无神灵，你独一无二，是施恩的主。天地的创始者啊，拥有尊严与恩惠的主啊，永生的主啊，维护万物的主啊，我向你祈求乐园，求你保护我免遭火狱。",
    "s": "Abu Dawud № 1495 · Nasa'i · Hisn al-Muslim № 64",
    "tl": "Allāhumma innī as’aluka bi-anna laka-l-ḥamda lā ilāha illā anta waḥdaka lā sharīka laka-l-mannān, yā badī‘a-s-samāwāti wa-l-arḍi yā dhā-l-jalāli wa-l-ikrām, yā ḥayyu yā qayyūmu innī as’aluka-l-jannata wa-a‘ūdhu bika mina-n-nār"
   },
   "hisn.106.1": {
-   "t": "当发生愉快或不愉快的事情时（1）",
-   "tr": "在一些令人愉快的事情上：\n赞美真主，靠着他的恩典，善行得以完成。",
+   "t": "遇到喜事或不悦之事时 (1)",
+   "tr": "遇到喜事时：\n一切赞颂全归真主，凭他的恩典，善事得以完成。",
    "tl": "Al-ḥamdu lillāhi-l-ladhī bini‘matihi tatimmu-ṣ-ṣāliḥāt",
    "s": "Ibn Majah № 3803 · Hisn al-Muslim № 218"
   },
   "hisn.28.7": {
-   "t": "睡觉前（7）",
-   "tr": "安拉啊，以你的名义，我死了，我活了。",
+   "t": "睡前 (7)",
+   "tr": "真主啊，我凭你的名死去和活着。",
    "s": "Bukhari № 6324 · Muslim · Hisn al-Muslim № 105",
    "tl": "Bi-smika-llāhumma amūtu wa-aḥyā"
   },
   "hisn.125.1": {
-   "t": "当害怕投下邪恶的目光时",
-   "tr": "如果你在你的兄弟、你自己或你的财富中看到了你喜欢的东西 - 祈求祝福（例如： َََكَ ََّهُ فِйهِ - 愿真主保佑它），因为邪恶的眼睛是真实的。",
+   "t": "害怕自己的毒眼伤人时",
+   "tr": "如果你在你的弟兄、你自己或你的财产上看到令你喜爱的——就为它祈求吉庆（例如：بَارَكَ اللَّهُ فِيهِ——愿真主赐福于它），因为毒眼确实存在。",
    "s": "Ibn Majah № 3509 · Ahmad · Hisn al-Muslim № 244",
    "tl": "Bāraka-llāhu fīh"
   },
   "hisn.94.1": {
-   "t": "抵御不祥之兆（迷信）",
-   "tr": "安拉啊，除了你的法令之外，没有任何预兆，除了你的善之外，没有任何善，除了你之外，没有任何神。",
+   "t": "抵御凶兆（迷信）",
+   "tr": "真主啊，除你的定然外没有预兆，除你的福利外没有福利，除你外别无神灵。",
    "s": "Ahmad № 7045 · Hisn al-Muslim № 205",
    "tl": "Allāhumma lā ṭayra illā ṭayruk, walā khayra illā khayruk, walā ilāha ghayruk"
   },
   "hisn.66.1": {
-   "t": "祈求雨停",
-   "tr": "安拉啊，在我们周围而不是在我们身上！安拉啊，在山丘和高处，在谷床和树木生长的地方。",
+   "t": "求雨停的杜阿",
+   "tr": "真主啊，求你降在我们周围，不要降在我们身上！真主啊，求你降在丘陵和高地，降在山谷和树木生长的地方。",
    "s": "Bukhari № 1014 · Muslim · Hisn al-Muslim № 174",
    "tl": "Allāhumma ḥawālaynā walā ‘alaynā, Allāhumma ‘alā-l-ākāmi wa-ẓ-ẓirāb, wabuṭūni-l-awdiya, wamanābiti-sh-shajar"
   },
   "hisn.1.1": {
-   "t": "醒来后（1）",
-   "tr": "赞美真主，他使我们死亡后又赐予我们生命，而复活属于他。\n时间：醒来后立即。",
+   "t": "醒来时 (1)",
+   "tr": "一切赞颂全归真主，他在使我们死后又使我们复活，复活只归于他。\n何时：刚醒来时。",
    "s": "Bukhari № 6312 · Hisn al-Muslim № 1",
    "tl": "Al-ḥamdu lillāhi-l-ladhī aḥyānā ba‘da mā amātanā wa-ilayhi-n-nushūr"
   },
   "hisn.10.1": {
-   "t": "离开家时（1）",
-   "tr": "以真主的名义，我信任真主，除了真主之外，没有任何力量和力量。\n对于说出这句话的人来说，就是说：“你受到引导、保护和满足”，魔鬼就会远离他。",
+   "t": "出家门时 (1)",
+   "tr": "奉真主之名，我托靠真主，无法无力，唯凭真主。\n谁念了这段话，就有声音对他说：“你已得到引导、保护和满足”，恶魔就远离他。",
    "s": "Abu Dawud № 5095 · Tirmidhi № 3426 · Hisn al-Muslim № 16",
    "tl": "Bismi-llāh, tawakkaltu ‘alā-llāh, walā ḥawla walā quwwata illā bi-llāh"
   },
   "hisn.89.1": {
-   "t": "对于那些说过“我为了安拉而爱你”的人",
-   "tr": "愿那一位你为了他而爱我的人也爱你。",
+   "t": "对说“我为真主而喜爱你”的人",
+   "tr": "你为真主而喜爱我，愿他也喜爱你。",
    "s": "Abu Dawud № 5125 · Hisn al-Muslim № 200",
    "tl": "Aḥabbaka-l-ladhī aḥbabtanī lah"
   },
   "hisn.129.3": {
-   "t": "伊斯提法和悔改",
-   "tr": "我祈求全能的真主宽恕，除他之外，绝无应受崇拜的，他是永生者、自持者，我向他忏悔。 ——即使他逃离了战场，他也被原谅了。",
+   "t": "求饶恕与忏悔",
+   "tr": "我求伟大的真主饶恕，除他外别无神灵，他是永生的，是维护万物的，我向他忏悔。——他就得到饶恕，即使他曾临阵脱逃。",
    "s": "Abu Dawud № 1517 · Tirmidhi · Hisn al-Muslim № 250",
    "tl": "Astaghfiru-llāha-l-‘aẓīma-l-ladhī lā ilāha illā huwa-l-ḥayyu-l-qayyūmu wa-atūbu ilayh"
   },
   "hisn.28.6": {
-   "t": "睡觉前（6）",
-   "tr": "安拉啊，在您复活您的仆人之日，请保护我免受您的惩罚。\n时：将右手置于面颊下方，3次。",
+   "t": "睡前 (6)",
+   "tr": "真主啊，在你复活众仆人的日子，求你保护我免遭你的惩罚。\n何时：把右手放在面颊下，3遍。",
    "s": "Abu Dawud № 5045 · Tirmidhi · Hisn al-Muslim № 104",
    "tl": "Allāhumma qinī ‘adhābaka yawma tab‘athu ‘ibādak"
   },
   "hisn.110.2": {
-   "t": "鸡鸣驴鸣",
-   "tr": "当听到驴子的叫声时 - 向安拉寻求庇护，免受魔鬼的侵害： ِ????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+   "t": "鸡鸣和驴叫时",
+   "tr": "听到驴叫时——向真主求庇护，免遭恶魔：أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ——因为它看见了恶魔。",
    "s": "Bukhari № 3303 · Muslim · Hisn al-Muslim № 228",
    "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
   },
   "hisn.72.1": {
-   "t": "给给你喝一杯或打算给你喝一杯的人",
-   "tr": "安拉啊，请喂给我吃的人，请给给我喝的人喝水。",
+   "t": "对给你或想给你饮料的人",
+   "tr": "真主啊，求你赐食物给供我吃的人，赐饮料给供我喝的人。",
    "s": "Muslim № 2055 · Hisn al-Muslim № 183",
    "tl": "Allāhumma aṭ‘im man aṭ‘amanī, wa-sqi man saqānī"
   },
   "hisn.19.6": {
-   "t": "礼拜 (sujud) (6)",
-   "tr": "安拉啊，请宽恕我所有的罪过——无论是小罪还是大罪、最初的罪还是最后的罪、公开的罪还是秘密的罪。",
+   "t": "叩头中 (6)",
+   "tr": "真主啊，求你饶恕我的一切罪过——小的和大的，最初的和最后的，公开的和隐秘的。",
    "s": "Muslim № 483 · Hisn al-Muslim № 46",
    "tl": "Allāhumma-ghfir lī dhanbī kullah, diqqahu wajillah, wa-awwalahu wa’ākhirah, wa‘alāniyatahu wasirrah"
   },
   "hisn.27.18": {
-   "t": "早上和晚上阿德卡 (18)",
-   "tr": "除真主外，别无上帝，他是孤独的，没有伙伴；他拥有统治权和赞美，他拥有掌管万有的能力。 - 10次（如果没有力气，则1次）。",
+   "t": "早晚记主词 (18)",
+   "tr": "除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。——10遍（如果没有力气，就1遍）。",
    "s": "Abu Dawud № 5077 · Nasa'i · Hisn al-Muslim № 92",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr"
   },
   "hisn.65.1": {
    "t": "雨后",
-   "tr": "真主的恩赐和仁慈给了我们雨水。",
+   "tr": "凭真主的恩惠和慈悯，我们得到了雨水。",
    "s": "Bukhari № 846 · Muslim № 71 · Hisn al-Muslim № 173",
    "tl": "Muṭirnā bifaḍli-llāhi waraḥmatih"
   },
   "hisn.27.12": {
-   "t": "早晚阿德卡 (12)",
-   "tr": "以真主之名，天地间没有任何事物能造成伤害，他是全聪的、全知的。 - 3次;没有什么会伤害他。",
+   "t": "早晚记主词 (12)",
+   "tr": "奉真主之名，凭他的尊名，天地间任何物都不能造成伤害，他是全聪的，是全知的。——3遍；任何物都不会伤害他。",
    "s": "Abu Dawud № 5088 · Tirmidhi № 3388 · Hisn al-Muslim № 86",
    "tl": "Bismi-llāhi-l-ladhī lā yaḍurru ma‘a-smihi shay’un fī-l-arḍi walā fī-s-samā’i wahuwa-s-samī‘u-l-‘alīm"
   },
   "hisn.28.4": {
-   "t": "睡觉前（4）",
-   "tr": "主啊，奉你的名，我侧卧，靠着你我起身。如果你带走我的灵魂，请怜悯它；如果你释放它，请像保护你正义的仆人一样保护它。\n时间：如果您起床并返回 - 用 izar 的边缘摇动床 3 次，并说“bismillah”。",
+   "t": "睡前 (4)",
+   "tr": "我的主啊，我凭你的名侧身躺下，也凭你起身。如果你留下我的灵魂，求你慈悯它；如果你放回它，求你保护它，犹如你保护你的清廉的仆人们。\n何时：离床后又回来时——用腰布的边缘拂拭床铺3遍，并念“比斯敏拉”。",
    "s": "Bukhari № 6320 · Muslim № 2714 · Hisn al-Muslim № 102",
    "tl": "Bi-smika rabbī waḍa‘tu janbī, wabika arfa‘uh, fa-in amsakta nafsī fa-rḥamhā, wa-in arsaltahā fa-ḥfaẓhā bimā taḥfaẓu bihi ‘ibādaka-ṣ-ṣāliḥīn"
   },
   "hisn.20.1": {
-   "t": "两次礼拜之间（1）",
-   "tr": "主啊，请原谅我，主啊，请原谅我。",
+   "t": "两次叩头之间 (1)",
+   "tr": "我的主啊，求你饶恕我；我的主啊，求你饶恕我。",
    "s": "Abu Dawud № 874 · Hisn al-Muslim № 48",
    "tl": "Rabbi-ghfir lī, rabbi-ghfir lī"
   },
   "hisn.130.6": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (6)",
-   "tr": "每说出一句话，天堂里就会种植一棵棕榈树。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (6)",
+   "tr": "每念一遍，就在乐园里为他种一棵枣椰树。",
    "s": "Tirmidhi № 3464 · Hisn al-Muslim № 259",
    "tl": "Subḥāna-llāhi-l-‘aẓīmi wabiḥamdih"
   },
   "hisn.25.1": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后）(1)",
-   "tr": "我请求阿拉的宽恕（3次）。安拉啊，你是和平，和平从你而来，你是有福的，威严和荣誉的拥有者。",
+   "t": "出拜后的记主词（拜后） (1)",
+   "tr": "我求真主饶恕（3遍）。真主啊，你是平安的主，平安来自你，拥有尊严与恩惠的主啊，你是多福的。",
    "s": "Muslim № 591 · Hisn al-Muslim № 66",
    "tl": "Astaghfiru-llāh (3), Allāhumma anta-s-salām, waminka-s-salām, tabārakta yā dhā-l-jalāli wa-l-ikrām"
   },
   "hisn.27.9": {
-   "t": "早上和晚上的阿德卡 (9)",
-   "tr": "安拉对我来说是足够的，除了他之外，没有别的神，我信赖他，他是全能宝座的主。 - 7次；安拉将解除他在今世和后世的忧虑。",
+   "t": "早晚记主词 (9)",
+   "tr": "真主使我满足，除他外别无神灵，我只托靠他，他是伟大阿尔什的主。——7遍；真主使他免除今世和后世所忧虑的事。",
    "s": "Abu Dawud № 5081 · Hisn al-Muslim № 83",
    "tl": "Ḥasbiya-llāhu lā ilāha illā huwa ‘alayhi tawakkaltu wahuwa rabbu-l-‘arshi-l-‘aẓīm"
   },
   "hisn.56.2": {
-   "t": "贾纳扎祈祷中为死去的孩子做的杜阿 (2)",
-   "tr": "如果有人说以下的话 - 这也很好：\n安拉啊，请让他成为他父母的先驱和财富，以及他的代祷被接受的代祷者。安拉啊，请通过他使他们的天平变得沉重，并增加他们的报酬，将他与正义的信徒结合起来，将他置于易卜拉欣的照顾下，以你的仁慈保护他免受地狱的惩罚，并给他一个比他的家更好的家，一个比他的家人更好的家庭。安拉啊，请宽恕我们的前辈、我们的子孙以及那些在我们之前信仰的人。",
+   "t": "殡礼中为夭折孩童的杜阿 (2)",
+   "tr": "念下面的话也很好：\n真主啊，求你使他成为他父母的先行者和储蓄，成为说情被接受的说情者。真主啊，求你因他而加重他们的天秤，增加他们的报酬，使他与清廉的信士同列，把他置于易卜拉欣的照管之下，以你的慈悯保护他免遭火狱的刑罚，赐他比他的家更好的家、比他的家人更好的家人。真主啊，求你饶恕我们的先辈、我们先去的孩子和在信仰上先于我们的人。",
    "tl": "Allāhumma-j‘alhu faraṭan wadhukhran liwālidayh, washafī‘an mujābā, Allāhumma thaqqil bihi mawāzīnahumā, wa-a‘ẓim bihi ujūrahumā, wa-alḥiqhu biṣāliḥi-l-mu’minīn, wa-j‘alhu fī kafālati ibrāhīm, waqihi biraḥmatika ‘adhāba-l-jaḥīm, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, Allāhumma-ghfir li-aslāfinā, wa-afrāṭinā, waman sabaqanā bi-l-īmān",
    "s": "Ibn Qudamah · Al-Mughni 3/416 · Hisn al-Muslim № 160"
   },
   "hisn.27.3": {
-   "t": "早上和晚上的阿德卡 (3)",
-   "tr": "我们已经到了早晨，属于真主的统治权迎接早晨。赞美真主，除真主外，绝无应受崇拜的，他是孤独的，没有伙伴；他拥有统治权和赞美，他拥有掌管万有的能力。我的主啊，我祈求您赐予今天和以后的福祉，并寻求您的庇护，使我免受今天和以后的不幸。我的主啊，我向您寻求庇护，避免我的懒惰和老年的艰辛。我的主啊，我向您寻求庇护，免遭火狱和坟墓的惩罚。\n晚上： ََََِهِ هََِهِ ََّьَِِْ ... ََ َََِْهِ َََّْهِ ََََِهِ َََِهِ َََِهِ َََِهِ َََِهِ ）。",
+   "t": "早晚记主词 (3)",
+   "tr": "我们迎来了早晨，权柄归于真主。一切赞颂全归真主，除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。我的主啊，我向你祈求今日和今日之后的福利，求你保护我免遭今日和今日之后的恶。我的主啊，我求你保护，免遭懒惰和老年的苦难。我的主啊，我求你保护，免遭火狱的刑罚和坟墓的刑罚。\n晚上：أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ……并把“今日”改为“今夜”（هَذِهِ اللَّيْلَةِ … مَا بَعْدَهَا）。",
    "s": "Muslim № 2723 · Hisn al-Muslim № 77",
    "tl": "Aṣbaḥnā wa-aṣbaḥa-l-mulku lillāh, wa-l-ḥamdu lillāh, lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, rabbi as’aluka khayra mā fī hādhā-l-yawmi wakhayra mā ba‘dah, wa-a‘ūdhu bika min sharri mā fī hādhā-l-yawmi washarri mā ba‘dah, rabbi a‘ūdhu bika mina-l-kasali wasū’i-l-kibar, rabbi a‘ūdhu bika min ‘adhābin fī-n-nāri wa‘adhābin fī-l-qabr\nAmsaynā wa-amsā-l-mulku lillāh…\n(Hādhihi-l-layla… mā ba‘dahā)"
   },
   "hisn.93.1": {
-   "t": "致那些说“Barakallahu fik”（愿真主保佑你）的人",
-   "tr": "愿真主保佑你。",
+   "t": "对说“巴拉卡拉胡菲克”（愿真主赐福你）的人",
+   "tr": "也愿真主赐福于你。",
    "s": "Ibn as-Sunni № 278 · Hisn al-Muslim № 204",
    "tl": "Wafīka bāraka-llāh"
   },
   "hisn.28.3": {
-   "t": "睡觉前（3）",
-   "tr": "使者相信他的主向他启示的一切，信徒们也如此。所有人都信仰安拉、他的天使、他的经典和他的使者。 “我们对他的任何使者都一视同仁。”他们说：“我们聆听并服从。我们祈求您的宽恕，我们的主。我们将回归您身边。” （2:285）真主不会给任何灵魂带来超出其承受能力的负担。它将接受它所赢得的善，并承担它所犯下的恶。 “我们的主啊，如果我们忘记或犯了错误，请不要让我们承担责任。我们的主啊，不要像您在我们之前的人身上那样给我们带来负担。我们的主啊，不要让我们承受我们无法承受的负担。请宽恕我们，宽恕我们并怜悯我们。您是我们的保护者，所以请让我们战胜不信道的人们。” (2:286)\n古兰经“Al-Baqarah”（2:285-286）的最后两节经文，以 َََِ َُُُُِّ َََََِِِِْ ََِِْهِ ِِْ َِّهِ 开头…… - 无论是谁夜里念诵，便足矣。",
-   "s": "Bukhari № 5009 · Muslim № 808 · Quran 2:285–286 · Hisn al-Muslim № 101",
+   "t": "睡前 (3)",
+   "tr": "“黄牛”章的最后两节（2:285-286），开头是آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ……——谁在夜间诵读，这两节就足够他了。",
+   "s": "Bukhari № 5009 · Muslim № 808 · 古兰经 2:285–286 · Hisn al-Muslim № 101",
    "tl": "Āmana-r-rasūlu bimā unzila ilayhi min rabbih…"
   },
   "hisn.12.1": {
    "t": "去清真寺的路上",
-   "tr": "安拉啊，请让光明在我的心中，光明在我的舌头上，光明在我的听觉中，光明在我的视线中；光在我的上方和下方，在我的右侧和左侧，在我的前面和后面；将光置于我的灵魂中，为我增加和放大光，给我光并让我变得光。安拉啊，请赐予我光明，将光放在我的筋中、我的肉中、我的血液中、我的头发中和我的皮肤中。",
+   "tr": "真主啊，求你在我的心中赐予光明，在我的舌上赐予光明，在我的听觉中赐予光明，在我的视觉中赐予光明；在我的上面和下面、右边和左边、前面和后面赐予光明；在我的灵魂中赐予光明，为我增强和扩大光明，赐我光明，使我成为光明。真主啊，求你赐我光明，在我的筋中、肉中、血中、发中和皮肤中赐予光明。",
    "s": "Muslim № 763 · Bukhari · Hisn al-Muslim № 19",
    "tl": "Allāhumma-j‘al fī qalbī nūrā, wafī lisānī nūrā, wafī sam‘ī nūrā, wafī baṣarī nūrā, wamin fawqī nūrā, wamin taḥtī nūrā, wa‘an yamīnī nūrā, wa‘an shimālī nūrā, wamin amāmī nūrā, wamin khalfī nūrā, wa-j‘al fī nafsī nūrā, wa-a‘ẓim lī nūrā, wa‘aẓẓim lī nūrā, wa-j‘al lī nūrā, wa-j‘alnī nūrā, Allāhumma a‘ṭinī nūrā, wa-j‘al fī ‘aṣabī nūrā, wafī laḥmī nūrā, wafī damī nūrā, wafī sha‘rī nūrā, wafī basharī nūrā"
   },
   "hisn.36.3": {
-   "t": "遇到敌人或当权者时（3）",
-   "tr": "安拉对我们来说是足够的，他是多么优秀的守护者。",
+   "t": "遇到敌人或掌权者时 (3)",
+   "tr": "真主使我们满足，他是多么优美的监护者。",
    "s": "Bukhari № 4563 · Hisn al-Muslim № 128",
    "tl": "Ḥasbunā-llāhu wani‘ma-l-wakīl"
   },
   "hisn.86.1": {
-   "t": "致那些说“Ghafarallahu lak”（愿真主宽恕你）的人",
-   "tr": "你呢。",
+   "t": "对说“加法拉拉胡莱克”（愿真主饶恕你）的人",
+   "tr": "也愿他饶恕你。",
    "s": "Ahmad 5/82 · Nasa'i · ʿAmal al-Yawm wa-l-Layla, 218 · Hisn al-Muslim № 197",
    "tl": "Walak"
   },
   "hisn.55.3": {
-   "t": "在 Janazah 祈祷中为死者做的杜阿（在第三次大诵之后）(3)",
-   "tr": "安拉啊，某某的儿子，某某，在你的照顾和保护之下——把他从坟墓的审判和火的惩罚中拯救出来。你忠于诺言和真理——宽恕他并怜悯他，你是宽恕者、仁慈者。",
+   "t": "殡礼中为亡人的杜阿（第三次大赞后） (3)",
+   "tr": "真主啊，某某之子某某在你的照管和保护之下——求你保护他免遭坟墓的考验和火狱的刑罚。你是实践诺言和信守真理的主——求你饶恕他，慈悯他；你是至赦的，是至慈的。",
    "s": "Abu Dawud № 3202 · Ibn Majah № 1499 · Hisn al-Muslim № 158",
    "tl": "Allāhumma inna fulāna bna fulānin fī dhimmatik, waḥabli jiwārik, faqihi min fitnati-l-qabri wa‘adhābi-n-nār, wa-anta ahlu-l-wafā’i wa-l-ḥaqq, fa-ghfir lahu wa-rḥamhu innaka anta-l-ghafūru-r-raḥīm"
   },
   "hisn.25.6": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后）(6)",
-   "tr": "每一次祈祷后的 Ayat al-Kursi——除了死亡之外，没有什么能阻挡背诵它的人与天堂之间的距离。\n安拉——除了他之外，绝无应有的神，他是永生者、自持者。困倦和睡眠都不会压倒他。天上地下的一切都属于他。除非得到他的允许，谁能向他求情呢？他知道他们的过去和未来，他们只能按照他的意愿掌握他的知识。他的宝座涵盖天地，守护天地并不令他疲倦。他是至高者、至大者。",
-   "s": "Nasa'i · Al-Sunan al-Kubra № 9928 · Quran 2:255 · Hisn al-Muslim № 71",
+   "t": "出拜后的记主词（拜后） (6)",
+   "tr": "每次拜功后诵读库尔西经文——诵读者与乐园之间只隔着死亡。\n安拉，除他外绝无应受崇拜的；他是永生不灭的，是维护万物的；瞌睡不能侵犯他，睡眠不能克服他；天地万物都是他的；不经他的许可，谁能在他那里替人说情呢？他知道他们面前的和他们后面的一切；除他所意欲的外，他们绝不能深悉一点他的知识；他的库尔西包罗天地。天地的维持，不能使他疲倦。他是至高的，是至大的。",
+   "s": "Nasa'i · Al-Sunan al-Kubra № 9928 · 古兰经 2:255 · Hisn al-Muslim № 71",
    "tl": "Allāhu lā ilāha illā huwa-l-ḥayyu-l-qayyūmu lā ta’khudhuhu sinatun walā nawmun lahu mā fī-s-samāwāti wamā fī-l-arḍi man dhā-l-ladhī yashfa‘u ‘indahu illā bi-idhnihi ya‘lamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishay’in min ‘ilmihi illā bimā shā’a wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍa walā ya’ūduhu ḥifẓuhumā wahuwa-l-‘aliyyu-l-‘aẓīm"
   },
   "hisn.15.2": {
-   "t": "听到拜恩时的话（2）",
-   "tr": "宣礼员宣读清真言后：\n我见证，除了真主之外，别无上帝，他是孤独的，没有伴侣，而穆罕默德是他的仆人和使者。我很高兴安拉是主，穆罕默德是使者，伊斯兰教是宗教。\n谁说这句话，他的罪就被赦免了。",
+   "t": "听到宣礼时的话 (2)",
+   "tr": "宣礼员念作证词之后：\n我也作证：除真主外别无神灵，他独一无二；穆罕默德是他的仆人和使者。我喜悦真主为主，喜悦穆罕默德为使者，喜悦伊斯兰为宗教。\n谁念了这段话，他的罪过就得到饶恕。",
    "s": "Muslim № 386 · Hisn al-Muslim № 23",
    "tl": "Wa-anā ashhadu an lā ilāha illā-llāhu waḥdahu lā sharīka lah, wa-anna muḥammadan ‘abduhu warasūluh, raḍītu bi-llāhi rabbā, wabimuḥammadin rasūlā, wabi-l-islāmi dīnā"
   },
   "hisn.100.1": {
-   "t": "旅行者——对于那些留下来的人",
-   "tr": "我把你托付给安拉，托付给他的东西永远不会丢失。",
+   "t": "旅行者对留下的人",
+   "tr": "我把你托付给真主，托付给他的永不丢失。",
    "s": "Ibn Majah № 2825 · Ahmad · Hisn al-Muslim № 211",
    "tl": "Astawdi‘ukumu-llāha-l-ladhī lā taḍī‘u wadā’i‘uh"
   },
   "hisn.130.1": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (1)",
-   "tr": "荣耀归于真主，赞美归于他。\n每天100次：罪孽都会被宽恕，即使它们就像大海的泡沫。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (1)",
+   "tr": "每天100遍：罪过得到饶恕，即使多如海中的泡沫。",
    "s": "Bukhari № 6405 · Muslim · Hisn al-Muslim № 254",
    "tl": "Subḥāna-llāhi wabiḥamdih"
   },
   "hisn.20.2": {
-   "t": "两次礼拜之间（2）",
-   "tr": "安拉啊，宽恕我，怜悯我，引导我，弥补我的缺点，赐予我福祉和供给，养育我。",
+   "t": "两次叩头之间 (2)",
+   "tr": "真主啊，求你饶恕我，慈悯我，引导我，弥补我的不足，赐我安康和给养，提升我。",
    "s": "Abu Dawud № 850 · Tirmidhi · Ibn Majah · Hisn al-Muslim № 49",
    "tl": "Allāhumma-ghfir lī, wa-rḥamnī, wa-hdinī, wa-jburnī, wa‘āfinī, wa-rzuqnī, wa-rfa‘nī"
   },
   "hisn.130.5": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (5)",
-   "tr": "说“100次”——记录一千个善行或消除一千个罪恶。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (5)",
+   "tr": "念سُبْحَانَ اللَّهِ100遍——记录一千件善功，或抹去一千件罪过。",
    "s": "Muslim № 2698 · Hisn al-Muslim № 258",
    "tl": "Subḥāna-llāh"
   },
   "hisn.35.1": {
-   "t": "极度悲伤（痛苦）（1）",
-   "tr": "除安拉之外，绝无应受崇拜的，他是全能的、宽恕的。除了安拉，万能宝座的主宰之外，绝无应有的神。除真主之外，绝无应受崇拜的，他是诸天之主，大地之主，尊贵宝座之主。",
+   "t": "极度忧伤时 (1)",
+   "tr": "除真主外别无神灵，他是伟大的，是宽容的。除真主外别无神灵，他是伟大阿尔什的主。除真主外别无神灵，他是诸天的主，是大地的主，是尊贵阿尔什的主。",
    "s": "Bukhari № 6346 · Muslim № 2730 · Hisn al-Muslim № 122",
    "tl": "Lā ilāha illā-llāhu-l-‘aẓīmu-l-ḥalīm, lā ilāha illā-llāhu rabbu-l-‘arshi-l-‘aẓīm, lā ilāha illā-llāhu rabbu-s-samāwāti warabbu-l-arḍi warabbu-l-‘arshi-l-karīm"
   },
   "hisn.24.11": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (11)",
-   "tr": "安拉啊，我问你，我见证你是安拉，除你之外，别无神，独一者，自足者，既不生育也不出生，没有人能与你相比。 - 先知ﷺ说，这是安拉最伟大的名字：凡祈求它的人都会得到赐予。",
+   "t": "末次作证词后、出拜前的杜阿 (11)",
+   "tr": "真主啊，我祈求你，我作证你是真主，除你外别无神灵，你是独一的，是万物所仰赖的，你没有生育，也没有被生育，没有任何物与你相等。——先知 ﷺ 说，这是真主最伟大的尊名：谁以此祈求，就得到赐予。",
    "s": "Abu Dawud № 1493 · Tirmidhi № 3475 · Hisn al-Muslim № 65",
    "tl": "Allāhumma innī as’aluka bi-annī ashhadu annaka anta-llāhu lā ilāha illā anta-l-aḥadu-ṣ-ṣamadu-l-ladhī lam yalid walam yūlad walam yakun lahu kufūn aḥad"
   },
   "hisn.28.13": {
-   "t": "睡觉前（12）",
-   "tr": "安拉啊，出于对你的渴望和敬畏，我已将我的灵魂交给你，将我的事托付给你，将我的脸转向你，以你为我的依靠。除了你之外，没有任何避难所，也没有办法逃离你。我相信您所启示的圣书和您所派来的先知。\n何时：洗小净，右侧卧，并让这些成为最后的话。如果他那天晚上死了，他就会死在开斋节那天。",
+   "t": "睡前 (12)",
+   "tr": "真主啊，我把我的灵魂交给你，把我的事务托付给你，把我的脸转向你，把我的背依靠你，因为渴望你，也因为畏惧你。除你之外，没有躲避你的避难所，也没有躲避你的得救处。我信仰你所降示的经典，信仰你所派遣的先知。\n何时：做小净，向右侧躺下，让这成为最后的话。如果他当夜死去，他就死在天然的本性上。",
    "s": "Bukhari № 6313 · Muslim № 2710 · Hisn al-Muslim № 111",
    "tl": "Allāhumma aslamtu nafsī ilayk, wafawwaḍtu amrī ilayk, wawajjahtu wajhī ilayk, wa-alja’tu ẓahrī ilayk, raghbatan warahbatan ilayk, lā malja’a walā manjā minka illā ilayk, āmantu bikitābika-l-ladhī anzalt, wabinabiyyika-l-ladhī arsalt"
   },
   "hisn.59.1": {
-   "t": "下葬后",
-   "tr": "安拉啊，宽恕他吧。安拉啊，请让他坚强起来。\n葬礼结束后，先知ﷺ会站在坟墓前说：“请求宽恕你的兄弟，请求坚定——他现在正在接受质询”。",
+   "t": "埋葬后",
+   "tr": "真主啊，求你饶恕他。真主啊，求你使他坚定。\n先知 ﷺ 安葬亡人后，就站在坟墓旁说：“你们为你们的弟兄求饶恕，为他求坚定吧，因为他此刻正在受审问。”",
    "s": "Abu Dawud № 3221 · Hisn al-Muslim № 164",
    "tl": "Allāhumma-ghfir lah, Allāhumma thabbith"
   },
   "hisn.105.1": {
-   "t": "旅行归来后",
-   "tr": "在每个海拔高度念诵 takbir 3 次，然后：\n除真主外，别无上帝，他是孤独的，没有伙伴；他拥有统治权和赞美，他拥有掌管万有的能力。回归、悔改、敬拜、赞美我们的主。安拉履行了他的诺言，帮助了他的仆人，并独自击败了同盟者。",
+   "t": "旅行归来时",
+   "tr": "在每个高处念大赞词3遍，然后：\n除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。我们归来，我们忏悔，我们崇拜，我们赞颂我们的主。真主实践了诺言，援助了他的仆人，独自击败了联军。",
    "s": "Bukhari № 6385 · Muslim № 1344 · Hisn al-Muslim № 217",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr, āyibūn, tā’ibūn, ‘ābidūn, lirabbinā ḥāmidūn, ṣadaqa-llāhu wa‘dah, wanaṣara ‘abdah, wahazama-l-aḥzāba waḥdah"
   },
   "hisn.130.2": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (2)",
-   "tr": "除安拉外，别无上帝。他没有伙伴。所有的统治权和所有的赞美都属于他，他拥有掌管万事的能力。\n10次​​：就像释放了伊斯玛仪的四名后裔。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (2)",
+   "tr": "10遍：如同释放伊斯玛仪的四个后裔。",
    "s": "Bukhari № 6404 · Muslim · Hisn al-Muslim № 255",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr"
   },
   "hisn.27.22": {
-   "t": "早上和晚上阿德卡 (22)",
-   "tr": "我请求阿拉的宽恕并向他忏悔。 - 每天100次。",
+   "t": "早晚记主词 (22)",
+   "tr": "我求真主饶恕，我向他忏悔。——每天100遍。",
    "s": "Muslim № 2702 · Bukhari · Hisn al-Muslim № 96",
    "tl": "Astaghfiru-llāha wa-atūbu ilayh"
   },
   "hisn.58.1": {
-   "t": "将死者放入坟墓时",
-   "tr": "以真主的名义并根据真主使者的圣行。",
+   "t": "将亡人放入坟墓时",
+   "tr": "奉真主之名，遵循真主使者的圣行。",
    "s": "Abu Dawud № 3213 · Hisn al-Muslim № 163",
    "tl": "Bismi-llāhi wa‘alā sunnati rasūli-llāh"
   },
   "hisn.85.1": {
-   "t": "聚会的赎罪（最后）",
-   "tr": "安拉啊，荣耀归于你，赞美归于你。我见证除了您之外没有上帝，我请求您的宽恕并向您悔改。\n这次聚会上的（过分的）行为是可以原谅的。",
+   "t": "聚会的罚赎（结束时）",
+   "tr": "真主啊，赞美你，颂扬你。我作证：除你外别无神灵，我求你饶恕，我向你忏悔。\n这次聚会中（多余的）言行得到饶恕。",
    "s": "Abu Dawud № 4859 · Tirmidhi № 3433 · Nasa'i · Hisn al-Muslim № 196",
    "tl": "Subḥānaka-llāhumma wabiḥamdik, ashhadu an lā ilāha illā ant, astaghfiruka wa-atūbu ilayk"
   },
   "hisn.28.5": {
-   "t": "睡觉前（5）",
-   "tr": "安拉啊，你创造了我的灵魂并接受它；它的死亡和生命都属于你。如果你赋予它生命，请保护它；如果你导致它死亡，请原谅它。安拉啊，我祈求你的幸福。",
+   "t": "睡前 (5)",
+   "tr": "真主啊，你创造了我的灵魂，你也收回它；它的死和它的生都属于你。如果你使它活着，求你保护它；如果你使它死去，求你饶恕它。真主啊，我向你祈求安康。",
    "s": "Muslim № 2712 · Hisn al-Muslim № 103",
    "tl": "Allāhumma innaka khalaqta nafsī wa-anta tawaffāhā, laka mamātuhā wamaḥyāhā, in aḥyaytahā fa-ḥfaẓhā, wa-in amattahā fa-ghfir lahā. Allāhumma innī as’aluka-l-‘āfiya"
   },
   "hisn.15.3": {
-   "t": "听到拜恩时的话（3）",
-   "tr": "安拉啊，请为穆罕默德和穆罕默德的家人祈祷，就像您为易卜拉欣和易卜拉欣的家人祈祷一样——您是值得称赞的、光荣的。安拉啊，请祝福穆罕默德和穆罕默德的家人，就像您祝福易卜拉欣和易卜拉欣的家人一样——您是值得称赞的、光荣的。\n宣礼后 - 向先知ﷺ发送萨拉瓦特（例如，来自 tashahhud 的“易卜拉希米萨拉瓦特”）。",
+   "t": "听到宣礼时的话 (3)",
+   "tr": "宣礼后——祝福先知 ﷺ（例如作证词中的“易卜拉欣祝福词”）。",
    "s": "Muslim № 406 · Hisn al-Muslim № 24",
    "tl": "Allāhumma ṣalli ‘alā muḥammad, wa‘alā āli muḥammad, kamā ṣallayta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd, Allāhumma bārik ‘alā muḥammad, wa‘alā āli muḥammad, kamā bārakta ‘alā ibrāhīm, wa‘alā āli ibrāhīm, innaka ḥamīdun majīd"
   },
   "hisn.26.1": {
-   "t": "Dua of istikharah（要求选择好的）",
-   "tr": "何时：当面临重要决定时 - 祈祷 2 rak'ahs 自愿祈祷，然后说：\n安拉啊，我请求你以你的知识帮助我选择，我请求你的力量给予我力量，我请求你的伟大恩赐。你能，我不能；你知道，我不知道；你是所有隐藏事物的知晓者。安拉啊，如果你知道这件事（说出它的名字）对我的宗教、我的生活和我的事务的结果（或者：现在和未来）有好处，那么就为我颁布法令，让我轻松并祝福它。如果你知道这件事对我的宗教、我的生活和我的事务的结果来说都是坏事，那么请把它从我身边转开，让我远离它，为我颁布任何好处，无论它在哪里，让我满足于它。\n寻求造物主的选择并咨询信徒的人不会后悔。",
+   "t": "求择优的杜阿",
+   "tr": "何时：面临重要决定时——礼2拜副功拜，然后念：\n真主啊，我凭你的知识求你为我选择，凭你的大能求你赐我能力，并求你的宏恩。你能够，而我不能；你知道，而我不知道；你是深知一切幽玄的。真主啊，如果你知道这件事（说出这件事）对我的宗教、我的生活和我的事情的结局（或：现在和将来）是好的，就求你为我判定它，使它对我容易，并为我在其中赐福。如果你知道这件事对我的宗教、我的生活和我的事情的结局是坏的，就求你使它远离我，使我远离它，无论福利在哪里，都为我判定福利，并使我对它满意。\n谁求造物主选择，并与信士们商议，谁就不会后悔。",
    "s": "Bukhari № 1166 · Hisn al-Muslim № 74",
    "tl": "Allāhumma innī astakhīruka bi‘ilmik, wa-astaqdiruka biqudratik, wa-as’aluka min faḍlika-l-‘aẓīm, fa-innaka taqdiru walā aqdir, wata‘lamu walā a‘lam, wa-anta ‘allāmu-l-ghuyūb, Allāhumma in kunta ta‘lamu anna hādhā-l-amra (wayusammī ḥājatah) khayrun lī fī dīnī wama‘āshī wa‘āqibati amrī (aw qāl: ‘ājilihi wa’ājilih) fa-qdurhu lī wayassirhu lī thumma bārik lī fīh, wa-in kunta ta‘lamu anna hādhā-l-amra sharrun lī fī dīnī wama‘āshī wa‘āqibati amrī (aw qāl: ‘ājilihi wa’ājilih) fa-ṣrifhu ‘annī wa-ṣrifnī ‘anhu wa-qdur liya-l-khayra ḥaythu kān, thumma arḍinī bih"
   },
   "hisn.24.4": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (4)",
-   "tr": "安拉啊，请原谅我之前和之后、秘密和公开所做的一切、我所做的过分的事情以及你比我更了解的事情。你前进，你阻止，除了你，没有神。",
+   "t": "末次作证词后、出拜前的杜阿 (4)",
+   "tr": "真主啊，求你饶恕我以前所做的和以后所做的，隐秘所做的和公开所做的，我所过分的和你比我更清楚的。你使人提前，你使人延后，除你外别无神灵。",
    "s": "Muslim № 771 · Hisn al-Muslim № 58",
    "tl": "Allāhumma-ghfir lī mā qaddamt, wamā akhkhart, wamā asrart, wamā a‘lant, wamā asraft, wamā anta a‘lamu bihi minnī, anta-l-muqaddim, wa-anta-l-mu’akhkhir, lā ilāha illā ant"
   },
   "hisn.71.1": {
-   "t": "宾主对答",
-   "tr": "安拉啊，请保佑他们，宽恕他们，怜悯他们。",
+   "t": "客人为主人的杜阿",
+   "tr": "真主啊，求你在你供给他们的当中赐福他们，饶恕他们，慈悯他们。",
    "s": "Muslim № 2042 · Hisn al-Muslim № 182",
    "tl": "Allāhumma bārik lahum fīmā razaqtahum, wa-ghfir lahum wa-rḥamhum"
   },
   "hisn.82.1": {
-   "t": "愤怒中",
-   "tr": "我向安拉寻求庇护，免受可恶的魔鬼的侵害。",
+   "t": "发怒时",
+   "tr": "我求真主保护，免遭被驱逐的恶魔伤害。",
    "s": "Bukhari № 6115 · Muslim № 2610 · Hisn al-Muslim № 193",
    "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
   },
   "hisn.28.8": {
-   "t": "睡觉前（8）",
-   "tr": "荣耀归于真主（33次），赞美真主（33次），真主至大（34次）。\n这比仆人好。",
+   "t": "睡前 (8)",
+   "tr": "这比一个仆人更好。",
    "s": "Bukhari № 3705 · Muslim № 2727 · Hisn al-Muslim № 106",
    "tl": "Subḥāna-llāh (33), al-ḥamdu lillāh (33), Allāhu akbar (34)"
   },
   "hisn.113.1": {
-   "t": "如何赞美穆斯林",
-   "tr": "如果有必要表扬某人，可以说：\n我认为某某（是某某），真主是他的清算者，我不会在真主面前为任何人担保——如果你了解他的话。",
+   "t": "如何称赞穆斯林",
+   "tr": "如果必须称赞某人，就说：\n我认为某某（是如此如此的人），真主是清算他的，我不在真主面前为任何人担保——如果你确实知道他是这样。",
    "s": "Muslim № 3000 · Hisn al-Muslim № 231",
    "tl": "Aḥsibu fulānā, wa-llāhu ḥasībuh, walā uzakkī ‘alā-llāhi aḥadā"
   },
   "hisn.27.19": {
-   "t": "早上和晚上阿德卡 (19)",
-   "tr": "同样的——每天早上100次：奖励就像释放10个奴隶，记录100个善行，消除100个恶行，保护免受魔鬼侵害直到晚上。",
+   "t": "早晚记主词 (19)",
+   "tr": "同样的话——每天早晨100遍：报酬如同释放10个奴隶，记录100件善功，抹去100件罪过，受保护免遭恶魔直到晚上。",
    "s": "Bukhari № 6403 · Muslim · Hisn al-Muslim № 93",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamd, wahuwa ‘alā kulli shay’in qadīr"
   },
   "hisn.28.1": {
-   "t": "睡觉前（一）",
-   "tr": "说：他是安拉，独一者。安拉，永恒的避难所。他既不生产，也不诞生，没有任何事物可以与他相比。你说：我向黎明之主寻求庇护，免受他所创造之物的邪恶，免受黑暗降临时的邪恶，免受那些吹结者的邪恶，以及来自嫉妒者嫉妒时的邪恶。你说：我向人类的主、人类的主宰、人类的上帝寻求庇护，以免受正在隐退的低语者的邪恶，他在人类的胸中低语，来自精灵和人类。\n将手掌合拢，向其中吹气，背诵古兰经“Al-Ikhlas”、“Al-Falaq”、“An-Nas”，然后用手掌擦拭尽可能多的身体部位，从头、脸和身体前面开始。 3次。",
-   "s": "Bukhari № 5017 · Muslim · Quran 112–114 · Hisn al-Muslim № 99",
+   "t": "睡前 (1)",
+   "tr": "合拢双掌，向掌中吹气，诵读“忠诚”章、“曙光”章、“世人”章，然后用手掌尽可能抹遍身体，从头、脸和身体的前面开始。3遍。",
+   "s": "Bukhari № 5017 · Muslim · 古兰经 112–114 · Hisn al-Muslim № 99",
    "tl": "Qul huwa-llāhu aḥad Allāhu-ṣ-ṣamad lam yalid walam yūlad walam yakun llahū kufuwan aḥad qul a‘ūdhu birabbi-l-falaq min sharri mā khalaq wamin sharri ghāsiqin idhā waqab wamin sharri-n-naffāthāti fī-l-‘uqad wamin sharri ḥāsidin idhā ḥasad qul a‘ūdhu birabbi-n-nās maliki-n-nās ilāhi-n-nās min sharri-l-waswāsi-l-khannās al-ladhī yuwaswisu fī ṣudūri-n-nās mina-l-jinnati wa-n-nās"
   },
   "hisn.25.3": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后）(3)",
-   "tr": "除安拉外，别无上帝。他没有伙伴。所有的统治权和所有的赞美都属于他，他拥有掌管万事的能力。 除了真主之外，没有任何力量和力量。除真主外，绝无应受崇拜的神，除了他，我们不崇拜任何人。他有祝福、恩惠和美丽的赞美。除真主外，别无上帝，我们在宗教上对他真诚，尽管不信道者不喜欢它。",
+   "t": "出拜后的记主词（拜后） (3)",
+   "tr": "……无法无力，唯凭真主。除真主外别无神灵，我们只崇拜他。恩典归他，恩惠归他，美好的赞颂归他。除真主外别无神灵，我们虔诚地为他奉教，即使不信者厌恶。",
    "s": "Muslim № 594 · Hisn al-Muslim № 68",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, lā ḥawla walā quwwata illā bi-llāh, lā ilāha illā-llāh, walā na‘budu illā iyyāh, lahu-n-ni‘matu walahu-l-faḍlu walahu-th-thanā’u-l-ḥasan, lā ilāha illā-llāhu mukhliṣīna lahu-d-dīna walaw kariha-l-kāfirūn"
   },
   "hisn.49.2": {
-   "t": "探望病人时（2）",
-   "tr": "我祈求全能的安拉，全能宝座的主宰，治愈你。 - 7次；如果死亡还没有到来，安拉会治愈他。",
+   "t": "探望病人时 (2)",
+   "tr": "我求伟大的真主，伟大阿尔什的主，使你痊愈。——7遍；如果大限未到，真主必使他痊愈。",
    "s": "Abu Dawud № 3106 · Tirmidhi № 2083 · Hisn al-Muslim № 148",
    "tl": "As’alu-llāha-l-‘aẓīma rabba-l-‘arshi-l-‘aẓīmi an yashfiyak"
   },
   "hisn.24.2": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (2)",
-   "tr": "安拉啊，我向你寻求庇护，免遭坟墓的惩罚、假弥赛亚的审判、生与死的考验。安拉啊，我向你寻求庇护，使我免于罪恶和债务。",
+   "t": "末次作证词后、出拜前的杜阿 (2)",
+   "tr": "……我求你保护，免遭罪过和债务。",
    "s": "Bukhari № 832 · Muslim № 589 · Hisn al-Muslim № 56",
    "tl": "Allāhumma innī a‘ūdhu bika min ‘adhābi-l-qabr, wa-a‘ūdhu bika min fitnati-l-masīḥi-d-dajjāl, wa-a‘ūdhu bika min fitnati-l-maḥyā wa-l-mamāt, Allāhumma innī a‘ūdhu bika mina-l-ma’thami wa-l-maghram"
   },
   "hisn.117.1": {
-   "t": "也门角和黑石之间",
-   "tr": "我们的主，请赐予我们今世和后世的美好，并保护我们免受火的惩罚。",
+   "t": "也门角与黑石之间",
+   "tr": "我们的主啊，求你在今世赐我们美好的，在后世也赐我们美好的，求你保护我们免遭火狱的刑罚。",
    "s": "Abu Dawud № 1519 · Hisn al-Muslim № 235",
    "tl": "Rabbanā ātinā fī-d-dunyā ḥasanatan wafī-l-ākhirati ḥasanatan waqinā ‘adhāba-n-nār"
   },
   "hisn.3.1": {
-   "t": "穿上新衣服时",
-   "tr": "安拉啊，赞美属于你，你为我披上了它。我祈求你赐予它的好处和它被创造的好处，我向你寻求庇护，免受它的邪恶和它被创造的邪恶。",
+   "t": "穿新衣时",
+   "tr": "真主啊，赞颂归你，是你赐我这衣服穿。我向你祈求它的好处和制作它的好处，求你保护我免遭它的坏处和制作它的坏处。",
    "s": "Abu Dawud № 4020 · Tirmidhi · Hisn al-Muslim № 6",
    "tl": "Allāhumma laka-l-ḥamdu anta kasawtanīh, as’aluka min khayrihi wakhayri mā ṣuni‘a lah, wa-a‘ūdhu bika min sharrihi washarri mā ṣuni‘a lah"
   },
   "hisn.40.2": {
-   "t": "当对信仰有怀疑时（2）",
-   "tr": "说： َнْтُ َِِّهِ َُُُِهِ - 我相信安拉和他的使者。",
+   "t": "对信仰产生疑虑时 (2)",
+   "tr": "你说：آمَنْتُ بِاللَّهِ وَرُسُلِهِ——我信仰真主和他的众使者。",
    "s": "Muslim № 134 · Hisn al-Muslim № 134",
    "tl": "Āmantu bi-llāhi warusulih"
   },
   "hisn.15.4": {
-   "t": "听到拜恩时的话（4）",
-   "tr": "然后：\n安拉啊，这个完美呼召和祈祷的主啊，请赐予穆罕默德“al-wasilah”（天堂中的最高地位）和卓越，并将他提升到你所许诺的值得赞扬的地位。\n无论是谁说这句话，都会在审判日得到先知ﷺ的代祷。",
+   "t": "听到宣礼时的话 (4)",
+   "tr": "然后：\n真主啊，这完美的召唤和即将举行的拜功的主，求你赐穆罕默德“沃西莱”（乐园中最高的品级）和优越，复活他于你所许诺他的受赞颂的地位。\n谁念了这段话，在审判日就得到先知 ﷺ 的说情。",
    "s": "Bukhari № 614 · Hisn al-Muslim № 25",
    "tl": "Allāhumma rabba hādhihi-d-da‘wati-t-tāmma, wa-ṣ-ṣalāti-l-qā’ima, āti muḥammadan-l-wasīlata wa-l-faḍīla, wa-b‘athhu maqāman maḥmūdan-l-ladhī wa‘adtah"
   },
   "hisn.19.5": {
-   "t": "跪拜 (sujud) (5)",
-   "tr": "荣耀归于一切力量、统治、庄严和威严的拥有者。",
+   "t": "叩头中 (5)",
+   "tr": "与鞠躬时相同。",
    "s": "Abu Dawud № 873 · Hisn al-Muslim № 45",
    "tl": "Subḥāna dhī-l-jabarūt, wa-l-malakūt, wa-l-kibriyā’, wa-l-‘aẓama"
   },
   "hisn.27.5": {
-   "t": "早上和晚上的阿德卡 (5)",
-   "tr": "Sayyid al-istighfar（最好的宽恕祈求）：\n安拉啊，你是我的主，除你外，绝无应受崇拜的。你创造了我，我是你的仆人，我尽我所能遵守你的约和承诺。我向你寻求庇护，免受我所做的邪恶之事。我承认你对我的恩惠，我承认我的罪——请宽恕我，因为除了你之外没有人会宽恕我的罪。\n白天坚定地说出这句话并在晚上之前死去的人将进入天堂；晚上也一样。",
+   "t": "早晚记主词 (5)",
+   "tr": "求饶词之首（最好的求饶杜阿）：\n真主啊，你是我的主，除你外别无神灵。你创造了我，我是你的仆人，我尽我所能履行对你的约言和诺言。我求你保护，免遭我所做的恶。我承认你对我的恩典，我承认我的罪过——求你饶恕我，因为除你外无人能饶恕罪过。\n谁在白天坚信地念了这段话，并在天黑前死去，就进入乐园；夜间念也一样。",
    "s": "Bukhari № 6306 · Hisn al-Muslim № 79",
    "tl": "Allāhumma anta rabbī lā ilāha illā ant, khalaqtanī wa-anā ‘abduk, wa-anā ‘alā ‘ahdika wawa‘dika mā-staṭa‘t, a‘ūdhu bika min sharri mā ṣana‘t, abū’u laka bini‘matika ‘alayy, wa-abū’u bidhanbī fa-ghfir lī fa-innahu lā yaghfiru-dh-dhunūba illā ant"
   },
   "hisn.8.1": {
-   "t": "小净前（小净）",
-   "tr": "以安拉的名义。",
+   "t": "小净前",
+   "tr": "奉真主之名。",
    "s": "Abu Dawud № 101 · Ibn Majah · Hisn al-Muslim № 12",
    "tl": "Bismi-llāh"
   },
   "hisn.61.2": {
-   "t": "风吹过的时候（二）",
-   "tr": "安拉啊，我祈求你赐予这风的好处，它所带来的好处以及它所带来的好处，我向你寻求庇护，免受它的邪恶，它所带来的邪恶以及它所带来的邪恶。",
+   "t": "刮风时 (2)",
+   "tr": "真主啊，我向你祈求这风的好处、其中的好处和它所带来的好处，求你保护我免遭它的坏处、其中的坏处和它所带来的坏处。",
    "s": "Muslim № 899 · Bukhari · Hisn al-Muslim № 167",
    "tl": "Allāhumma innī as’aluka khayrahā, wakhayra mā fīhā, wakhayra mā ursilat bih, wa-a‘ūdhu bika min sharrihā, washarri mā fīhā, washarri mā ursilat bih"
   },
   "hisn.27.10": {
-   "t": "早晚阿德卡 (10)",
-   "tr": "安拉啊，我祈求您宽恕并赐予今世和后世的幸福。安拉啊，我请求宽恕我的宗教、我的世俗事务、我的家庭和我的财富。安拉啊，请掩盖我的过错，平息我的恐惧。安拉啊，请从前面、后面、右边、左边和上面保护我，我在你的伟大中寻求庇护，免遭突然从下面的毁灭。",
+   "t": "早晚记主词 (10)",
+   "tr": "真主啊，我向你祈求今世和后世的原谅与安康。真主啊，我向你祈求在我的宗教、我的今世、我的家人和我的财产中的原谅与安康。真主啊，求你掩盖我的缺点，平息我的恐惧。真主啊，求你从我的前面、后面、右边、左边和上面保护我，我以你的伟大求庇护，免得从我的下面突然被毁灭。",
    "s": "Abu Dawud № 5074 · Ibn Majah · Hisn al-Muslim № 84",
    "tl": "Allāhumma innī as’aluka-l-‘afwa wa-l-‘āfiyata fī-d-dunyā wa-l-ākhira, Allāhumma innī as’aluka-l-‘afwa wa-l-‘āfiyata fī dīnī wadunyāya wa-ahlī wamālī, Allāhumma-stur ‘awrātī, wa’āmin raw‘ātī, Allāhumma-ḥfaẓnī min bayni yadayy, wamin khalfī, wa‘an yamīnī, wa‘an shimālī, wamin fawqī, wa-a‘ūdhu bi‘aẓamatika an ughtāla min taḥtī"
   },
   "hisn.130.9": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (9)",
-   "tr": "先知ﷺ告诉贝都因人说：\n除安拉外，别无上帝，他是孤独的，没有伙伴。真主是最伟大的，赞美真主，荣耀归于真主，世界之主，除了真主，万能的，全智的，没有任何力量和力量。\n并为自己祈求： ?????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????并供养我。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (9)",
+   "tr": "先知 ﷺ 教一个游牧人说：\n除真主外别无神灵，他独一无二。真主至大，众多的赞颂归于真主，赞美真主，众世界的主，无法无力，唯凭万能的、至睿的真主。\n并为自己祈求：اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَارْزُقْنِي——真主啊，求你饶恕我，慈悯我，引导我，供给我。",
    "s": "Muslim № 2696 · Hisn al-Muslim № 262",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, Allāhu akbaru kabīrā, wa-l-ḥamdu lillāhi kathīrā, subḥāna-llāhi rabbi-l-‘ālamīn, lā ḥawla walā quwwata illā bi-llāhi-l-‘azīzi-l-ḥakīm\nAllāhumma-ghfir lī, wa-rḥamnī, wa-hdinī, wa-rzuqnī"
   },
   "hisn.4.1": {
-   "t": "致穿上新衣服的人（1）",
-   "tr": "愿你把它磨坏，愿阿拉给你另一个代替它。",
+   "t": "对穿新衣的人 (1)",
+   "tr": "愿你穿旧它，愿真主再赐你新的。",
    "s": "Abu Dawud № 4020 · Hisn al-Muslim № 7",
    "tl": "Tublī wayukhlifu-llāhu ta‘ālā"
   },
   "hisn.16.3": {
-   "t": "祈祷开始时的 Dua（第一首大赞歌之后）(3)",
-   "tr": "作为一神论者，我已转向创造天地的那一位，我不属于多神论者。我的祈祷、我的崇拜、我的生命和我的死亡都是为了安拉，世界之主，他没有伙伴；这是我接到的命令，我是穆斯林。安拉啊，您是国王，除您外，绝无应受崇拜的。你是我的主，我是你的仆人。我伤害了自己，我承认我的罪——宽恕我所有的罪，因为除了你之外没有人能宽恕我的罪。引导我养成最好的品格——除了你，没有人能指引我；并远离我不好的品格——除了你，没有人能拒绝它。我在这里，随时为您服务；一切善事都在你手中，恶事不归咎于你。我因你而存在并回归于你。你是有福的，是崇高的，我请求你的宽恕，并向你忏悔。",
+   "t": "拜功开端的杜阿（首次大赞后） (3)",
+   "tr": "我以一神信仰者的身份，把我的脸转向创造诸天和大地的主，我不是以物配主的人。我的礼拜、我的功修、我的生、我的死，都归于真主，众世界的主，他没有同伴；我奉命如此，我是穆斯林。真主啊，你是君王，除你外别无神灵。你是我的主，我是你的仆人。我亏负了自己，我承认我的罪过——求你饶恕我的一切罪过，因为除你外无人能饶恕罪过。求你引导我具备最好的品德——除你外无人能引导人具备它；求你使我远离恶劣的品德——除你外无人能使人远离它。我响应你，为你效劳；一切福利在你手中，恶不归因于你。我凭你而存在，我归于你。你是多福的，是崇高的，我求你饶恕，我向你忏悔。",
    "s": "Muslim № 771 · Hisn al-Muslim № 29",
    "tl": "Wajjahtu wajhiya lilladhī faṭara-s-samāwāti wa-l-arḍa ḥanīfan wamā anā mina-l-mushrikīn, inna ṣalātī, wanusukī, wamaḥyāy, wamamātī lillāhi rabbi-l-‘ālamīn, lā sharīka lahu wabidhalika umirtu wa-anā mina-l-muslimīn. Allāhumma anta-l-maliku lā ilāha illā ant, anta rabbī wa-anā ‘abduk, ẓalamtu nafsī wa-‘taraftu bidhanbī fa-ghfir lī dhunūbī jamī‘an innahu lā yaghfiru-dh-dhunūba illā ant, wa-hdinī li-aḥsani-l-akhlāqi lā yahdī li-aḥsanihā illā ant, wa-ṣrif ‘annī sayyi’ahā lā yaṣrifu ‘annī sayyi’ahā illā ant, labbayka wasa‘dayk, wa-l-khayru kulluhu fī yadayk, wa-sh-sharru laysa ilayk, anā bika wa-ilayk, tabārakta wata‘ālayt, astaghfiruka wa-atūbu ilayk"
   },
   "hisn.35.4": {
-   "t": "极度悲伤（痛苦）（4）",
-   "tr": "安拉，安拉是我的主，我与他没有任何关系。",
+   "t": "极度忧伤时 (4)",
+   "tr": "真主，真主是我的主，我不以任何物配他。",
    "s": "Abu Dawud № 1525 · Hisn al-Muslim № 125",
    "tl": "Allāhu-llāhu rabbī lā ushriku bihi shay’ā"
   },
   "hisn.54.1": {
-   "t": "当死者闭上眼睛时",
-   "tr": "安拉啊，宽恕（某某——说出名字），提高他在正确引导者中的地位，成为他留下的人的继承人，宽恕我们和他，世界之主啊，为他拓宽他的坟墓并照亮它。",
+   "t": "为亡人合眼时",
+   "tr": "真主啊，求你饶恕（某某——说出名字），在得正道的人中提升他的品级，代替他照顾他留下的人，饶恕我们和他，众世界的主啊，求你为他拓宽坟墓，为他照亮坟墓。",
    "s": "Muslim № 920 · Hisn al-Muslim № 155",
    "tl": "Allāhumma-ghfir li(fulān) wa-rfa‘ darajatahu fī-l-mahdiyyīn, wa-khlufhu fī ‘aqibihi fī-l-ghābirīn, wa-ghfir lanā walahu yā rabba-l-‘ālamīn, wa-fsaḥ lahu fī qabrih, wanawwir lahu fīh"
   },
   "hisn.23.2": {
-   "t": "在塔沙胡德之后向先知ﷺ致敬 (2)",
-   "tr": "安拉啊，请为穆罕默德、他的妻子和他的后裔祈祷，就像你为易卜拉欣的家人祈祷一样；请为穆罕默德、他的妻子和他的后裔祝福，就像你为易卜拉欣的家人祝福一样——你是值得称颂的、光荣的。",
+   "t": "作证词后对先知 ﷺ 的祝福 (2)",
+   "tr": "真主啊，求你祝福穆罕默德、他的妻子们和他的后裔，犹如你祝福易卜拉欣的家属；求你降吉庆于穆罕默德、他的妻子们和他的后裔，犹如你降吉庆于易卜拉欣的家属；你是可颂的，是光荣的。",
    "s": "Muslim № 407 · Bukhari · Hisn al-Muslim № 54",
    "tl": "Allāhumma ṣalli ‘alā muḥammadin wa‘alā azwājihi wadhurriyyatih, kamā ṣallayta ‘alā āli ibrāhīm, wabārik ‘alā muḥammadin wa‘alā azwājihi wadhurriyyatih, kamā bārakta ‘alā āli ibrāhīm, innaka ḥamīdun majīd"
   },
   "hisn.56.1": {
-   "t": "贾纳扎祈祷中为死去的孩子做的杜阿 (1)",
-   "tr": "安拉啊，请保护他免受坟墓的惩罚。",
+   "t": "殡礼中为夭折孩童的杜阿 (1)",
+   "tr": "真主啊，求你保护他免遭坟墓的刑罚。",
    "s": "Malik № 537 · Hisn al-Muslim № 160",
    "tl": "Allāhumma a‘idhhu min ‘adhābi-l-qabr"
   },
   "hisn.102.1": {
-   "t": "Takbir 和 tasbih 在路上",
-   "tr": "上坡时（向上） - 说 ََكَْهُ （安拉是最伟大的），下山时 - ََهَ ََهِ （荣耀归于安拉）。",
+   "t": "路途中的大赞与赞主",
+   "tr": "上坡（向上）时——念اللَّهُ أَكْبَرُ（真主至大），下坡时——念سُبْحَانَ اللَّهِ（赞美真主）。",
    "s": "Bukhari № 2993 · Hisn al-Muslim № 214",
    "tl": "Allāhu akbar\nSubḥāna-llāh"
   },
   "hisn.83.1": {
-   "t": "见到遭受不幸（疾病、考验）的人时",
-   "tr": "赞美真主，他使我免受他对你们的考验，并且比他所创造的许多人更青睐我。\n对自己说，以免伤害他人；那么这个考验就不会降临到你身上。",
+   "t": "见到遭难的人时（疾病、考验）",
+   "tr": "一切赞颂全归真主，他使我免遭他用来考验你的事，并使我优越于他所创造的许多人。\n要在心里念，以免伤害那个人；这样，这考验就不会降临你。",
    "s": "Tirmidhi № 3431 · Hisn al-Muslim № 194",
    "tl": "Al-ḥamdu lillāhi-l-ladhī ‘āfānī mimmā-btalāka bih, wafaḍḍalanī ‘alā kathīrin mimman khalaqa tafḍīlā"
   },
   "hisn.109.1": {
-   "t": "如果非穆斯林向你打招呼",
-   "tr": "还有你。",
+   "t": "非穆斯林向你问候时",
+   "tr": "也愿你们如此。",
    "s": "Bukhari № 6258 · Muslim · Hisn al-Muslim № 227",
    "tl": "Wa‘alaykum"
   },
   "hisn.81.1": {
-   "t": "在亲密婚姻之前",
-   "tr": "以安拉的名义。安拉啊，让魔鬼远离我们，让魔鬼远离你赐予我们的东西（来自孩子）。\n如果为他们生下一个孩子，魔鬼就永远不会伤害他。",
+   "t": "夫妻同房前",
+   "tr": "奉真主之名。真主啊，求你使恶魔远离我们，使恶魔远离你赐给我们的（孩子）。\n如果真主为他们注定一个孩子，恶魔永远不能伤害他。",
    "s": "Bukhari № 141 · Muslim № 1434 · Hisn al-Muslim № 192",
    "tl": "Bismi-llāh, Allāhumma jannibnā-sh-shayṭān, wajannibi-sh-shayṭāna mā razaqtanā"
   },
   "hisn.128.1": {
-   "t": "反对叛逆魔鬼的阴谋",
-   "tr": "我寻求安拉完美话语的庇护，无论是义人还是恶人都无法超越安拉的完美话语——免受他所创造、制造和散布的邪恶；远离天上降下的邪恶；免遭他撒在地上以及从地上所产生的邪恶；脱离昼夜试炼的罪恶；并免受每个夜间访客的邪恶，除了带着善意而来的访客，最仁慈的人啊！",
+   "t": "抵御叛逆恶魔的诡计",
+   "tr": "我以真主完美的言辞求庇护，任何善人和恶人都不能超越它——免遭他所创造、所造化、所散布之物的恶；免遭从天上降下的和升到天上的恶；免遭他在大地上散布的和从大地中出来的恶；免遭昼夜磨难的恶；免遭每个夜间来访者的恶，除非是带着福利来的，至仁的主啊！",
    "s": "Ahmad № 15461 · Hisn al-Muslim № 247",
    "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti-l-latī lā yujāwizuhunna barrun walā fājirun min sharri mā khalaq, wabara’a wadhara’, wamin sharri mā yanzilu mina-s-samā’, wamin sharri mā ya‘ruju fīhā, wamin sharri mā dhara’a fī-l-arḍ, wamin sharri mā yakhruju minhā, wamin sharri fitani-l-layli wa-n-nahār, wamin sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bikhayrin yā raḥmān"
   },
   "hisn.57.1": {
-   "t": "慰问的话(1)",
-   "tr": "的确，安拉所索取的都属于他，他所赐予的也都属于他，一切与他有关的事物都有一个指定的期限。所以要有耐心并希望阿拉的奖励。",
+   "t": "慰唁的话 (1)",
+   "tr": "真主所取走的，确是他的；他所赐予的，也是他的；在他那里，一切都有定期。你要坚忍，并希望真主的报酬。",
    "s": "Bukhari № 7377 · Muslim № 923 · Hisn al-Muslim № 162",
    "tl": "Inna lillāhi mā akhadh, walahu mā a‘ṭā, wakullu shay’in ‘indahu bi-ajalin musammā, faltaṣbir waltaḥtasib"
   },
   "hisn.130.3": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (3)",
-   "tr": "两个词，在舌头上轻盈，在天平上沉重，为最仁慈的人所喜爱：\n荣耀归于真主，赞美归于他，荣耀归于全能的真主。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (3)",
+   "tr": "两句话，在舌头上很轻，在天秤上很重，为至仁的主所喜爱：\n赞美真主，颂扬真主；赞美伟大的真主。",
    "s": "Bukhari № 6682 · Muslim № 2694 · Hisn al-Muslim № 256",
    "tl": "Subḥāna-llāhi wabiḥamdih, subḥāna-llāhi-l-‘aẓīm"
   },
   "hisn.130.8": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (8)",
-   "tr": "安拉最喜爱的词有四个： םََََُْ َََّههَُ ََِّهَِ َََ َ َِهَ ِِهَّ َََهَُ不管你从哪一个开始并不重要。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (8)",
+   "tr": "真主最喜爱的言辞有四句：سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ——从哪一句开始都可以。",
    "s": "Muslim № 2137 · Hisn al-Muslim № 261",
    "tl": "Subḥāna-llāh, wa-l-ḥamdu lillāh, walā ilāha illā-llāh, wa-llāhu akbar"
   },
   "hisn.63.1": {
-   "t": "求雨（一）",
-   "tr": "安拉啊，请给我们带来拯救、有益健康、丰富、有益且无害、尽快而不拖延的雨水。",
+   "t": "求雨的杜阿 (1)",
+   "tr": "真主啊，求你赐我们救济的、有益健康的、丰沛的、有利无害的雨水，快快降下，不要延迟。",
    "s": "Abu Dawud № 1169 · Hisn al-Muslim № 169",
    "tl": "Allāhumma asqinā ghaythan mughīthan marī’an marī‘ā, nāfi‘an ghayra ḍārr, ‘ājilan ghayra ājil"
   },
   "hisn.19.7": {
-   "t": "礼拜 (sujud) (7)",
-   "tr": "安拉啊，我寻求你的庇护，免受你的愤怒，寻求你的赦免，免受你的惩罚，我寻求你的庇护，免受你的惩罚。我无法数算你的赞美——你就是你所赞美的那样。",
+   "t": "叩头中 (7)",
+   "tr": "真主啊，我凭你的喜悦求庇护，免遭你的恼怒；凭你的原谅求庇护，免遭你的惩罚；我凭你求庇护，免遭你的惩治。我数不尽对你的赞颂——你正如你自己所赞颂的那样。",
    "s": "Muslim № 486 · Hisn al-Muslim № 47",
    "tl": "Allāhumma innī a‘ūdhu biriḍāka min sakhaṭik, wabimu‘āfātika min ‘uqūbatik, wa-a‘ūdhu bika mink, lā uḥṣī thanā’an ‘alayk, anta kamā athnayta ‘alā nafsik"
   },
   "hisn.24.3": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (3)",
-   "tr": "安拉啊，我极大地伤害了自己，除了您以外，没有人能宽恕我的罪过。请以你的宽恕宽恕我并怜悯我——你是宽恕者、仁慈者。",
+   "t": "末次作证词后、出拜前的杜阿 (3)",
+   "tr": "真主啊，我严重地亏负了自己，除你外无人能饶恕罪过。求你从你那里赐我饶恕，并慈悯我；你是至赦的，是至慈的。",
    "s": "Bukhari № 6326 · Muslim № 2705 · Hisn al-Muslim № 57",
    "tl": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, walā yaghfiru-dh-dhunūba illā ant, fa-ghfir lī maghfiratan min ‘indik, wa-rḥamnī, innaka anta-l-ghafūru-r-raḥīm"
   },
   "hisn.95.1": {
-   "t": "当乘坐交通工具时（骑行、上车等）",
-   "tr": "以安拉的名义。赞美真主。荣耀归于将这一切交给我们的那一位，因为我们自己无法做到这一点，事实上，我们将回归我们的主。赞美真主（3次）。安拉是最伟大的（3次）。安拉啊，荣耀归于你，我冤枉了自己——请宽恕我，因为除了你之外，没有人能宽恕罪恶。",
+   "t": "乘坐交通工具时（骑乘、上车等）",
+   "tr": "奉真主之名。一切赞颂全归真主。赞美真主，他为我们制服了这坐骑，我们自己对它本是无能的，我们必定归于我们的主。一切赞颂全归真主（3遍）。真主至大（3遍）。真主啊，赞美你，我亏负了自己——求你饶恕我，因为除你外无人能饶恕罪过。",
    "s": "Abu Dawud № 2602 · Tirmidhi · Hisn al-Muslim № 206",
    "tl": "Bismi-llāh, al-ḥamdu lillāh, subḥāna-l-ladhī sakhkhara lanā hādhā wamā kunnā lahu muqrinīn, wa-innā ilā rabbinā lamunqalibūn, al-ḥamdu lillāh, al-ḥamdu lillāh, al-ḥamdu lillāh, Allāhu akbar, Allāhu akbar, Allāhu akbar, subḥānaka-llāhumma innī ẓalamtu nafsī fa-ghfir lī, fa-innahu lā yaghfiru-dh-dhunūba illā ant"
   },
   "hisn.36.1": {
-   "t": "遇到敌人或当权者时（1）",
-   "tr": "安拉啊，我们将您置于他们面前，并寻求您的庇护，免受他们的邪恶。",
+   "t": "遇到敌人或掌权者时 (1)",
+   "tr": "真主啊，我们求你抵挡他们，求你保护我们免遭他们的恶。",
    "s": "Abu Dawud № 1537 · Hisn al-Muslim № 126",
    "tl": "Allāhumma innā naj‘aluka fī nuḥūrihim, wana‘ūdhu bika min shurūrihim"
   },
   "hisn.77.3": {
    "t": "打喷嚏时 (3)",
-   "tr": "打喷嚏的人回复： َهَِْكُُ ََّهُ َََُُِِْْ َََكُُ - 愿真主引导你，让你的事情正确。",
+   "tr": "打喷嚏的人回答：يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ——愿真主引导你们，改善你们的状况。",
    "s": "Bukhari № 6224 · Hisn al-Muslim № 188",
    "tl": "Yahdīkumu-llāhu wayuṣliḥu bālakum"
   },
   "hisn.25.4": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后）(4)",
-   "tr": "荣耀归于真主（×33），赞美真主（×33），真主至大（×33），并完成一百：“除真主外，别无神明，他没有伙伴；他是统治者，他是赞美者，他是万物的能力者。”\n凡是在每次祷告后说这句话的人，他的罪就会被宽恕，即使它们就像大海的泡沫一样。",
+   "t": "出拜后的记主词（拜后） (4)",
+   "tr": "第一百遍念：\n谁在每次拜功后念这些，他的罪过就得到饶恕，即使多如海中的泡沫。",
    "s": "Muslim № 597 · Hisn al-Muslim № 69",
    "tl": "Subḥāna-llāh (33), al-ḥamdu lillāh (33), Allāhu akbar (33)\nLā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr"
   },
   "hisn.27.8": {
-   "t": "早上和晚上阿德卡 (8)",
-   "tr": "安拉啊，请保佑我的身体、听力和视力健康，除了您以外，没有别的神。安拉啊，我向你寻求庇护，使我免遭不信、贫穷和坟墓的惩罚，除了你以外，没有别的神。 - 3次。",
+   "t": "早晚记主词 (8)",
+   "tr": "真主啊，求你赐我的身体、我的听觉和我的视觉健康；除你外别无神灵。真主啊，我求你保护，免遭不信和贫穷，免遭坟墓的刑罚；除你外别无神灵。——3遍。",
    "s": "Abu Dawud № 5090 · Ahmad · Hisn al-Muslim № 82",
    "tl": "Allāhumma ‘āfinī fī badanī, Allāhumma ‘āfinī fī sam‘ī, Allāhumma ‘āfinī fī baṣarī, lā ilāha illā ant. Allāhumma innī a‘ūdhu bika mina-l-kufr, wa-l-faqr, wa-a‘ūdhu bika min ‘adhābi-l-qabr, lā ilāha illā ant"
   },
   "hisn.48.1": {
-   "t": "保护儿童",
-   "tr": "我将你们俩置于真主完美话语的保护之下，免受每一个魔鬼、每一个有毒生物和每一个邪恶之眼的侵害。\n这就是先知ﷺ保护哈桑和侯赛因的方式。对于一个孩子： ُ ِ ِ ُ كَ （对男孩）/ ُ ُ ِ ِ ُِكِ （对女孩）。",
+   "t": "保护孩子",
+   "tr": "我以真主完美的言辞求他保护你们俩，免遭每个恶魔、每个毒虫和每个毒眼的伤害。\n先知 ﷺ 就是这样为哈桑和侯赛因求保护的。为一个孩子：أُعِيذُكَ（男孩）/ أُعِيذُكِ（女孩）。",
    "s": "Bukhari № 3371 · Hisn al-Muslim № 146",
    "tl": "U‘īdhukumā bikalimāti-llāhi-t-tāmma, min kulli shayṭānin wahāmma, wamin kulli ‘aynin lāmma\nU‘īdhuk\nU‘īdhuk"
   },
   "hisn.32.2": {
-   "t": "witr 中的 qunut 的 Dua (2)",
-   "tr": "安拉啊，我寻求你的庇护，免受你的愤怒，寻求你的赦免，免受你的惩罚，我寻求你的庇护，免受你的惩罚。我无法数算你的赞美——你就是你所赞美的那样。",
+   "t": "奇数拜中的古努特杜阿 (2)",
+   "tr": "与第19章（叩头）相同。",
    "s": "Abu Dawud № 1427 · Tirmidhi № 3566 · Hisn al-Muslim № 117",
    "tl": "Allāhumma innī a‘ūdhu biriḍāka min sakhaṭik…"
   },
   "hisn.27.6": {
-   "t": "早上和晚上的阿德卡 (6)",
-   "tr": "安拉啊，今天早上我呼唤你，你宝座的承载者，你的天使和你的一切创造物来见证你是安拉，除了你之外没有神，孤独，没有伙伴，穆罕默德是你的仆人和使者。\n4 次（晚上：晚上）。谁说四遍，安拉就会把他从火中救出来。",
+   "t": "早晚记主词 (6)",
+   "tr": "真主啊，今晨我求你作证，求担负你的阿尔什的天使、你的众天使和你的一切被造物作证：你是真主，除你外别无神灵，你独一无二；穆罕默德是你的仆人和使者。\n4遍（晚上：أَمْسَيْتُ）。谁念4遍，真主就使他脱离火狱。",
    "s": "Abu Dawud № 5078 · Hisn al-Muslim № 80",
    "tl": "Allāhumma innī aṣbaḥtu ushhiduk, wa-ushhidu ḥamalata ‘arshik, wamalā’ikatak, wajamī‘a khalqik, annaka anta-llāhu lā ilāha illā anta waḥdaka lā sharīka lak, wa-anna muḥammadan ‘abduka warasūluk\nAmsayt"
   },
   "hisn.51.1": {
-   "t": "绝症患者的话（一）",
-   "tr": "安拉啊，请宽恕我，怜悯我，并以至高的陪伴与我在一起。",
+   "t": "病危者的话 (1)",
+   "tr": "真主啊，求你饶恕我，慈悯我，使我与最崇高的伙伴同在。",
    "s": "Bukhari № 5674 · Muslim № 2444 · Hisn al-Muslim № 150",
    "tl": "Allāhumma-ghfir lī wa-rḥamnī wa-alḥiqnī bi-r-rafīqi-l-a‘lā"
   },
   "hisn.104.1": {
-   "t": "旅途中停下来时（在任何地方）",
-   "tr": "我寻求真主完美话语的庇护，远离他所创造的邪恶。\n在你离开那个地方之前，没有什么会伤害你。",
+   "t": "旅途歇脚时（任何地方）",
+   "tr": "我以真主完美的言辞求庇护，免遭他所创造之物的伤害。\n在你离开那个地方之前，任何物都不会伤害你。",
    "s": "Muslim № 2708 · Hisn al-Muslim № 216",
    "tl": "A‘ūdhu bikalimāti-llāhi-t-tāmmāti min sharri mā khalaq"
   },
   "hisn.73.1": {
-   "t": "作为某人的客人开斋时",
-   "tr": "愿禁食者与你一起开斋，愿义人吃你的食物，愿天使为你祈祷。",
+   "t": "在别人家开斋时",
+   "tr": "愿封斋的人在你们这里开斋，愿善良的人吃你们的食物，愿众天使为你们祈祷。",
    "s": "Abu Dawud № 3854 · Ibn Majah № 1747 · Hisn al-Muslim № 184",
    "tl": "Afṭara ‘indakumu-ṣ-ṣā’imūn, wa-akala ṭa‘āmakumu-l-abrār, waṣallat ‘alaykumu-l-malā’ika"
   },
   "hisn.6.1": {
-   "t": "进入厕所之前",
-   "tr": "（奉真主之名。） 真主啊，我向您寻求庇护，远离男性和女性恶魔（远离污秽和一切肮脏的事物）。\n时间：进入之前；用左脚进入。",
+   "t": "进厕所前",
+   "tr": "（奉真主之名。）真主啊，我求你保护，免遭男女恶魔的伤害（免遭污秽和一切污秽之物）。\n何时：进入之前；先迈左脚进入。",
    "s": "Bukhari № 142 · Muslim № 375 · Hisn al-Muslim № 10",
    "tl": "(Bismi-llāh)llāhumma innī a‘ūdhu bika mina-l-khubuthi wa-l-khabā’ith"
   },
   "hisn.63.3": {
-   "t": "求雨（三）",
-   "tr": "安拉啊，请赐水给你的仆人和牲畜，传播你的仁慈，复兴你死去的土地。",
+   "t": "求雨的杜阿 (3)",
+   "tr": "真主啊，求你赐水给你的众仆人和你的牲畜，广施你的慈悯，复活你那已死的大地。",
    "s": "Abu Dawud № 1176 · Hisn al-Muslim № 171",
    "tl": "Allāhumma-sqi ‘ibādak, wabahā’imak, wa-nshur raḥmatak, wa-aḥyi baladaka-l-mayyit"
   },
   "hisn.78.1": {
-   "t": "如果一个不信道者打喷嚏并赞美安拉",
-   "tr": "愿真主引导你并纠正你的事务。",
+   "t": "不信道者打喷嚏并赞颂真主时",
+   "tr": "愿真主引导你们，改善你们的状况。",
    "s": "Abu Dawud № 5033 · Tirmidhi № 2739 · Hisn al-Muslim № 189",
    "tl": "Yahdīkumu-llāhu wayuṣliḥu bālakum"
   },
   "hisn.91.1": {
-   "t": "给借钱给你的人 - 还款后",
-   "tr": "愿真主保佑您的家庭和财富。确实，贷款的回报就是感恩和偿还。",
+   "t": "对借钱给你的人（还钱时）",
+   "tr": "愿真主在你的家人和财产中赐福于你。借贷的回报就是感谢和偿还。",
    "s": "Nasa'i № 4683 · Ibn Majah · Hisn al-Muslim № 202",
    "tl": "Bāraka-llāhu laka fī ahlika wamālik, innamā jazā’u-s-salafi-l-ḥamdu wa-l-adā’"
   },
   "hisn.24.5": {
-   "t": "最后一次塔沙胡德之后、萨拉姆之前的杜阿 (5)",
-   "tr": "安拉啊，请帮助我记住您，感谢您并好好崇拜您。",
+   "t": "末次作证词后、出拜前的杜阿 (5)",
+   "tr": "真主啊，求你襄助我记念你、感谢你、好好地崇拜你。",
    "s": "Abu Dawud № 1522 · Nasa'i № 1303 · Hisn al-Muslim № 59",
    "tl": "Allāhumma a‘innī ‘alā dhikrik, washukrik, waḥusni ‘ibādatik"
   },
   "hisn.69.1": {
-   "t": "吃饭前（1）",
-   "tr": "以安拉的名义。\n如果你一开始就忘记了 - 说： ِِِِ ََهِ فِй َََِّهِ ََِِِهِ - 在开头和结尾处以真主的名义。",
+   "t": "饭前 (1)",
+   "tr": "奉真主之名。\n如果开始时忘了——就念：بِسْمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ——始终奉真主之名。",
    "s": "Abu Dawud № 3767 · Tirmidhi · Hisn al-Muslim № 178",
    "tl": "Bismi-llāh\nBismi-llāhi fī awwalihi wa’ākhirih"
   },
   "hisn.55.2": {
-   "t": "在 Janazah 祈祷中为死者祈祷（第三次大赞之后）(2)",
-   "tr": "安拉啊，宽恕我们的生者和死者、在场的和不在场的、我们的年轻人和老年人、我们的男人和女人。安拉啊，无论你让我们中的谁活着，都让他在伊斯兰教中活着；无论你带走谁，都带着信仰带走他。安拉啊，请不要剥夺我们对他的奖赏，不要让我们迷失在他的身后。",
+   "t": "殡礼中为亡人的杜阿（第三次大赞后） (2)",
+   "tr": "真主啊，求你饶恕我们的生者和死者、在场的和不在场的、年幼的和年长的、男人和女人。真主啊，我们当中你使谁活着，就使他活在伊斯兰中；你使谁死去，就使他带着信仰死去。真主啊，不要剥夺我们因他而得的报酬，不要使我们在他之后迷误。",
    "s": "Ibn Majah № 1498 · Ahmad · Hisn al-Muslim № 157",
    "tl": "Allāhumma-ghfir liḥayyinā wamayyitinā, washāhidinā waghā’ibinā, waṣaghīrinā wakabīrinā, wadhakarinā wa-unthānā, Allāhumma man aḥyaytahu minnā fa-aḥyihi ‘alā-l-islām, waman tawaffaytahu minnā fatawaffahu ‘alā-l-īmān, Allāhumma lā taḥrimnā ajrahu walā tuḍillanā ba‘dah"
   },
   "hisn.130.7": {
-   "t": "tasbih、tahmid、tahlil 和 takbir 的美德 (7)",
-   "tr": "天堂宝藏中的宝藏。",
+   "t": "赞主、颂主、清真言和大赞词的贵重 (7)",
+   "tr": "乐园宝藏中的一件宝藏。",
    "s": "Bukhari № 6409 · Muslim № 2704 · Hisn al-Muslim № 260",
    "tl": "Lā ḥawla walā quwwata illā bi-llāh"
   },
   "hisn.51.3": {
-   "t": "绝症患者的话（三）",
-   "tr": "除安拉外，绝无应受崇拜的，安拉是最伟大的。除安拉外，别无上帝，唯独安拉。除安拉外，别无上帝，他是孤独的，没有伙伴。除真主外，绝无应受崇拜的，他的统治权和赞美权归他所有。除安拉外，绝无应有的神；除安拉外，没有任何力量和能力。\n谁在生病期间说了这句话而死了，火就不会碰他。",
+   "t": "病危者的话 (3)",
+   "tr": "除真主外别无神灵，真主至大。除真主外别无神灵，他独一。除真主外别无神灵，他独一无二。除真主外别无神灵，权柄归他，赞颂归他。除真主外别无神灵，无法无力，唯凭真主。\n谁在患病时念了这段话而死去——火狱就不会触及他。",
    "s": "Tirmidhi № 3430 · Ibn Majah № 3794 · Hisn al-Muslim № 152",
    "tl": "Lā ilāha illā-llāhu wa-llāhu akbar, lā ilāha illā-llāhu waḥdah, lā ilāha illā-llāhu waḥdahu lā sharīka lah, lā ilāha illā-llāhu lahu-l-mulku walahu-l-ḥamd, lā ilāha illā-llāhu walā ḥawla walā quwwata illā bi-llāh"
   },
   "hisn.27.16": {
-   "t": "早晚阿德卡 (16)",
-   "tr": "我们已经到了伊斯兰教的天性、真诚的话语（一神论）、我们的先知穆罕默德的宗教以及我们的父亲易卜拉欣的信仰的早晨，易卜拉欣是一神论者，穆斯林，而不是多神论者。晚上： 晚上。",
+   "t": "早晚记主词 (16)",
+   "tr": "我们在伊斯兰的天然本性上、在虔诚（认主独一）的言辞上、在我们的先知穆罕默德 ﷺ 的宗教上、在我们的祖先易卜拉欣的信仰上迎来了早晨，他是一神信仰者，是穆斯林，不是以物配主的人。晚上：أَمْسَيْنَا。",
    "s": "Ahmad № 15360 · Hisn al-Muslim № 90",
    "tl": "Aṣbaḥnā ‘alā fiṭrati-l-islām, wa‘alā kalimati-l-ikhlāṣ, wa‘alā dīni nabiyyinā muḥammadin ṣallā-llāhu ‘alayhi wasallam, wa‘alā millati abīnā ibrāhīm, ḥanīfan musliman wamā kāna mina-l-mushrikīn\nAmsaynā"
   },
   "hisn.114.1": {
-   "t": "当你被表扬时",
-   "tr": "安拉啊，不要让我对他们所说的话负责，请原谅我他们不知道的事情（并使我比他们想象的更好）。",
+   "t": "受到称赞时",
+   "tr": "真主啊，不要因他们所说的而惩罚我，求你饶恕我他们所不知道的（并使我比他们所想的更好）。",
    "s": "Bukhari, \"al-Adab al-Mufrad\" № 761 · Hisn al-Muslim № 232",
    "tl": "Allāhumma lā tu’ākhidhnī bimā yaqūlūn, wa-ghfir lī mā lā ya‘lamūn, (wa-j‘alnī khayran mimmā yaẓunnūn)"
   },
   "hisn.27.4": {
-   "t": "早上和晚上的阿德卡 (4)",
-   "tr": "安拉啊，靠着你，我们得以到达早晨和黄昏，靠着你，我们生、死，复活也归于你。\n晚上我们说：安拉啊，靠着你，我们到达了晚上，靠着你，我们到达了早晨。我们因你而生，因你而死，并归向你。",
+   "t": "早晚记主词 (4)",
+   "tr": "真主啊，我们凭你迎来早晨和夜晚，我们凭你而生、凭你而死，复活只归于你。\n晚上：اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ——……归宿只归于你。",
    "s": "Tirmidhi № 3391 · Hisn al-Muslim № 78",
    "tl": "Allāhumma bika aṣbaḥnā, wabika amsaynā, wabika naḥyā, wabika namūtu wa-ilayka-n-nushūr\nAllāhumma bika amsaynā, wabika aṣbaḥnā, wabika naḥyā, wabika namūtu wa-ilayka-l-maṣīr"
   },
   "hisn.21.1": {
-   "t": "诵读《古兰经》期间的顶礼 (sajdat at-tilawah) (1)",
-   "tr": "我的脸已经拜倒在创造它的那一位面前，并通过他的力量和力量带来了它的听觉和视觉。真主是有福的，他是最优秀的创造者。",
+   "t": "诵读古兰经时的叩头 (1)",
+   "tr": "我的脸为创造它、以他的能力和大能赋予它听觉和视觉的主叩头。多福的真主，最好的创造者。",
    "s": "Tirmidhi № 580 · Ahmad · Hisn al-Muslim № 50",
    "tl": "Sajada wajhī lilladhī khalaqah, washaqqa sam‘ahu wabaṣarahu biḥawlihi waquwwatih, fatabāraka-llāhu aḥsanu-l-khāliqīn"
   },
   "hisn.116.1": {
-   "t": "黑石塔克比尔",
-   "tr": "先知ﷺ表演了骑骆驼的tawaf，每次他拿着黑石来到拐角处时，他都会用手中的东西指着它说：????????????",
+   "t": "在黑石前的大赞",
+   "tr": "先知 ﷺ 骑着骆驼环游天房，每当来到黑石所在的角落，就用手中的东西指向它，并念：اللَّهُ أَكْبَرُ。",
    "s": "Bukhari № 1613 · Hisn al-Muslim № 234",
    "tl": "Allāhu akbar"
   },
   "hisn.97.1": {
-   "t": "进入村庄或城镇后",
-   "tr": "安拉啊，七层天及其所有阴影的主宰，七大地及其承载的一切的主宰，魔鬼及其一切迷惑的主宰，风及其所有驱散的主宰！我向你祈求这个村庄的福祉，它的居民和其中的一切的福祉，我向你寻求庇护，免受它的邪恶，它的居民和其中的一切的邪恶。",
+   "t": "进入村庄或城市时",
+   "tr": "真主啊，七层天及其所荫蔽的一切的主，七层地及其所负载的一切的主，众恶魔及其所迷误的一切的主，诸风及其所吹散的一切的主！我向你祈求这村镇的好处、其居民的好处和其中的好处，求你保护我免遭它的坏处、其居民的坏处和其中的坏处。",
    "s": "Ibn as-Sunni № 524 · al-Hakim · Hisn al-Muslim № 208",
    "tl": "Allāhumma rabba-s-samāwāti-s-sab‘i wamā aẓlaln, warabba-l-araḍīna-s-sab‘i wamā aqlaln, warabba-sh-shayāṭīni wamā aḍlaln, warabba-r-riyāḥi wamā dharayn, as’aluka khayra hādhihi-l-qarya, wakhayra ahlihā, wakhayra mā fīhā, wa-a‘ūdhu bika min sharrihā, washarri ahlihā, washarri mā fīhā"
   },
   "hisn.99.1": {
-   "t": "如果车辆（动物）绊倒",
-   "tr": "以安拉的名义。",
+   "t": "坐骑（车辆）失足时",
+   "tr": "奉真主之名。",
    "s": "Abu Dawud № 4982 · Hisn al-Muslim № 210",
    "tl": "Bismi-llāh"
   },
   "hisn.47.2": {
-   "t": "恭喜孩子出生及回复（二）",
-   "tr": "家长回复：\n愿真主保佑你，赐福给你，赐福给你，赐予你同样的福分，慷慨地奖赏你。",
+   "t": "祝贺生子及其回答 (2)",
+   "tr": "父母的回答：\n愿真主赐福于你，降福于你，以善报答你，赐你同样的，并厚赏你。",
    "s": "an-Nawawi, \"al-Adhkar\", p. 289 · Hisn al-Muslim № 145",
    "tl": "Bāraka-llāhu laka wabāraka ‘alayk, wajazāka-llāhu khayrā, warazaqaka-llāhu mithlah, wa-ajzala thawābak"
   },
   "hisn.40.3": {
-   "t": "当对信仰有怀疑时（3）",
-   "tr": "背诵： هَُ هَُ هََُِّ ََََُِِ َََُِْ ََََْٷُِ َهَُ ِكُِّ ََْ١ٍ关于\n他是首先的和末后的，是显明的和隐藏的，他拥有一切事物的知识。 （57:3）",
+   "t": "对信仰产生疑虑时 (3)",
+   "tr": "诵读：هُوَ الأَوَّلُ وَالآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ\n他是最先的，是最后的，是极显著的，是极隐微的，他是全知万物的。（57:3）",
    "s": "Abu Dawud № 5110 · Hisn al-Muslim № 135",
    "tl": "Huwa-l-awwalu wa-l-ākhiru wa-ẓ-ẓāhiru wa-l-bāṭinu wahuwa bikulli shay’in ‘alīm"
   },
   "hisn.16.4": {
-   "t": "祈祷开始时的 Dua（第一首大赞歌之后）(4)",
-   "tr": "安拉啊，吉布里勒、米凯勒和伊斯拉菲尔的主宰，天地的创造者，看不见和看见的人的知晓者！你必在仆人之间判断他们的分歧。求你的许可引导我明白他们所不同的真理——你引导你所愿意的人走上一条正路。\n时间：先知ﷺ以此开始晚祷。",
+   "t": "拜功开端的杜阿（首次大赞后） (4)",
+   "tr": "真主啊，哲布勒伊莱、米卡伊莱和伊斯拉菲莱的主，天地的创造者，知道幽玄和可见之物的主！你将在你的众仆人之间判决他们所分歧的事。在他们所分歧的事上，求你凭你的许可引导我走向真理——你把你所意欲的人引向正路。\n何时：先知 ﷺ 以此开始夜间拜。",
    "s": "Muslim № 770 · Hisn al-Muslim № 30",
    "tl": "Allāhumma rabba jibrā’īla wamīkā’īla wa-isrāfīl, fāṭira-s-samāwāti wa-l-arḍ, ‘ālima-l-ghaybi wa-sh-shahāda, anta taḥkumu bayna ‘ibādika fīmā kānū fīhi yakhtalifūn, ihdinī limā-khtulifa fīhi mina-l-ḥaqqi bi-idhnik, innaka tahdī man tashā’u ilā ṣirāṭin mustaqīm"
   },
   "hisn.25.8": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后） (8)",
-   "tr": "安拉啊，我祈求您赐予有益的知识、良好的供给和公认的行为。 - 晨礼之后。",
+   "t": "出拜后的记主词（拜后） (8)",
+   "tr": "真主啊，我向你祈求有益的知识、佳美的给养和被接受的善功。——晨礼出拜后。",
    "s": "Ibn Majah № 925 · Hisn al-Muslim № 73",
    "tl": "Allāhumma innī as’aluka ‘ilman nāfi‘ā, warizqan ṭayyibā, wa‘amalan mutaqabbalā"
   },
   "hisn.27.2": {
-   "t": "早上和晚上的阿德卡 (2)",
-   "tr": "说：他是安拉，独一者。安拉，永恒的避难所。他既不生产，也不诞生，没有任何事物可以与他相比。你说：我向黎明之主寻求庇护，免受他所创造之物的邪恶，免受黑暗降临时的邪恶，免受那些吹结者的邪恶，以及来自嫉妒者嫉妒时的邪恶。你说：我向人类的主、人类的主宰、人类的上帝寻求庇护，以免受正在隐退的低语者的邪恶，他在人类的胸中低语，来自精灵和人类。\n《Al-Ikhlas》、《Al-Falaq》、《An-Nas》古兰经 - 每天早晚 3 次；这足以保护一切。",
-   "s": "Abu Dawud № 5082 · Tirmidhi № 3575 · Quran 112–114 · Hisn al-Muslim № 76",
+   "t": "早晚记主词 (2)",
+   "tr": "“忠诚”章、“曙光”章、“世人”章——早晚各3遍；这足以抵御一切。",
+   "s": "Abu Dawud № 5082 · Tirmidhi № 3575 · 古兰经 112–114 · Hisn al-Muslim № 76",
    "tl": "Qul huwa-llāhu aḥad Allāhu-ṣ-ṣamad lam yalid walam yūlad walam yakun llahū kufuwan aḥad qul a‘ūdhu birabbi-l-falaq min sharri mā khalaq wamin sharri ghāsiqin idhā waqab wamin sharri-n-naffāthāti fī-l-‘uqad wamin sharri ḥāsidin idhā ḥasad qul a‘ūdhu birabbi-n-nās maliki-n-nās ilāhi-n-nās min sharri-l-waswāsi-l-khannās al-ladhī yuwaswisu fī ṣudūri-n-nās mina-l-jinnati wa-n-nās"
   },
   "hisn.16.6": {
-   "t": "祈祷开始时的 Dua（第一首大赞歌之后）(6)",
-   "tr": "安拉啊，赞美属于你：你是天地万物的光；你是天地万物的光。你是支撑他们的那一位；你是他们的主；他们的统治权归你所有；你是他们的国王。你是真理，你的应许是真理，你的话语是真理，与你的会面是真理，天堂是真理，地狱是真理，先知是真理，穆罕默德ﷺ是真理，时辰是真理。安拉啊，我已经屈服于你，我信任你，我相信你，我转向你，我通过你（与真理的反对者）争论，我参考你的判断。请原谅我之前和之后、秘密和公开所做的一切。你是前进的那一位，也是阻碍的那一位，除了你之外，没有神，你是我的神，除了你之外，没有神。\n何时：先知ﷺ在夜间起床祈祷时说这句话。",
+   "t": "拜功开端的杜阿（首次大赞后） (6)",
+   "tr": "真主啊，赞颂归你：你是诸天、大地及其中一切的光明；你是维护它们的；你是它们的主；对它们的权柄归你；你是它们的君王。你是真理，你的诺言是真实的，你的话是真实的，与你相会是真实的，乐园是真实的，火狱是真实的，众先知是真实的，穆罕默德 ﷺ 是真实的，末日时刻是真实的。真主啊，我顺服你，我托靠你，我信仰你，我归向你，我凭你（与真理的反对者）争论，我向你诉求判决。求你饶恕我以前所做的和以后所做的，隐秘所做的和公开所做的。你是使人提前的，你是使人延后的，除你外别无神灵，你是我的主宰，除你外别无神灵。\n何时：先知 ﷺ 夜间起来礼拜时念这段话。",
    "s": "Bukhari № 1120 · Muslim № 769 · Hisn al-Muslim № 32",
    "tl": "Allāhumma laka-l-ḥamdu anta nūru-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu anta qayyimu-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu anta rabbu-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu laka mulku-s-samāwāti wa-l-arḍi waman fīhinn, walaka-l-ḥamdu anta maliku-s-samāwāti wa-l-arḍ, walaka-l-ḥamdu anta-l-ḥaqq, wawa‘duka-l-ḥaqq, waqawluka-l-ḥaqq, waliqā’uka-l-ḥaqq, wa-l-jannatu ḥaqq, wa-n-nāru ḥaqq, wa-n-nabiyyūna ḥaqq, wamuḥammadun ṣallā-llāhu ‘alayhi wasallama ḥaqq, wa-s-sā‘atu ḥaqq, Allāhumma laka aslamt, wa‘alayka tawakkalt, wabika āmant, wa-ilayka anabt, wabika khāṣamt, wa-ilayka ḥākamt, fa-ghfir lī mā qaddamt, wamā akhkhart, wamā asrart, wamā a‘lant, anta-l-muqaddim, wa-anta-l-mu’akhkhir, lā ilāha illā ant, anta ilāhī lā ilāha illā ant"
   },
   "hisn.42.1": {
-   "t": "用于祈祷或背诵《古兰经》时的低语 (waswasah)",
-   "tr": "我向真主寻求庇护，免受可恶的魔鬼的侵害 - 并向左侧轻轻吐口水（没有唾液）3次。这是来自一个名叫坎扎布的恶魔。",
+   "t": "拜中或诵经时受到教唆",
+   "tr": "我求真主保护，免遭被驱逐的恶魔伤害——并向左边轻唾（不带唾沫）3遍。这来自名叫汗泽布的恶魔。",
    "s": "Muslim № 2203 · Hisn al-Muslim № 138",
    "tl": "A‘ūdhu bi-llāhi mina-sh-shayṭāni-r-rajīm"
   },
   "hisn.77.2": {
    "t": "打喷嚏时 (2)",
-   "tr": "他的兄弟或同伴回答： ََّهُ - 愿真主怜悯你。",
+   "tr": "他的弟兄或同伴回答：يَرْحَمُكَ اللَّهُ——愿真主慈悯你。",
    "tl": "Yarḥamuka-llāh",
    "s": "Bukhari № 6224 · Hisn al-Muslim № 188"
   },
   "hisn.17.4": {
-   "t": "鞠躬 (ruku') (4)",
-   "tr": "安拉啊，我已向你鞠躬，我相信你，我已臣服于你。我的听觉、视觉、大脑、骨骼、肌腱以及我双脚所携带的一切，都在你面前谦卑下来。",
+   "t": "鞠躬中 (4)",
+   "tr": "真主啊，我为你鞠躬，我信仰你，我顺服你。我的听觉、视觉、大脑、骨骼、筋腱和我的双脚所负载的一切，都为你谦恭。",
    "s": "Muslim № 771 · Hisn al-Muslim № 36",
    "tl": "Allāhumma laka raka‘t, wabika āmant, walaka aslamt, khasha‘a laka sam‘ī, wabaṣarī, wamukhkhī, wa‘aẓmī, wa‘aṣabī, wamā-staqalla bihi qadamī"
   },
   "hisn.25.2": {
-   "t": "萨拉姆之后的 Dhikr（祈祷之后）(2)",
-   "tr": "除真主外，别无上帝，他是孤独的，没有伙伴；他拥有统治权和赞美，他拥有掌管万有的能力。安拉啊，没有人能够扣留你所给予的，也没有人能够给予你所扣留的，富人的财富在你面前也不会受益。",
+   "t": "出拜后的记主词（拜后） (2)",
+   "tr": "除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。真主啊，你所赐予的，无人能阻止；你所阻止的，无人能赐予；在你那里，富人的财富对他毫无益处。",
    "s": "Bukhari № 844 · Muslim № 593 · Hisn al-Muslim № 67",
    "tl": "Lā ilāha illā-llāhu waḥdahu lā sharīka lah, lahu-l-mulku walahu-l-ḥamdu wahuwa ‘alā kulli shay’in qadīr, Allāhumma lā māni‘a limā a‘ṭayt, walā mu‘ṭiya limā mana‘t, walā yanfa‘u dhā-l-jaddi minka-l-jadd"
   },
   "hisn.49.1": {
-   "t": "探望病人时（1）",
-   "tr": "没有害处，如果安拉愿意的话，这是一种净化。",
+   "t": "探望病人时 (1)",
+   "tr": "不要紧，如果真主意欲，这是一种洗涤。",
    "s": "Bukhari № 3616 · Hisn al-Muslim № 147",
    "tl": "Lā ba-sa ṭahūrun in shā’a-llāh"
   },
   "hisn.28.10": {
-   "t": "睡觉前（10）",
-   "tr": "赞美真主，他给我们食物，给我们饮料，让我们满足，给我们庇护。有多少人没有人可以满足他们，也没有人可以庇护他们！",
+   "t": "睡前 (10)",
+   "tr": "一切赞颂全归真主，他供我们吃喝，使我们满足，赐我们住所。有多少人没有谁使他们满足，也没有谁赐他们住所！",
    "s": "Muslim № 2715 · Hisn al-Muslim № 108",
    "tl": "Al-ḥamdu lillāhi-l-ladhī aṭ‘amanā wasaqānā, wakafānā, wa’āwānā, fakam mimman lā kāfiya lahu walā mu’wiy"
   },
   "hisn.75.1": {
-   "t": "如果封斋的人受到侮辱",
-   "tr": "我在斋戒，我在斋戒。",
+   "t": "封斋者被辱骂时",
+   "tr": "我在封斋，我在封斋。",
    "s": "Muslim № 1151 · Bukhari · Hisn al-Muslim № 186",
    "tl": "Innī ṣā’im, innī ṣā’im"
   },
   "hisn.68.1": {
-   "t": "开斋后 (iftar) (1)",
-   "tr": "如果安拉愿意的话，干渴已经消失，血管湿润了，奖励也已确定。",
+   "t": "开斋时 (1)",
+   "tr": "干渴已经消除，血管已经滋润，如果真主意欲，报酬已经确定。",
    "s": "Abu Dawud № 2357 · Hisn al-Muslim № 176",
    "tl": "Dhahaba-ẓ-ẓama’u wa-btallati-l-‘urūq, wathabata-l-ajru in shā’a-llāh"
   },
   "hisn.47.1": {
-   "t": "恭喜孩子出生及回复（一）",
-   "tr": "祝贺的人说：\n愿真主赐福给你的那一位；愿你对赐予者心存感激；愿他成熟，愿你能履行他的职责。",
+   "t": "祝贺生子及其回答 (1)",
+   "tr": "祝贺的人说：\n愿真主在赐给你的孩子中赐福于你；愿你感谢赐予者；愿他长大成人，愿你得到他的孝敬。",
    "tl": "Bāraka-llāhu laka fī-l-mawhūbi lak, washakarta-l-wāhib, wabalagha ashuddah, waruziqta birrah",
-   "s": "Ibn al-Jaʿd · Musnad № 3398 (variant) · Hisn al-Muslim № 145"
+   "s": "Ibn al-Jaʿd · Musnad № 3398 (异本) · Hisn al-Muslim № 145"
   },
   "hisn.16.5": {
-   "t": "祈祷开始时的 Dua（第一首大赞歌之后）(5)",
-   "tr": "安拉是最伟大的（3次），赞美安拉（3次），荣耀归于安拉早晚（3次）。我向安拉寻求庇护，远离魔鬼——远离他的傲慢、他的诗歌和他的疯狂（暗示）。",
+   "t": "拜功开端的杜阿（首次大赞后） (5)",
+   "tr": "真主至大（3遍），众多的赞颂归于真主（3遍），早晚赞美真主（3遍）。我求真主保护，免遭恶魔——免遭他的骄傲、他的诗歌和他的疯癫（教唆）。",
    "s": "Abu Dawud № 764 · Ibn Majah · Hisn al-Muslim № 31",
    "tl": "Allāhu akbaru kabīrā, Allāhu akbaru kabīrā, Allāhu akbaru kabīrā, wa-l-ḥamdu lillāhi kathīrā, wa-l-ḥamdu lillāhi kathīrā, wa-l-ḥamdu lillāhi kathīrā, wasubḥāna-llāhi bukratan wa-aṣīlan (thalāthā), a‘ūdhu bi-llāhi mina-sh-shayṭān: min nafkhih, wanafthih, wahamzih"
   },
   "hisn.96.1": {
-   "t": "杜阿旅游",
-   "tr": "安拉是最伟大的（3次）。荣耀归于将这一切交给我们的那一位，因为我们永远无法将其置于我们的控制之下，我们将回归我们的主。安拉啊，在我们的旅程中，我们祈求您的正义和虔诚，以及您所喜悦的行为。安拉啊，请让我们的旅程变得轻松，缩短我们的距离。安拉啊，您是旅途中的伴侣，也是我们不在时家人的守护者。安拉啊，我向你寻求庇护，使我免受旅行的艰辛、痛苦的景象以及财富和家庭的不幸回归。\n返回后，说同样的话并添加：\n回归、悔改、敬拜、赞美我们的主。",
+   "t": "旅行的杜阿",
+   "tr": "真主至大（3遍）。赞美真主，他为我们制服了这坐骑……我们必定归于我们的主。真主啊，在我们这次旅行中，我们向你祈求正义和敬畏，以及你所喜悦的善功。真主啊，求你使我们这次旅行容易，为我们缩短路程。真主啊，你是旅途中的伙伴，是家人的照顾者。真主啊，我求你保护，免遭旅途的艰辛，免遭令人忧伤的景象，免遭回到财产和家人时的不幸。\n归来时念同样的话，并加上：\n我们归来，我们忏悔，我们崇拜，我们赞颂我们的主。",
    "s": "Muslim № 1342 · Hisn al-Muslim № 207",
    "tl": "Allāhu akbar, Allāhu akbar, Allāhu akbar, subḥāna-l-ladhī sakhkhara lanā hādhā wamā kunnā lahu muqrinīn, wa-innā ilā rabbinā lamunqalibūn, Allāhumma innā nas’aluka fī safarinā hādhā-l-birra wa-t-taqwā, wamina-l-‘amali mā tarḍā, Allāhumma hawwin ‘alaynā safaranā hādhā wa-ṭwi ‘annā bu‘dah, Allāhumma anta-ṣ-ṣāḥibu fī-s-safar, wa-l-khalīfatu fī-l-ahl, Allāhumma innī a‘ūdhu bika min wa‘thā’i-s-safar, waka’ābati-l-manẓar, wasū’i-l-munqalabi fī-l-māli wa-l-ahl\nĀyibūn, tā’ibūn, ‘ābidūn, lirabbinā ḥāmidūn"
   },
   "hisn.55.4": {
-   "t": "在 Janazah 祈祷中为死者祈祷（第三次大赞歌之后）(4)",
-   "tr": "安拉啊，你的仆人，你婢女的儿子，需要你的怜悯，你也不需要他的惩罚。如果他做了善事，就增加他的善行；如果他做了恶事，就原谅他。\n对于女性，代词采用阴性形式（????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+   "t": "殡礼中为亡人的杜阿（第三次大赞后） (4)",
+   "tr": "真主啊，你的仆人，你的女仆的儿子，需要你的慈悯，而你不需要惩罚他。如果他行善，求你增加他的善功；如果他作恶，求你原谅他。\n为女性念时，代词改为阴性（لَهَا، ارْحَمْهَا等）。",
    "s": "al-Hakim № 1342 · Hisn al-Muslim № 159",
    "tl": "Allāhumma ‘abduka wa-bnu amatika-ḥtāja ilā raḥmatik, wa-anta ghaniyyun ‘an ‘adhābih, in kāna muḥsinan fazid fī ḥasanātih, wa-in kāna musī’an fatajāwaz ‘anh"
   },
   "hisn.17.1": {
-   "t": "鞠躬 (ruku') (1)",
-   "tr": "荣耀归于我的主，全能者。 （3次）",
+   "t": "鞠躬中 (1)",
+   "tr": "赞美我伟大的主。（3遍）",
    "s": "Tirmidhi № 261 · Muslim № 772 · Abu Dawud · Hisn al-Muslim № 33",
    "tl": "Subḥāna rabbiya-l-‘aẓīm"
   },
   "hisn.1.3": {
-   "t": "醒来后（3）",
-   "tr": "赞美真主，他使我的身体恢复了健康，使我的灵魂归还给我，并让我记住了他。\n时间：起床后。",
+   "t": "醒来时 (3)",
+   "tr": "一切赞颂全归真主，他恢复了我身体的健康，把我的灵魂还给我，并允许我记念他。\n何时：醒来后。",
    "s": "Tirmidhi № 3401 · Hisn al-Muslim № 3",
    "tl": "Al-ḥamdu lillāhi-l-ladhī ‘āfānī fī jasadī, waradda ‘alayya rūḥī, wa-adhina lī bidhikrih"
   },
   "hisn.122.1": {
-   "t": "惊喜和欢乐的事件",
-   "tr": "荣耀归于真主。\n安拉是最伟大的。",
+   "t": "惊叹和遇喜事时",
+   "tr": "赞美真主。\n真主至大。",
    "s": "Bukhari № 283 · Muslim № 371 · Bukhari № 3062 · Tirmidhi № 2180 · Hisn al-Muslim № 240–241",
    "tl": "Subḥāna-llāh\nAllāhu akbar"
   },
   "hisn.51.2": {
-   "t": "绝症患者的话（二）",
-   "tr": "先知ﷺ临死前把手浸在水里，擦了擦脸，说道：\n除安拉外，绝无应受崇拜的，确实，死亡也有其痛苦。",
+   "t": "病危者的话 (2)",
+   "tr": "先知 ﷺ 归真前把手浸入水中，抹自己的脸，并说：\n除真主外别无神灵，死亡确有它的痛苦。",
    "s": "Bukhari № 4449 · Hisn al-Muslim № 151",
    "tl": "Lā ilāha illā-llāh, inna lilmawti lasakarāt"
   },
   "hisn.35.2": {
-   "t": "极度悲痛（痛苦）（2）",
-   "tr": "安拉啊，我所希望的是你的仁慈——不要让我独自一人，哪怕是一眨眼的时间，并纠正我所有的事情，除了你之外，没有别的神。",
+   "t": "极度忧伤时 (2)",
+   "tr": "真主啊，我希望你的慈悯——不要把我交给我自己，哪怕一眨眼的工夫，求你改善我的一切事务；除你外别无神灵。",
    "s": "Abu Dawud № 5090 · Hisn al-Muslim № 123",
    "tl": "Allāhumma raḥmataka arjū falā takilnī ilā nafsī ṭarfata ‘ayn, wa-aṣliḥ lī sha’nī kullah, lā ilāha illā ant"
   },
   "hisn.28.2": {
-   "t": "睡觉前（2）",
-   "tr": "安拉——除了他之外，没有别的神，他是永生者，存在的维持者。困倦和睡眠都不会压倒他。天上和地上的一切都属于他。除非经过他的允许，谁能向他求情呢？他知道他们前面的事和他们后面的事，除了他愿意的以外，他们不包含任何他的知识。他的库尔西遍及诸天大地，而它们的保存并不令他疲倦。他是至高者、至大者。 （《古兰经》2：255）\nAyat al-Kursi - 整个晚上都会有安拉的守护者，魔鬼直到早晨才会靠近。",
-   "s": "Bukhari № 2311 · Quran 2:255 · Hisn al-Muslim № 100",
+   "t": "睡前 (2)",
+   "tr": "库尔西经文——整夜都有来自真主的守护者，恶魔直到早晨都不会接近。",
+   "s": "Bukhari № 2311 · 古兰经 2:255 · Hisn al-Muslim № 100",
    "tl": "Allāhu lā ilāha illā huwa-l-ḥayyu-l-qayyūmu lā ta’khudhuhu sinatun walā nawmun lahu mā fī-s-samāwāti wamā fī-l-arḍi man dhā-l-ladhī yashfa‘u ‘indahu illā bi-idhnihi ya‘lamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishay’in min ‘ilmihi illā bimā shā’a wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍa walā ya’ūduhu ḥifẓuhumā wahuwa-l-‘aliyyu-l-‘aẓīm"
   },
   "hisn.77.1": {
    "t": "打喷嚏时 (1)",
-   "tr": "打喷嚏的人说： ???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+   "tr": "打喷嚏的人说：الْحَمْدُ لِلَّهِ——一切赞颂全归真主。",
    "tl": "Al-ḥamdu lillāh",
    "s": "Bukhari № 6224 · Hisn al-Muslim № 188"
   },
   "hisn.46.1": {
-   "t": "当你不想要的事情发生，或者你想要的事情没有实现时",
-   "tr": "这是真主的法令，他按照他的意愿行事。\n先知ﷺ说：坚强的信徒比软弱的信徒更好，更受真主喜爱，他们每个人都有善。为对你有利的事情而努力，向真主寻求帮助，不要放弃。如果有什么事发生在你身上，不要说“要是我做了这样那样的事情就好了……”，而要说这些话，因为“要是”就会为魔鬼的工作打开道路。",
+   "t": "发生不愿之事或事与愿违时",
+   "tr": "这是真主的定然，他做了他所意欲的。\n先知 ﷺ 说：坚强的信士比软弱的信士更好，更为真主所喜爱，而两者都有福利。你要争取对你有益的事，向真主求助，不要气馁。如果你遭遇什么事，不要说“假如我那样做……”，而要说这段话，因为“假如”为恶魔的行为打开门路。",
    "s": "Muslim № 2664 · Hisn al-Muslim № 144",
    "tl": "Qadaru-llāhi wamā shā’a fa‘al"
   },
   "hisn.27.17": {
-   "t": "早上和晚上阿德卡 (17)",
-   "tr": "荣耀归于真主，赞美归于他。 - 100次；罪孽都会被宽恕，即使它们就像大海的泡沫。",
+   "t": "早晚记主词 (17)",
+   "tr": "赞美真主，颂扬真主。——100遍；罪过得到饶恕，即使多如海中的泡沫。",
    "s": "Muslim № 2692 · Hisn al-Muslim № 91",
    "tl": "Subḥāna-llāhi wabiḥamdih"
   },
   "hisn.27.15": {
-   "t": "早晚阿德卡 (15)",
-   "tr": "我们已经到了早晨，统治权属于安拉，世界之主。安拉啊，我向你祈求这一天的美好：它的开启、胜利、光明、祝福和指引，我向你寻求庇护，免受其中及其之后的邪恶。\n晚上： ครรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรกรรรรรรรรรรรรรรรรรรรร Хِнِّй ََََُْكَ َََْ هَِْهِ ََِهِ ِ َََََِِْ：ََََْهََََََََِِ ๑่่่่่่่่่่่่่่่่่่่่่่่่่่่่่่่่่่่่แแก่่่่่่่่่่่่่่่่่่่่่่่้แแแแแแแแแแแแก 🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟",
+   "t": "早晚记主词 (15)",
+   "tr": "我们迎来了早晨，权柄归于真主，众世界的主。真主啊，我向你祈求今日的福利：它的开拓、胜利、光明、吉庆和引导，求你保护我免遭其中和其后的恶。\n晚上：أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ: فَتْحَهَا، وَنَصْرَهَا، وَنُورَهَا، وَبَرَكَتَهَا، وَهُدَاهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهَا وَشَرِّ مَا بَعْدَهَا",
    "s": "Abu Dawud № 5084 · Hisn al-Muslim № 89",
    "tl": "Aṣbaḥnā wa-aṣbaḥa-l-mulku lillāhi rabbi-l-‘ālamīn, Allāhumma innī as’aluka khayra hādhā-l-yawm: fatḥah, wanaṣrah, wanūrah, wabarakatah, wahudāh, wa-a‘ūdhu bika min sharri mā fīhi washarri mā ba‘dah\nAmsaynā wa-amsā-l-mulku lillāhi rabbi-l-‘ālamīn, Allāhumma innī as’aluka khayra hādhihi-l-layla: fatḥahā, wanaṣrahā, wanūrahā, wabarakatahā, wahudāhā, wa-a‘ūdhu bika min sharri mā fīhā washarri mā ba‘dahā"
   },
   "hisn.35.3": {
-   "t": "极度悲伤（痛苦）（3）",
-   "tr": "除你以外，别无上帝，荣耀归于你，事实上，我曾是不法之徒之一。 - 尤努斯的祈求（愿他安息）；任何穆斯林用它提出任何要求都会得到答复。",
+   "t": "极度忧伤时 (3)",
+   "tr": "除你外别无神灵，赞美你，我确是不义的人。——尤努斯（愿他平安）的杜阿；任何穆斯林以此祈求任何事，都会得到应答。",
    "s": "Tirmidhi № 3505 · Hisn al-Muslim № 124",
    "tl": "Lā ilāha illā anta subḥānaka innī kuntu mina-ẓ-ẓālimīn"
   },
   "hisn.76.1": {
-   "t": "当看到第一批果实时",
-   "tr": "安拉啊，保佑我们的果实、我们的城市、我们的萨和我们的泥（体积的量度）。\n然后把水果递给在场的最小的孩子。",
+   "t": "见到初熟的果实时",
+   "tr": "真主啊，求你在我们的果实、我们的城市、我们的萨阿和我们的穆德（容量单位）中赐福我们。\n然后把果实给在场最小的孩子。",
    "s": "Muslim № 1373 · Hisn al-Muslim № 187",
    "tl": "Allāhumma bārik lanā fī thamarinā, wabārik lanā fī madīnatinā, wabārik lanā fī ṣā‘inā, wabārik lanā fī muddinā"
   },
   "hisn.16.1": {
-   "t": "祈祷开始时的 Dua（第一首大赞歌之后）(1)",
-   "tr": "安拉啊，请使我远离我的罪孽，就像您使东方与西方保持距离一样。安拉啊，请净化我的罪孽，就像净化白衣上的污垢一样。安拉啊，请用雪、水和冰雹洗净我的罪孽。",
+   "t": "拜功开端的杜阿（首次大赞后） (1)",
+   "tr": "真主啊，求你使我远离我的罪过，犹如你使东方远离西方。真主啊，求你洗净我的罪过，犹如洗净白衣上的污垢。真主啊，求你用雪、水和冰雹洗去我的罪过。",
    "s": "Bukhari № 744 · Muslim · Hisn al-Muslim № 27",
    "tl": "Allāhumma bā‘id baynī wabayna khaṭāyāya kamā bā‘adta bayna-l-mashriqi wa-l-maghrib, Allāhumma naqqinī min khaṭāyāya kamā yunaqqā-th-thawbu-l-abyaḍu mina-d-danas, Allāhumma-ghsilnī min khaṭāyāya bi-th-thalji wa-l-mā’i wa-l-barad"
   },
   "hisn.64.1": {
-   "t": "下雨的时候",
-   "tr": "安拉啊，请赐一场有益的雨。",
+   "t": "下雨时",
+   "tr": "真主啊，（求你使它成为）有益的雨水。",
    "s": "Bukhari № 1032 · Hisn al-Muslim № 172",
    "tl": "Allāhumma ṣayyiban nāfi‘ā"
   },
   "m1": {
-   "t": "安拉啊，你是我的主",
-   "tr": "安拉啊，你是我的主；除你以外，别无上帝。你创造了我，我是你的仆人，我会尽我所能地遵守我的圣约和对你的承诺。我向你寻求庇护，免遭我所做的恶事。我承认你对我的恩惠，我承认我的罪。宽恕我，因为除了你之外没有人能宽恕罪恶。",
+   "t": "真主啊，你是我的主",
+   "tr": "真主啊，你是我的主；除你外别无神灵。你创造了我，我是你的仆人，我尽我所能履行对你的约言和诺言。我求你保护，免遭我所做的恶。我承认你对我的恩典，我供认我的罪过。求你饶恕我，因为除你外无人能饶恕罪过。",
    "s": "Bukhari № 6306",
    "tl": "Allahumma anta Rabbi, la ilaha illa anta, khalaqtani wa ana ʿabduka, wa ana ʿala ʿahdika wa waʿdika mastataʿtu, aʿudhu bika min sharri ma sanaʿtu, abu'u laka bi-niʿmatika ʿalayya, wa abu'u laka bi-dhanbi, faghfir li fa-innahu la yaghfiru-dh-dhunuba illa anta"
   },
   "e1": {
-   "t": "安拉啊，你是我的主",
-   "tr": "安拉啊，你是我的主；除你以外，别无上帝。你创造了我，我是你的仆人，我会尽我所能地遵守我的圣约和对你的承诺。我向你寻求庇护，免遭我所做的恶事。我承认你对我的恩惠，我承认我的罪。宽恕我，因为除了你之外没有人能宽恕罪恶。",
+   "t": "真主啊，你是我的主",
+   "tr": "真主啊，你是我的主；除你外别无神灵。你创造了我，我是你的仆人，我尽我所能履行对你的约言和诺言。我求你保护，免遭我所做的恶。我承认你对我的恩典，我供认我的罪过。求你饶恕我，因为除你外无人能饶恕罪过。",
    "s": "Bukhari № 6306",
    "tl": "Allahumma anta Rabbi, la ilaha illa anta, khalaqtani wa ana ʿabduka, wa ana ʿala ʿahdika wa waʿdika mastataʿtu, aʿudhu bika min sharri ma sanaʿtu, abu'u laka bi-niʿmatika ʿalayya, wa abu'u laka bi-dhanbi, faghfir li fa-innahu la yaghfiru-dh-dhunuba illa anta"
   },
   "m2": {
-   "t": "荣耀和赞美归于真主",
-   "tr": "荣耀和赞美归于真主。 （100次）",
+   "t": "赞美真主，颂扬真主",
+   "tr": "赞美真主，颂扬真主。（100遍）",
    "s": "Muslim № 2692",
    "tl": "Subhanallahi wa bi-hamdihi"
   },
   "e2": {
-   "t": "荣耀和赞美归于真主",
-   "tr": "荣耀和赞美归于真主。 （100次）",
+   "t": "赞美真主，颂扬真主",
+   "tr": "赞美真主，颂扬真主。（100遍）",
    "s": "Muslim № 2692",
    "tl": "Subhanallahi wa bi-hamdihi"
   },
   "m3": {
-   "t": "我寻求安拉完美话语的庇护……",
-   "tr": "我寻求真主完美话语的庇护，远离他所创造的邪恶。",
+   "t": "我以真主完美的言辞求庇护……",
+   "tr": "我以真主完美的言辞求庇护，免遭他所创造之物的伤害。",
    "s": "Muslim № 2709",
    "tl": "Aʿudhu bi-kalimatillahi-t-tammati min sharri ma khalaq"
   },
   "e3": {
-   "t": "我寻求安拉完美话语的庇护……",
-   "tr": "我寻求真主完美话语的庇护，远离他所创造的邪恶。",
+   "t": "我以真主完美的言辞求庇护……",
+   "tr": "我以真主完美的言辞求庇护，免遭他所创造之物的伤害。",
    "s": "Muslim № 2709",
    "tl": "Aʿudhu bi-kalimatillahi-t-tammati min sharri ma khalaq"
   },
   "m4": {
-   "t": "安拉啊，天地的创造者",
-   "tr": "安拉啊，天地的创造者，看不见和看不见的事物的全知者！除你之外，别无上帝，你是万物的主宰和主宰。我向你寻求庇护，免受我自己的邪恶，撒旦的邪恶及其煽动推卸责任，以及对我自己或任何穆斯林造成伤害。",
+   "t": "真主啊，天地的创造者",
+   "tr": "真主啊，天地的创造者，知道幽玄和可见之物的主！除你外别无神灵，你是万物的主和掌权者。我求你保护，免遭我自身的恶，免遭恶魔的恶和他对以物配主的教唆，免得我伤害自己或任何穆斯林。",
    "s": "Tirmidhi № 3529 · Ahmad № 6812",
    "tl": "Allahumma Fatira-s-samawati wa-l-ardi, ʿalima-l-ghaybi wa-sh-shahadati, la ilaha illa anta, Rabba kulli shay'in wa Malikahu, aʿudhu bika min sharri nafsi, wa min sharri-sh-shaytani wa shirkihi, wa an aqtarifa ʿala nafsi su'an aw ajurrahu ila muslim"
   },
   "e4": {
-   "t": "安拉啊，天地的创造者",
-   "tr": "安拉啊，天地的创造者，看不见和看不见的事物的全知者！除你之外，别无上帝，你是万物的主宰和主宰。我向你寻求庇护，免受我自己的邪恶，撒旦的邪恶及其煽动推卸责任，以及对我自己或任何穆斯林造成伤害。",
+   "t": "真主啊，天地的创造者",
+   "tr": "真主啊，天地的创造者，知道幽玄和可见之物的主！除你外别无神灵，你是万物的主和掌权者。我求你保护，免遭我自身的恶，免遭恶魔的恶和他对以物配主的教唆，免得我伤害自己或任何穆斯林。",
    "s": "Tirmidhi № 3529 · Ahmad № 6812",
    "tl": "Allahumma Fatira-s-samawati wa-l-ardi, ʿalima-l-ghaybi wa-sh-shahadati, la ilaha illa anta, Rabba kulli shay'in wa Malikahu, aʿudhu bika min sharri nafsi, wa min sharri-sh-shaytani wa shirkihi, wa an aqtarifa ʿala nafsi su'an aw ajurrahu ila muslim"
   },
   "m5": {
-   "t": "安拉啊，我祈求您保佑这一切……",
-   "tr": "安拉啊，我祈求您赐予今世和后世幸福。安拉啊，我祈求您宽恕我的宗教、世俗生活、家庭和财富，并赐予我幸福。安拉啊，请掩盖我的过错，平息我的恐惧。安拉啊，请从前面、后面、右边、左边和上面保护我；我向你的伟大寻求庇护，免遭我脚下的毁灭。",
+   "t": "真主啊，我向你祈求安康，在这……",
+   "tr": "真主啊，我向你祈求今世和后世的安康。真主啊，我向你祈求在我的宗教、今世生活、家人和财产中的原谅与安康。真主啊，求你掩盖我的缺点，平息我的恐惧。真主啊，求你从我的前面、后面、右边、左边和上面保护我；我以你的伟大求庇护，免得从我的下面被毁灭。",
    "s": "Abu Dawud № 5074",
    "tl": "Allahumma inni as'aluka-l-ʿafiyata fi-d-dunya wa-l-akhirah, Allahumma inni as'aluka-l-ʿafwa wa-l-ʿafiyata fi dini wa dunyaya wa ahli wa mali, Allahumma-stur ʿawrati wa amin rawʿati, Allahumma-hfazni min bayni yadayya wa min khalfi wa ʿan yamini wa ʿan shimali wa min fawqi, wa aʿudhu bi-ʿazamatika an ughtala min tahti"
   },
   "e5": {
-   "t": "安拉啊，我祈求您保佑这一切……",
-   "tr": "安拉啊，我祈求您赐予今世和后世幸福。安拉啊，我祈求您宽恕我的宗教、世俗生活、家庭和财富，并赐予我幸福。安拉啊，请掩盖我的过错，平息我的恐惧。安拉啊，请从前面、后面、右边、左边和上面保护我；我向你的伟大寻求庇护，免遭我脚下的毁灭。",
+   "t": "真主啊，我向你祈求安康，在这……",
+   "tr": "真主啊，我向你祈求今世和后世的安康。真主啊，我向你祈求在我的宗教、今世生活、家人和财产中的原谅与安康。真主啊，求你掩盖我的缺点，平息我的恐惧。真主啊，求你从我的前面、后面、右边、左边和上面保护我；我以你的伟大求庇护，免得从我的下面被毁灭。",
    "s": "Abu Dawud № 5074",
    "tl": "Allahumma inni as'aluka-l-ʿafiyata fi-d-dunya wa-l-akhirah, Allahumma inni as'aluka-l-ʿafwa wa-l-ʿafiyata fi dini wa dunyaya wa ahli wa mali, Allahumma-stur ʿawrati wa amin rawʿati, Allahumma-hfazni min bayni yadayya wa min khalfi wa ʿan yamini wa ʿan shimali wa min fawqi, wa aʿudhu bi-ʿazamatika an ughtala min tahti"
   },
   "m6": {
-   "t": "安拉啊，靠着你，我们到达了早晨，然后……",
-   "tr": "早晨：“真主啊，靠着你，我们得以迎来早晨和黄昏，靠着你，我们生、死，复活也归于你。”晚上：“……对你来说就是（最终）回归。”",
+   "t": "真主啊，我们凭你迎来早晨和……",
+   "tr": "早晨：“真主啊，我们凭你迎来早晨和夜晚，我们凭你而生、凭你而死，复活只归于你。”晚上：“……（最终的）归宿只归于你。”",
    "s": "Abu Dawud № 5068 · Tirmidhi № 3391",
    "tl": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu wa ilayka-n-nushur"
   },
   "e6": {
-   "t": "安拉啊，靠着你，我们到达了早晨，然后……",
-   "tr": "早晨：“真主啊，靠着你，我们得以迎来早晨和黄昏，靠着你，我们生、死，复活也归于你。”晚上：“……对你来说就是（最终）回归。”",
+   "t": "真主啊，我们凭你迎来早晨和……",
+   "tr": "早晨：“真主啊，我们凭你迎来早晨和夜晚，我们凭你而生、凭你而死，复活只归于你。”晚上：“……（最终的）归宿只归于你。”",
    "s": "Abu Dawud № 5068 · Tirmidhi № 3391",
    "tl": "Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu wa ilayka-l-masir"
   },
   "m7": {
-   "t": "万物非主，唯有安拉",
-   "tr": "除真主外，别无上帝，没有伙伴。统治权和赞美都属于他，他对万事都有能力。 （每天100次）",
+   "t": "除真主外别无神灵，独一无二",
+   "tr": "除真主外别无神灵，他独一无二。权柄归他，赞颂归他，他对万事是大能的。（每天100遍）",
    "s": "Bukhari № 6403",
    "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
   },
   "e7": {
-   "t": "万物非主，唯有安拉",
-   "tr": "除真主外，别无上帝，没有伙伴。统治权和赞美都属于他，他对万事都有能力。 （每天100次）",
+   "t": "除真主外别无神灵，独一无二",
+   "tr": "除真主外别无神灵，他独一无二。权柄归他，赞颂归他，他对万事是大能的。（每天100遍）",
    "s": "Bukhari № 6403",
    "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
   },
   "m8": {
-   "t": "同样的合一见证",
-   "tr": "除安拉外，别无上帝。他没有伙伴。所有的统治权和所有的赞美都属于他，他拥有掌管万事的能力。\n同样的合一见证——早上说一次，晚上说一次。",
+   "t": "同样的认主独一作证",
+   "tr": "同样的认主独一作证——早晨念一次，晚上念一次。",
    "s": "Abu Dawud № 5077",
    "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
   },
   "e8": {
-   "t": "同样的合一见证",
-   "tr": "除安拉外，别无上帝。他没有伙伴。所有的统治权和所有的赞美都属于他，他拥有掌管万事的能力。\n同样的合一见证——早上说一次，晚上说一次。",
+   "t": "同样的认主独一作证",
+   "tr": "同样的认主独一作证——早晨念一次，晚上念一次。",
    "s": "Abu Dawud № 5077",
    "tl": "La ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir"
   },
   "m9": {
-   "t": "哦，永生者，哦，维持者",
-   "tr": "哦，永生者，哦，维持者！靠着你的怜悯，我寻求帮助。把我所有的事情都安排好，不要让我一个人呆着，哪怕是一眨眼的时间。",
+   "t": "永生的主啊，维护万物的主啊",
+   "tr": "永生的主啊，维护万物的主啊！我凭你的慈悯求援。求你改善我的一切事务，不要把我交给我自己，哪怕一眨眼的工夫。",
    "s": "Nasa'i · Al-Sunan al-Kubra № 10405 · al-Hakim № 2000",
    "tl": "Ya Hayyu ya Qayyum, bi-rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata ʿayn"
   },
   "e9": {
-   "t": "哦，永生者，哦，维持者",
-   "tr": "哦，永生者，哦，维持者！靠着你的怜悯，我寻求帮助。把我所有的事情都安排好，不要让我一个人呆着，哪怕是一眨眼的时间。",
+   "t": "永生的主啊，维护万物的主啊",
+   "tr": "永生的主啊，维护万物的主啊！我凭你的慈悯求援。求你改善我的一切事务，不要把我交给我自己，哪怕一眨眼的工夫。",
    "s": "Nasa'i · Al-Sunan al-Kubra № 10405 · al-Hakim № 2000",
    "tl": "Ya Hayyu ya Qayyum, bi-rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata ʿayn"
   },
   "m10": {
-   "t": "我们已经到达了黄昏和主宰之地……",
-   "tr": "我们已经到了晚上，统治权属于安拉；赞美真主。万物非主，唯有真主，没有伙伴；统治权和赞美都属于他，他对万事都有能力。我的主啊，我祈求你赐予今夜和接下来的美好时光，我寻求庇护，免受他们的邪恶。我的主啊，我寻求庇护，以避免懒惰和老年的痛苦，以及火狱和坟墓的惩罚。 （早上：“我们已经到了早上……”）",
+   "t": "我们迎来了夜晚，权柄……",
+   "tr": "我们迎来了夜晚，权柄归于真主；一切赞颂全归真主。除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。我的主啊，我向你祈求今夜和其后的福利，求你保护我免遭它们的恶。我的主啊，我求庇护，免遭懒惰和老年的苦楚，免遭火狱的刑罚和坟墓的刑罚。（早晨：“我们迎来了早晨……”）",
    "s": "Muslim, no. 2723",
    "tl": "Amsayna wa amsa-l-mulku lillahi, wa-l-hamdu lillahi, la ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir, Rabbi as'aluka khayra ma fi hadhihi-l-laylati wa khayra ma baʿdaha, wa aʿudhu bika min sharri ma fi hadhihi-l-laylati wa sharri ma baʿdaha, Rabbi aʿudhu bika mina-l-kasali wa su'i-l-kibari, Rabbi aʿudhu bika min ʿadhabin fi-n-nari wa ʿadhabin fi-l-qabri"
   },
   "e10": {
-   "t": "我们已经到达了黄昏和主宰之地……",
-   "tr": "我们已经到了晚上，统治权属于安拉；赞美真主。万物非主，唯有真主，没有伙伴；统治权和赞美都属于他，他对万事都有能力。我的主啊，我祈求你赐予今夜和接下来的美好时光，我寻求庇护，免受他们的邪恶。我的主啊，我寻求庇护，以避免懒惰和老年的痛苦，以及火狱和坟墓的惩罚。 （早上：“我们已经到了早上……”）",
+   "t": "我们迎来了夜晚，权柄……",
+   "tr": "我们迎来了夜晚，权柄归于真主；一切赞颂全归真主。除真主外别无神灵，他独一无二；权柄归他，赞颂归他，他对万事是大能的。我的主啊，我向你祈求今夜和其后的福利，求你保护我免遭它们的恶。我的主啊，我求庇护，免遭懒惰和老年的苦楚，免遭火狱的刑罚和坟墓的刑罚。（早晨：“我们迎来了早晨……”）",
    "s": "Muslim № 2723",
    "tl": "Amsayna wa amsa-l-mulku lillahi, wa-l-hamdu lillahi, la ilaha illa-llahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu wa huwa ʿala kulli shay'in qadir, Rabbi as'aluka khayra ma fi hadhihi-l-laylati wa khayra ma baʿdaha, wa aʿudhu bika min sharri ma fi hadhihi-l-laylati wa sharri ma baʿdaha, Rabbi aʿudhu bika mina-l-kasali wa su'i-l-kibari, Rabbi aʿudhu bika min ʿadhabin fi-n-nari wa ʿadhabin fi-l-qabri"
   },
   "m11": {
-   "t": "我对安拉作为主感到满意",
-   "tr": "我对安拉作为主、伊斯兰教作为宗教、穆罕默德作为先知感到满意。 （3次）",
+   "t": "我喜悦真主为主",
+   "tr": "我喜悦真主为主，喜悦伊斯兰为宗教，喜悦穆罕默德 ﷺ 为先知。（3遍）",
    "s": "Abu Dawud № 5072 · Ahmad № 18967",
    "tl": "Raditu billahi Rabban, wa bi-l-islami dinan, wa bi-Muhammadin sallallahu ʿalayhi wa sallama nabiyyan"
   },
   "e11": {
-   "t": "我对安拉作为主感到满意",
-   "tr": "我对安拉作为主、伊斯兰教作为宗教、穆罕默德作为先知感到满意。 （3次）",
+   "t": "我喜悦真主为主",
+   "tr": "我喜悦真主为主，喜悦伊斯兰为宗教，喜悦穆罕默德 ﷺ 为先知。（3遍）",
    "s": "Abu Dawud № 5072 · Ahmad № 18967",
    "tl": "Raditu billahi Rabban, wa bi-l-islami dinan, wa bi-Muhammadin sallallahu ʿalayhi wa sallama nabiyyan"
   },
   "m12": {
-   "t": "背诵古兰经 (112)",
-   "tr": "说：他是安拉，独一者。安拉，永恒的避难所。他既不生产，也不诞生，没有任何事物可以与他相比。你说：我向黎明之主寻求庇护，免受他所创造之物的邪恶，免受黑暗降临时的邪恶，免受那些吹结者的邪恶，以及来自嫉妒者嫉妒时的邪恶。你说：我向人类的主、人类的主宰、人类的上帝寻求庇护，以免受正在隐退的低语者的邪恶，他在人类的胸中低语，来自精灵和人类。\n早晚各念诵《Surahs al-Ikhlas》（112）、《al-Falaq》（113）和《an-Nas》（114）三遍——就足以抵御一切伤害。",
-   "s": "Tirmidhi № 3575 · Abu Dawud № 5082 · Quran 112–114",
+   "t": "诵读忠诚章 (112)",
+   "tr": "早晚诵读忠诚章（112）、曙光章（113）和世人章（114）各三遍——足以抵御一切伤害。",
+   "s": "Tirmidhi № 3575 · Abu Dawud № 5082 · 古兰经 112–114",
    "tl": "Qul huwa-llāhu ahad. Allāhu-s-samad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan ahad. Qul a‘ūdhu bi-rabbi-l-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharri-n-naffāthāti fī-l-‘uqad. Wa min sharri hāsidin idhā hasad. Qul a‘ūdhu bi-rabbi-n-nās. Maliki-n-nās. Ilāhi-n-nās. Min sharri-l-waswāsi-l-khannās. Alladhī yuwaswisu fī sudūri-n-nās. Mina-l-jinnati wa-n-nās."
   },
   "e12": {
-   "t": "背诵古兰经 (112)",
-   "tr": "说：他是安拉，独一者。安拉，永恒的避难所。他既不生产，也不诞生，没有任何事物可以与他相比。你说：我向黎明之主寻求庇护，免受他所创造之物的邪恶，免受黑暗降临时的邪恶，免受那些吹结者的邪恶，以及来自嫉妒者嫉妒时的邪恶。你说：我向人类的主、人类的主宰、人类的上帝寻求庇护，以免受正在隐退的低语者的邪恶，他在人类的胸中低语，来自精灵和人类。\n早晚各念诵《Surahs al-Ikhlas》（112）、《al-Falaq》（113）和《an-Nas》（114）三遍——就足以抵御一切伤害。",
-   "s": "Tirmidhi № 3575 · Abu Dawud № 5082 · Quran 112–114",
+   "t": "诵读忠诚章 (112)",
+   "tr": "早晚诵读忠诚章（112）、曙光章（113）和世人章（114）各三遍——足以抵御一切伤害。",
+   "s": "Tirmidhi № 3575 · Abu Dawud № 5082 · 古兰经 112–114",
    "tl": "Qul huwa-llāhu ahad. Allāhu-s-samad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan ahad. Qul a‘ūdhu bi-rabbi-l-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharri-n-naffāthāti fī-l-‘uqad. Wa min sharri hāsidin idhā hasad. Qul a‘ūdhu bi-rabbi-n-nās. Maliki-n-nās. Ilāhi-n-nās. Min sharri-l-waswāsi-l-khannās. Alladhī yuwaswisu fī sudūri-n-nās. Mina-l-jinnati wa-n-nās."
   },
   "m13": {
-   "t": "以安拉的名义",
-   "tr": "以安拉的名义，天上地下没有任何事物能够造成伤害，他是全聪的、全知的。 （3次）",
+   "t": "奉真主之名",
+   "tr": "奉真主之名，凭他的尊名，天地间任何物都不能造成伤害，他是全聪的，是全知的。（3遍）",
    "s": "Abu Dawud № 5088 · Tirmidhi № 3388",
    "tl": "Bismillahi-lladhi la yadurru maʿa-smihi shay'un fi-l-ardi wa la fi-s-sama'i, wa huwa-s-Samiʿu-l-ʿAlim"
   },
   "e13": {
-   "t": "以安拉的名义",
-   "tr": "以安拉的名义，天上地下没有任何事物能够造成伤害，他是全聪的、全知的。 （3次）",
+   "t": "奉真主之名",
+   "tr": "奉真主之名，凭他的尊名，天地间任何物都不能造成伤害，他是全聪的，是全知的。（3遍）",
    "s": "Abu Dawud № 5088 · Tirmidhi № 3388",
    "tl": "Bismillahi-lladhi la yadurru maʿa-smihi shay'un fi-l-ardi wa la fi-s-sama'i, wa huwa-s-Samiʿu-l-ʿAlim"
   },
   "m14": {
-   "t": "真主对我来说足够了",
-   "tr": "安拉对我来说足够了；除他外，别无上帝；我信赖他，他是全能宝座的主。 （7次）",
+   "t": "真主使我满足",
+   "tr": "真主使我满足；除他外别无神灵；我只托靠他，他是伟大阿尔什的主。（7遍）",
    "s": "Abu Dawud № 5081",
    "tl": "Hasbiya-llahu la ilaha illa huwa ʿalayhi tawakkaltu wa huwa Rabbu-l-ʿarshi-l-ʿazim"
   },
   "e14": {
-   "t": "真主对我来说足够了",
-   "tr": "安拉对我来说足够了；除他外，别无上帝；我信赖他，他是全能宝座的主。 （7次）",
+   "t": "真主使我满足",
+   "tr": "真主使我满足；除他外别无神灵；我只托靠他，他是伟大阿尔什的主。（7遍）",
    "s": "Abu Dawud № 5081",
    "tl": "Hasbiya-llahu la ilaha illa huwa ʿalayhi tawakkaltu wa huwa Rabbu-l-ʿarshi-l-ʿazim"
   },
   "m15": {
-   "t": "荣耀和赞美归于真主",
-   "tr": "荣耀和赞颂归于安拉——正如他的创造物的数量、他所喜悦的程度、他的宝座的重量以及他话语的墨水一样。 （3次）",
+   "t": "赞美真主，颂扬真主",
+   "tr": "赞美真主，颂扬真主——其数如他的被造物之众，直至他喜悦，其重如他的阿尔什，其多如写他的言辞的墨汁。（3遍）",
    "s": "Muslim № 2726",
    "tl": "Subhanallahi wa bi-hamdihi ʿadada khalqihi, wa rida nafsihi, wa zinata ʿarshihi, wa midada kalimatihi"
   },
   "e15": {
-   "t": "荣耀和赞美归于真主",
-   "tr": "荣耀和赞颂归于安拉——正如他的创造物的数量、他所喜悦的程度、他的宝座的重量以及他话语的墨水一样。 （3次）",
+   "t": "赞美真主，颂扬真主",
+   "tr": "赞美真主，颂扬真主——其数如他的被造物之众，直至他喜悦，其重如他的阿尔什，其多如写他的言辞的墨汁。（3遍）",
    "s": "Muslim № 2726",
    "tl": "Subhanallahi wa bi-hamdihi ʿadada khalqihi, wa rida nafsihi, wa zinata ʿarshihi, wa midada kalimatihi"
   },
   "p0": {
-   "t": "伊斯提格法尔",
-   "tr": "我寻求真主的宽恕（×3）。安拉啊，你是和平，和平从你而来。神圣与荣耀的拥有者啊，您是有福的。",
+   "t": "求饶词",
+   "tr": "我求真主饶恕（×3）。真主啊，你是平安的主，平安来自你。拥有尊严与恩惠的主啊，你是多福的。",
    "s": "Muslim № 591",
    "tl": "Astaghfirullāh (3 times). Allāhumma anta-s-Salām, wa minka-s-salām, tabārakta yā Dha-l-Jalāli wa-l-Ikrām"
   },
   "p1": {
-   "t": "塔利勒",
-   "tr": "万物非主，唯有安拉，他没有伙伴。统治权属于他，一切赞美都属于他，他对万事都有能力。安拉啊，没有人能够阻止你所给予的，也没有人能够给予你所阻止的，幸运者的命运不会对抗你。",
+   "t": "清真言",
+   "tr": "除真主外别无神灵，他独一，没有同伴。权柄归他，一切赞颂归他，他对万事是大能的。真主啊，你所赐予的，无人能阻止；你所阻止的，无人能赐予；在你那里，幸运者的幸运对他毫无益处。",
    "s": "Bukhari № 844 · Muslim № 593",
    "tl": "Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamd, wa huwa ‘alā kulli shay’in qadīr. Allāhumma lā māni‘a li-mā a‘ṭayt, wa lā mu‘ṭiya li-mā mana‘t, wa lā yanfa‘u dha-l-jaddi minka-l-jadd"
   },
   "p2": {
-   "t": "阿亚特·库尔西",
-   "tr": "安拉——除了他之外，没有别的神，他是永生者，存在的维持者。困倦和睡眠都不会压倒他。天上和地上的一切都属于他。除非经过他的允许，谁能向他求情呢？他知道他们前面的事和他们后面的事，除了他愿意的以外，他们不包含任何他的知识。他的库尔西遍及诸天大地，而它们的保存并不令他疲倦。他是至高者、至大者。 （《古兰经》2：255）",
-   "s": "Nasa'i · Al-Sunan al-Kubra № 9928 · Quran 2:255",
+   "t": "宝座经文",
+   "tr": "安拉，除他外绝无应受崇拜的；他是永生不灭的，是维护万物的；瞌睡不能侵犯他，睡眠不能克服他；天地万物都是他的；不经他的许可，谁能在他那里替人说情呢？他知道他们面前的和他们后面的一切；除他所意欲的外，他们绝不能深悉一点他的知识；他的库尔西包罗天地。天地的维持，不能使他疲倦。他是至高的，是至大的。 (古兰经 2:255)",
+   "s": "Nasa'i · Al-Sunan al-Kubra № 9928 · 古兰经 2:255",
    "tl": "Allāhu lā ilāha illā huwa-l-Ḥayyu-l-Qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahu mā fī-s-samāwāti wa mā fī-l-arḍ, man dhā-l-ladhī yashfa‘u ‘indahū illā bi-idhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shay’in min ‘ilmihī illā bi-mā shā’, wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍ, wa lā ya’ūduhū ḥifẓuhumā, wa huwa-l-‘Aliyyu-l-‘Aẓīm"
   },
   "p3": {
    "t": "最后三章",
-   "tr": "说：他是安拉，独一者。安拉，永恒的避难所。他既不生产，也不诞生，没有任何事物可以与他相比。你说：我向黎明之主寻求庇护，免受他所创造之物的邪恶，免受黑暗降临时的邪恶，免受那些吹结者的邪恶，以及来自嫉妒者嫉妒时的邪恶。你说：我向人类的主、人类的主宰、人类的上帝寻求庇护，以免受正在隐退的低语者的邪恶，他在人类的胸中低语，来自精灵和人类。\n在晨礼和昏礼之后，这些章节各诵读三遍；在晌礼、晡礼和斋戒之后——各一次。",
-   "s": "Abu Dawud № 1523 · Tirmidhi № 2903 · Quran 112–114",
+   "tr": "晨礼和昏礼后，这几章各诵读三遍；晌礼、晡礼和宵礼后——各诵读一遍。",
+   "s": "Abu Dawud № 1523 · Tirmidhi № 2903 · 古兰经 112–114",
    "tl": "Surahs 112 (al-Ikhlas), 113 (al-Falaq), 114 (an-Nas)"
   },
   "p4": {
-   "t": "塔斯比赫",
-   "tr": "荣耀归于真主（×33），赞美真主（×33），真主至大（×33），并完成一百：“除真主外，别无神明，他没有伙伴；他是统治者，他是赞美者，他是万物的能力者。”",
+   "t": "赞词",
+   "tr": "赞美真主（×33），一切赞颂全归真主（×33），真主至大（×33），为凑足一百：“除真主外别无神灵，他独一，没有同伴；权柄归他，赞颂归他，他对万事是大能的。”",
    "s": "Muslim № 597",
    "tl": "SubḥānAllāh (×33), al-Ḥamdu lillāh (×33), Allāhu Akbar (×33), then once: Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamd, wa huwa ‘alā kulli shay’in qadīr"
   },
   "p5": {
-   "t": "杜阿纪念",
-   "tr": "安拉啊，请帮助我记住您，感谢您，并以最好的方式崇拜您。",
+   "t": "记主祈祷词",
+   "tr": "真主啊，求你襄助我记念你、感谢你、以最好的方式崇拜你。",
    "s": "Abu Dawud № 1522 · Nasa'i № 1303",
    "tl": "Allāhumma a‘innī ‘alā dhikrika, wa shukrika, wa ḥusni ‘ibādatik"
   },
   "p6": {
-   "t": "塔利勒，10次",
-   "tr": "万物非主，唯有安拉，他没有伙伴。统治权属于他，一切赞美都属于他，他赐予生命，也导致死亡，他对万事都有能力。",
+   "t": "清真言，10遍",
+   "tr": "除真主外别无神灵，他独一，没有同伴。权柄归他，一切赞颂归他，他使人生，使人死，他对万事是大能的。",
    "s": "Tirmidhi № 3474",
    "tl": "Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamd, yuḥyī wa yumīt, wa huwa ‘alā kulli shay’in qadīr"
   },
   "s0": {
-   "t": "阿亚特·库尔西",
-   "tr": "安拉——除了他之外，没有别的神，他是永生者，存在的维持者。困倦和睡眠都不会压倒他。天上和地上的一切都属于他。除非经过他的允许，谁能向他求情呢？他知道他们前面的事和他们后面的事，除了他愿意的以外，他们不包含任何他的知识。他的库尔西遍及诸天大地，而它们的保存并不令他疲倦。他是至高者、至大者。 （《古兰经》2：255）",
-   "s": "Bukhari № 2311 · Quran 2:255",
+   "t": "宝座经文",
+   "tr": "安拉，除他外绝无应受崇拜的；他是永生不灭的，是维护万物的；瞌睡不能侵犯他，睡眠不能克服他；天地万物都是他的；不经他的许可，谁能在他那里替人说情呢？他知道他们面前的和他们后面的一切；除他所意欲的外，他们绝不能深悉一点他的知识；他的库尔西包罗天地。天地的维持，不能使他疲倦。他是至高的，是至大的。 (古兰经 2:255)",
+   "s": "Bukhari № 2311 · 古兰经 2:255",
    "tl": "Allāhu lā ilāha illā huwa-l-Ḥayyu-l-Qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahu mā fī-s-samāwāti wa mā fī-l-arḍ, man dhā-l-ladhī yashfa‘u ‘indahū illā bi-idhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shay’in min ‘ilmihī illā bi-mā shā’, wasi‘a kursiyyuhu-s-samāwāti wa-l-arḍ, wa lā ya’ūduhū ḥifẓuhumā, wa huwa-l-‘Aliyyu-l-‘Aẓīm"
   },
   "s1": {
-   "t": "《Baqarah》的最后两节经文（2:285–286）",
-   "tr": "使者相信他的主向他启示的一切，信徒们也如此。所有人都信仰安拉、他的天使、他的经典和他的使者。 “我们对他的任何使者都一视同仁。”他们说：“我们聆听并服从。我们祈求您的宽恕，我们的主。我们将回归您身边。” （2:285）真主不会给任何灵魂带来超出其承受能力的负担。它将接受它所赢得的善，并承担它所犯下的恶。 “我们的主啊，如果我们忘记或犯了错误，请不要让我们承担责任。我们的主啊，不要像您在我们之前的人身上那样给我们带来负担。我们的主啊，不要让我们承受我们无法承受的负担。请宽恕我们，宽恕我们并怜悯我们。您是我们的保护者，所以请让我们战胜不信道的人们。” (2:286)",
-   "s": "Bukhari № 5040 · Muslim № 808 · Quran 2:285–286",
+   "t": "黄牛章最后两节（2:285–286）",
+   "tr": "使者确信他的养主所降示于他的，信士们也已确信，人人都确信安拉和他的众天使，他的一切经典和他的众使者。（他们说：）“我们对于他的任何使者，都不加以歧视。”他们说：“我们听从了，我们恳求你赦宥。我们的养主啊！你是最后的归宿。” 安拉只依各人的能力而加以责成。各人要享受自己所行善功的奖赏，要遭遇自己所作罪恶的惩罚。“我们的养主啊！求你不要惩罚我们，如果我们遗忘或错误。我们的养主啊！求你不要使我们荷负重担，犹如你使古人荷负它一样。我们的养主啊！求你不要使我们担负我们所不能胜任的。求你恕饶我们，求你赦宥我们，求你怜悯我们。你是我们的保佑者，求你援助我们，以防御不归信的民众。” (古兰经 2:285–286)",
+   "s": "Bukhari № 5040 · Muslim № 808 · 古兰经 2:285–286",
    "tl": "Āmana-r-rasūlu bi-mā unzila ilayhi min Rabbihi wa-l-mu’minūn, kullun āmana bi-llāhi wa malā’ikatihī wa kutubihī wa rusulih... Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, wa-‘fu ‘annā wa-ghfir lanā wa-rḥamnā, anta mawlānā fa-nṣurnā ‘alā-l-qawmi-l-kāfirīn"
   },
   "s2": {
-   "t": "Al-Ikhlas、al-Falaq、an-Nas 向手掌吹气 — 3 次",
-   "tr": "说：他是安拉，独一者。安拉，永恒的避难所。他既不生产，也不诞生，没有任何事物可以与他相比。你说：我向黎明之主寻求庇护，免受他所创造之物的邪恶，免受黑暗降临时的邪恶，免受那些吹结者的邪恶，以及来自嫉妒者嫉妒时的邪恶。你说：我向人类的主、人类的主宰、人类的上帝寻求庇护，以免受正在隐退的低语者的邪恶，他在人类的胸中低语，来自精灵和人类。",
-   "s": "Bukhari № 5017 · Quran 112–114",
+   "t": "诵忠诚章、曙光章、世人章并吹在手掌上，3遍",
+   "tr": "你说：他是安拉，是独一的；安拉是万物所仰赖的；他没有生产，也没有被生产；没有任何物可以做他的匹敌。\n你说：我求庇于曙光的主宰，免遭他所创造者的毒害；免遭黑夜笼罩时的毒害；免遭一切吹结的巫婆的毒害；免遭嫉妒者嫉妒时的毒害。\n你说：我求庇于世人的主宰，世人的君王，世人的神明，免遭潜伏的教唆者的毒害，他在世人的胸中教唆，（他是）来自精灵和人类的。",
+   "s": "Bukhari № 5017 · 古兰经 112–114",
    "tl": "Qul huwa-llāhu ahad. Allāhu-s-samad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan ahad. Qul a‘ūdhu bi-rabbi-l-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharri-n-naffāthāti fī-l-‘uqad. Wa min sharri hāsidin idhā hasad. Qul a‘ūdhu bi-rabbi-n-nās. Maliki-n-nās. Ilāhi-n-nās. Min sharri-l-waswāsi-l-khannās. Alladhī yuwaswisu fī sudūri-n-nās. Mina-l-jinnati wa-n-nās."
   },
   "s3": {
-   "t": "安拉啊，以你的名义，我死而生",
-   "tr": "安拉啊，以你的名义，我死了，我活了。",
+   "t": "真主啊，我凭你的名死去和活着",
+   "tr": "真主啊，我凭你的名死去和活着。",
    "s": "Bukhari № 6314",
    "tl": "Bismika-llāhumma amūtu wa aḥyā"
   },
   "s4": {
-   "t": "SubḥānAllāh × 33、al-Ḥamdu lillah × 33、Allāhu Akbar × 34",
-   "tr": "荣耀归于真主（33次），赞美真主（33次），真主至大（34次）。",
+   "t": "SubḥānAllāh × 33, al-Ḥamdu lillāh × 33, Allāhu Akbar × 34",
+   "tr": "赞美真主（33遍），一切赞颂全归真主（33遍），真主至大（34遍）。",
    "s": "Bukhari № 3705 · Muslim № 2727",
    "tl": "SubḥānAllāh (33), al-Ḥamdu lillāh (33), Allāhu Akbar (34)"
   },
   "s5": {
-   "t": "安拉啊，我将自己奉献给你……",
-   "tr": "安拉啊，我把自己交给你，把我的事情托付给你，把我的脸转向你，依靠你——希望你，敬畏你。除了你之外，没有任何避难所或逃避你的地方。我相信您所启示的书和您派来的先知。",
+   "t": "真主啊，我归顺你……",
+   "tr": "真主啊，我归顺你，把我的事务托付给你，把我的脸转向你，依靠你——怀着对你的希望和对你的畏惧。除你之外，没有躲避你的避难所，也没有躲避你的得救处。我信仰你所降示的经典，信仰你所派遣的先知。",
    "s": "Bukhari № 6311 · Muslim № 2710",
    "tl": "Allāhumma aslamtu nafsī ilayk, wa fawwaḍtu amrī ilayk, wa wajjahtu wajhī ilayk, wa alja’tu ẓahrī ilayk, raghbatan wa rahbatan ilayk, lā malja’a wa lā manjā minka illā ilayk, āmantu bi-kitābika-l-ladhī anzalt, wa bi-nabiyyika-l-ladhī arsalt"
   }
